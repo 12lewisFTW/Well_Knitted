@@ -1,0 +1,26 @@
+{
+  "type": "immersivepetroleum:distillation",
+  "byproducts": [],
+  "energy": 1024,
+  "input": {
+    "amount": 35,
+    "fluid": "modern_industrialization:steam_cracked_heavy_fuel"
+  },
+  "results": [
+    {
+      "amount": 25,
+      "id": "immersivepetroleum:diesel_sulfur"
+    },    
+    {
+      "amount": 5,
+      "id": "immersivepetroleum:lubricant"
+    },
+    {
+      "amount": 10,
+      "id": "modern_industrialization:thick_fuel"
+    }
+
+
+  ],
+  "time": 80
+}

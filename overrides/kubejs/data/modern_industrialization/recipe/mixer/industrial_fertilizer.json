@@ -1,0 +1,27 @@
+{
+  "type": "modern_industrialization:mixer",
+  "eu": 256,
+  "duration": 200,
+  "item_inputs": [
+    {
+    "tag": "c:dusts/sulfur",
+    "amount": 1
+    },
+    {
+    "tag": "c:slag",
+    "amount": 1 
+    },
+    {
+    "tag": "c:dusts/saltpeter",
+    "amount": 1 
+    }
+  ],
+  "fluid_inputs": {
+    "fluid": "extended_industrialization:npk_fertilizer",
+    "amount": 300
+  },
+  "item_outputs": {
+    "item": "immersiveengineering:fertilizer",
+    "amount": 3
+  }
+}

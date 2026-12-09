@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "type": "neoforge:compound",
+      "children": [
+        {
+          "item": "minecraft:baked_potato"
+        },
+        {
+          "item": "expandeddelight:baked_sweet_potato"
+        }
+      ]
+    },
+    {
+      "tag": "twilightdelight:hydra_meat"
+    },
+    {
+      "item": "twilightdelight:mushgloom_sauce"
+    },
+    {
+      "tag": "c:foods/onion"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "twilightdelight:hydra_stuffed_potato"
+  }
+}

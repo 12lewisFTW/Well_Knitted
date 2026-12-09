@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "rFr",
+    "GCG",
+    "pRp"
+  ],
+  "key": {
+    "F": {
+      "item": "modern_industrialization:forge_hammer"
+    },
+    "G": {
+      "tag": "c:gears/brass"
+    },
+    "C": {
+      "item": "modern_industrialization:bronze_machine_casing"
+    },
+    "p": {
+      "tag": "modern_industrialization:fluid_pipes"
+    },
+    "R": {
+      "item": "modern_industrialization:andesite_alloy_rotor"
+    },
+    "r": {
+      "tag": "c:rods/copper"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:bronze_compressor",
+    "count": 1
+  }
+}

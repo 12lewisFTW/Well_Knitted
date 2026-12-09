@@ -1,0 +1,70 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createaddition:cake_base_baked"
+  },
+  "results": [
+    {
+      "id": "neapolitan:chocolate_cake"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createaddition:cake_base_baked"
+        },
+        [
+          {
+            "item": "farmers_delight_christmas_editio:brown_royal_frosting"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "createaddition:cake_base_baked"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createaddition:cake_base_baked"
+        },
+        [
+          {
+            "item": "create:bar_of_chocolate"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "createaddition:cake_base_baked"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createaddition:cake_base_baked"
+        },
+        [
+          {
+            "item": "farmersexpanse:cocoa_powder"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "createaddition:cake_base_baked"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createaddition:cake_base_baked"
+  }
+}

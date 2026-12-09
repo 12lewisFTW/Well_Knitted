@@ -1,0 +1,21 @@
+{
+	"type": "modern_industrialization:shop",
+	"eu": 2,
+	"duration": 60,
+	"item_inputs": [
+		{
+			"item": "endersdelight:amberveiled_curry",
+			"amount": 16
+		},
+		{
+			"item": "endersdelight:amberveiled_curry",
+			"amount": 14
+		}
+	],
+	"item_outputs": [
+		{
+			"item": "create_currency_shops:copper_coin",
+			"amount": 1
+		}
+	]
+}

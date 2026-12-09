@@ -1,0 +1,13 @@
+{
+  "type": "modern_industrialization:compressor",
+  "eu": 8,
+  "duration": 100,
+  "item_inputs": {
+    "item": "create:pulp",
+    "amount": 1
+  },
+  "item_outputs": {
+    "item": "minecraft:paper",
+    "amount": 2
+  }
+}

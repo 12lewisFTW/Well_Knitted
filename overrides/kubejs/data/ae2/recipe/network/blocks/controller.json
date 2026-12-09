@@ -1,0 +1,43 @@
+{
+  "type": "modern_industrialization:assembler",
+  "eu": 32,
+  "duration": 1200,
+  "item_inputs": [
+    {
+      "item": "ae2:smooth_sky_stone_block",
+      "amount": 4
+    },
+    {
+      "item": "ae2:fluix_block",
+      "amount": 4
+    },
+    {
+      "item": "ae2:engineering_processor",
+      "amount": 1
+    },
+    {
+      "item": "more_immersive_wires:ae_dense_coil",
+      "amount": 6
+    },
+    {
+      "item": "modern_industrialization:kanthal_fine_wire",
+      "amount": 8
+    },
+    {
+      "item": "modern_industrialization:digital_circuit",
+      "amount": 4
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid" : "modern_industrialization:soldering_alloy",
+      "amount" : 1500
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "ae2:controller",
+      "amount": 1
+    }
+  ]
+}

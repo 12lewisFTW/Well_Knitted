@@ -1,0 +1,14 @@
+{
+  "loader": "neoforge:composite",
+  "textures": {
+    "particle": "kubejs:block/paper_block"
+  },
+  "children": {
+    "main_cube": {
+      "parent": "kubejs:block/paper_block_solid"
+    },
+    "stray_paper": {
+      "parent": "kubejs:block/paper_block_mipped"
+    }
+  }
+}

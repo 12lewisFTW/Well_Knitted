@@ -1,0 +1,17 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "item": "neapolitan:banana_ice_cream_block"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "keep_held_item": false,
+  "results": [
+    {
+      "id": "neapolitan:banana_ice_cream"
+    }
+  ]
+}

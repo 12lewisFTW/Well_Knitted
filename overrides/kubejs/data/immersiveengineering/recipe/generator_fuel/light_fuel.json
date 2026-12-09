@@ -1,0 +1,5 @@
+{
+  "type": "immersiveengineering:generator_fuel",
+  "burnTime": 120,
+  "fluidTag": "c:light_fuel"
+}

@@ -1,0 +1,207 @@
+// kubejs/server_scripts/generate_food_selling.js
+const $DataComponents = Java.loadClass('net.minecraft.core.component.DataComponents')
+const $BuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+
+ServerEvents.loaded(event => {
+    try {
+        console.info('[FoodShop] Scanning all recipes for 3x3 compressible foods and crates...')
+
+        let NAMESPACE = 'kubejs'
+        let MACHINE_TYPE = 'shop'
+        let EU_PER_TICK = 2
+        let DURATION_TICKS = 60
+        let POINTS_PER_COPPER = 100
+        let MAX_INPUT_SLOTS = 4
+
+        let COIN_TIERS = [
+            { id: 'create_currency_shops:netherite_coin', value: 500 },
+            { id: 'create_currency_shops:gold_coin',      value: 100 },
+            { id: 'create_currency_shops:brass_coin',     value: 50 },
+            { id: 'create_currency_shops:zinc_coin',      value: 10 },
+            { id: 'create_currency_shops:iron_coin',      value: 5 },
+            { id: 'create_currency_shops:copper_coin',    value: 1 }
+        ]
+
+        let getStackId = (stack) => {
+            return $BuiltInRegistries.ITEM.getKey(stack.getItem()).toString()
+        }
+
+        let resolveIngredientStacks = (ing) => {
+            if (ing == null) return []
+            if (ing.items != null) return ing.items
+            return Ingredient.of(ing).stacks.toArray()
+        }
+
+        let compressibleFoods = {}      // itemId -> true (foods to skip)
+        let compressedCrateValues = {}  // crateItemId -> { stack: ItemStack, averageValue: number }
+        let registryAccess = event.server.registryAccess()
+
+        let allRecipes = event.server.recipeManager.getOrderedRecipes()
+        console.info(`[FoodShop] Inspecting ${allRecipes.size()} total recipes...`)
+
+        allRecipes.forEach(holder => {
+            try {
+                let recipe = holder.value()
+                let ingredients = recipe.getIngredients()
+
+                // Must have 9 non-empty slots (3x3 compression)
+                if (ingredients == null || ingredients.size() !== 9) return
+
+                // Output must be 1 crate/block
+                let result = recipe.getResultItem(registryAccess)
+                if (result == null || result.isEmpty() || result.getCount() !== 1) return
+
+                let slot0Items = resolveIngredientStacks(ingredients.get(0))
+                if (slot0Items == null || slot0Items.length === 0) return
+
+                let slot0Ids = {}
+                let slot0Count = 0
+                let minFoodAvgValue = Infinity
+                let hasValidFood = false
+
+                for (let i = 0; i < slot0Items.length; i++) {
+                    let stack = slot0Items[i]
+                    let id = getStackId(stack)
+                    if (!slot0Ids[id]) {
+                        slot0Ids[id] = true
+                        slot0Count++
+                    }
+
+                    let food = stack.get($DataComponents.FOOD)
+                    if (food != null) {
+                        let hunger = food.nutrition()
+                        let saturation = food.saturation()
+                        if (hunger > 0 || saturation > 0) {
+                            hasValidFood = true
+                            let avg = (hunger + saturation) / 2
+                            if (avg < minFoodAvgValue) {
+                                minFoodAvgValue = avg
+                            }
+                        }
+                    }
+                }
+
+                if (!hasValidFood) return
+
+                // Verify slots 1 through 8 match slot 0
+                for (let slot = 1; slot < 9; slot++) {
+                    let slotItems = resolveIngredientStacks(ingredients.get(slot))
+                    if (slotItems == null || slotItems.length !== slot0Count) return
+                    for (let j = 0; j < slotItems.length; j++) {
+                        if (!slot0Ids[getStackId(slotItems[j])]) return
+                    }
+                }
+
+                // Mark base food(s) to skip
+                Object.keys(slot0Ids).forEach(id => {
+                    compressibleFoods[id] = true
+                })
+
+                // Register the 3x3 output crate/block at 9x the base food's value
+                let resultId = getStackId(result)
+                let crateValue = minFoodAvgValue * 9
+
+                // Only add if the crate itself isn't already a standard food item
+                if (result.get($DataComponents.FOOD) == null) {
+                    if (!compressedCrateValues[resultId] || crateValue < compressedCrateValues[resultId].averageValue) {
+                        compressedCrateValues[resultId] = {
+                            stack: result,
+                            averageValue: crateValue
+                        }
+                    }
+                }
+            } catch (e) {}
+        })
+
+        let skippedList = Object.keys(compressibleFoods)
+        let crateList = Object.keys(compressedCrateValues)
+        console.info(`[FoodShop] Skipped ${skippedList.length} base foods -> Replaced with ${crateList.length} compressed crates/blocks: ${crateList.join(', ')}`)
+
+        let countGenerated = 0
+
+        // Helper to build and write the MI shop JSON for a given item and average point value
+        let writeShopRecipe = (itemId, maxStack, averageValue) => {
+            let maxTotalCapacity = maxStack * MAX_INPUT_SLOTS
+
+            let totalInputAmount = 1
+            if (averageValue < POINTS_PER_COPPER) {
+                totalInputAmount = Math.ceil(POINTS_PER_COPPER / averageValue)
+                if (totalInputAmount > maxTotalCapacity) return
+            }
+
+            let itemInputs = []
+            let remainingInput = totalInputAmount
+            while (remainingInput > 0) {
+                let slotAmount = Math.min(maxStack, remainingInput)
+                itemInputs.push({
+                    item: itemId,
+                    amount: slotAmount
+                })
+                remainingInput -= slotAmount
+            }
+
+            let remainingValue = Math.floor((averageValue * totalInputAmount) / POINTS_PER_COPPER)
+            if (remainingValue <= 0) return
+
+            let itemOutputs = []
+
+            COIN_TIERS.forEach(coin => {
+                if (remainingValue >= coin.value) {
+                    let count = Math.floor(remainingValue / coin.value)
+                    remainingValue %= coin.value
+
+                    while (count > 0) {
+                        let stackSize = Math.min(64, count)
+                        itemOutputs.push({
+                            item: coin.id,
+                            amount: stackSize
+                        })
+                        count -= stackSize
+                    }
+                }
+            })
+
+            let recipeJson = {
+                type: `modern_industrialization:${MACHINE_TYPE}`,
+                eu: EU_PER_TICK,
+                duration: DURATION_TICKS,
+                item_inputs: itemInputs,
+                item_outputs: itemOutputs
+            }
+
+            let safeFileName = itemId.replace(':', '_').replace('/', '_')
+            let filePath = `kubejs/data/${NAMESPACE}/recipe/${MACHINE_TYPE}/datagenerated/${safeFileName}.json`
+
+            JsonIO.write(filePath, recipeJson)
+            countGenerated++
+        }
+
+        // 2. Generate recipes for all non-compressible foods
+        $BuiltInRegistries.ITEM.forEach(item => {
+            let itemStack = item.getDefaultInstance()
+            let itemId = getStackId(itemStack)
+
+            if (compressibleFoods[itemId]) return
+
+            let food = itemStack.get($DataComponents.FOOD)
+            if (food == null) return
+
+            let hunger = food.nutrition()
+            let saturation = food.saturation()
+            if (hunger <= 0 && saturation <= 0) return
+
+            let averageValue = (hunger + saturation) / 2
+            writeShopRecipe(itemId, itemStack.getMaxStackSize(), averageValue)
+        })
+
+        // 3. Generate recipes for all captured 3x3 compressed food crates/blocks
+        crateList.forEach(crateId => {
+            let entry = compressedCrateValues[crateId]
+            writeShopRecipe(crateId, entry.stack.getMaxStackSize(), entry.averageValue)
+        })
+
+        console.info(`[FoodShop] Generated ${countGenerated} Modern Industrialization food shop JSON recipes!`)
+    } catch (err) {
+        console.error(`[FoodShop] Fatal error: ${err}`)
+    }
+})

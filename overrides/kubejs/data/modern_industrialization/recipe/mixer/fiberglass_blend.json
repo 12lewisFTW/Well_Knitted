@@ -1,0 +1,19 @@
+{
+  "type": "modern_industrialization:mixer",
+  "eu": 64,
+  "duration": 200,
+  "item_inputs": [
+    {
+    "item": "modern_industrialization:glass_fibers",
+    "amount": 1
+    },
+    {
+    "item": "kubejs:plastic_polymer",
+    "amount": 1
+    }
+  ],
+  "item_outputs": {
+    "item": "kubejs:fiberglass_blend",
+    "amount": 2
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "industrialforegoing:latex_processing_unit"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:bucket"
+    },
+    "F": {
+      "item": "modern_industrialization:steel_boiler"
+    },
+    "G": {
+      "tag": "c:storage_blocks/redstone"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "M": {
+      "item": "modern_industrialization:basic_machine_hull"
+    }
+  },
+  "pattern": [
+    "IGI",
+    "BMB",
+    "IFI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "industrialforegoing:latex_processing_unit"
+  }
+}

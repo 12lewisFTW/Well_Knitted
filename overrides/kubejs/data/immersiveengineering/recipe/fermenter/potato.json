@@ -1,0 +1,11 @@
+{
+  "type": "immersiveengineering:fermenter",
+  "energy": 640,
+  "fluid": {
+    "amount": 1200,
+    "id": "kubejs:crop_mash"
+  },
+  "input": {
+    "tag": "c:crop/mashable"
+  }
+}

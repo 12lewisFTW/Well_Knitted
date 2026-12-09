@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "silentgear:crimson_steel_dust"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "modern_industrialization:crimson_steel_tiny_dust"
+  }
+}

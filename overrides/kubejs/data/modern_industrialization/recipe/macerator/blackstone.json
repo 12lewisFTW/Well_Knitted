@@ -1,0 +1,28 @@
+{
+  "type": "modern_industrialization:macerator",
+  "duration": 300,
+  "eu": 2,
+  "item_inputs": [
+    {
+      "amount": 1,
+      "item": "minecraft:blackstone"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 1,
+      "item": "minecraft:gravel"
+    },
+    {
+      "amount": 1,
+      "item": "silentgear:raw_crimson_iron",
+      "probability": 0.1
+    },
+    {
+      "amount": 1,
+      "item": "modern_industrialization:quartz_crushed_dust",
+      "probability": 0.2
+    }
+
+  ]
+}

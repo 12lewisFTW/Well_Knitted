@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "IGI",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "tag": "c:plates/invar"
+    },
+    "G" : {
+      "tag" : "c:gears/brass"
+    },
+    "I" : {
+      "item" : "immersiveengineering:insulating_glass"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:heatproof_machine_casing"
+  }
+}

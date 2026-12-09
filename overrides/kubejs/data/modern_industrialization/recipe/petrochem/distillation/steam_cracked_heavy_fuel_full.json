@@ -1,0 +1,25 @@
+{
+  "type": "modern_industrialization:distillation_tower",
+  "duration": 100,
+  "eu": 80,
+  "fluid_inputs": [
+    {
+      "amount": 35,
+      "fluid": "modern_industrialization:steam_cracked_heavy_fuel"
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "amount": 25,
+      "fluid": "immersivepetroleum:diesel_sulfur"
+    },
+    {
+      "amount": 5,
+      "fluid": "immersivepetroleum:lubricant"
+    },
+    {
+      "amount": 10,
+      "fluid": "modern_industrialization:thick_fuel"
+    }
+  ]
+}

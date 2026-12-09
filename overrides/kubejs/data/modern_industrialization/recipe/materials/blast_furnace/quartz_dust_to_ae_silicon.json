@@ -1,0 +1,16 @@
+{
+  "type": "modern_industrialization:blast_furnace",
+  "eu": 16,
+  "duration": 80,
+
+  "item_inputs":[
+    {
+      "item": "extendedae:quartz_blend",
+      "amount": 1
+    }
+  ],
+  "item_outputs" : {
+    "item" : "ae2:silicon",
+    "amount" : 6
+  }
+}

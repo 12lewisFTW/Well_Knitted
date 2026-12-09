@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "p": {
+      "tag": "c:plates/steel"
+    },
+    "r": {
+      "item": "create:propeller"
+    },
+    "s": {
+      "tag": "c:sheetmetals/iron"
+    },
+    "w": {
+      "item": "modern_industrialization:copper_wire"
+    }
+  },
+  "pattern": [
+    "pwp",
+    "wsw",
+    "prp"
+  ],
+  "result": {
+    "count": 1,
+    "id": "immersiveengineering:furnace_heater"
+  }
+}

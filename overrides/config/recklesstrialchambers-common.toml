@@ -1,0 +1,10 @@
+#Trial spawners ignore entity spawn placement rules (light level, biome, height, block below, dimension, ...).
+#This covers vanilla rules and any rule modded mobs register through RegisterSpawnPlacementsEvent.
+ignoreSpawnPlacementRules = true
+#Trial spawners ignore the block_light_limit / sky_light_limit defined in their own spawn data.
+ignoreCustomSpawnRules = false
+#Trial spawners ignore Mob#checkSpawnObstruction (block collision and liquid checks).
+#Leaving this false is recommended, it is a physical placement check rather than a spawn restriction.
+ignoreSpawnObstruction = false
+#Undo spawn cancellations other mods apply through FinalizeSpawnEvent for trial spawner spawns.
+ignoreCancelledFinalizeSpawn = true

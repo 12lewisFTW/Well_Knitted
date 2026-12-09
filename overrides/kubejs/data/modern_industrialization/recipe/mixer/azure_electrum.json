@@ -1,0 +1,22 @@
+{
+  "type": "modern_industrialization:mixer",
+  "eu": 2400,
+  "duration": 400,
+  "item_inputs": [{
+    "item": "silentgear:azure_silver_dust",
+    "amount": 9
+  },
+  {
+    "tag": "c:dusts/ender_pearl",
+    "amount": 1
+  },
+  {
+    "tag": "c:dusts/gold",
+    "amount": 2
+  }
+  ],
+  "item_outputs": {
+    "item": "silentgear:azure_electrum_dust",
+    "amount": 3
+  }
+}

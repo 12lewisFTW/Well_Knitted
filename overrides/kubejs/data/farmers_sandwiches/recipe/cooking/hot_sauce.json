@@ -1,0 +1,28 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "farmers_sandwiches:sauce_bottle"
+  },
+  "cookingtime": 400,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "farmers_sandwiches:sea_salt"
+    },
+    {
+      "item": "farmers_sandwiches:crimson_pepper"
+    },
+    {
+      "item": "farmers_sandwiches:vinegar"
+    },
+	{
+      "item": "minecraft:crimson_fungus"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 4,
+    "id": "farmers_sandwiches:hot_sauce"
+  }
+}

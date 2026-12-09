@@ -1,0 +1,32 @@
+{
+  "type": "meadow:cooking",
+  "ingredients": [
+    {
+      "item": "minecraft:rotten_flesh"
+    },
+    {
+      "item": "minecraft:rotten_flesh"
+    },
+    {
+      "item": "minecraft:rotten_flesh"
+    },
+    {
+      "item": "minecraft:rotten_flesh"
+    },
+    {
+      "item": "minecraft:rotten_flesh"
+    },
+    {
+      "item": "minecraft:rotten_flesh"
+    }
+  ],
+  "liquid": {
+    "id": "meadow:water",
+    "amount": 2
+  },
+  "crafting_duration": 60,
+  "result": {
+    "id": "minecraft:leather",
+    "count": 2
+  }
+}

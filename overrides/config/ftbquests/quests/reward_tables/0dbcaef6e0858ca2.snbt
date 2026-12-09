@@ -1,0 +1,39 @@
+{
+	id: "0DBCAEF6E0858CA2"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			count: 16
+			id: "5C49C755D3EF097D"
+			item: {
+				count: 1
+				id: "create:asurine"
+			}
+		}
+		{
+			count: 16
+			id: "55E29C1522C2A97C"
+			item: {
+				count: 1
+				id: "create:ochrum"
+			}
+		}
+		{
+			count: 16
+			id: "2D89521D1EC3E76F"
+			item: {
+				count: 1
+				id: "create:crimsite"
+			}
+		}
+		{
+			count: 16
+			id: "7292847221A78497"
+			item: {
+				count: 1
+				id: "create:veridium"
+			}
+		}
+	]
+}

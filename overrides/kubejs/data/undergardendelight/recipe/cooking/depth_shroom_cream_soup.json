@@ -1,0 +1,29 @@
+{
+  "type": "farmersdelight:cooking",
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "undergarden:veil_mushroom"
+    },
+    {
+      "item": "undergarden:indigo_mushroom"
+    },
+    {
+      "item": "undergarden:blood_mushroom"
+    },
+    {
+      "item": "undergarden:ink_mushroom"
+    },
+    {
+      "tag": "c:foods/milk"
+    }
+  ],
+  "result": {
+    "id": "undergardendelight:depth_shroom_cream_soup"
+  },
+  "container": {
+    "id": "minecraft:bowl"
+  },
+  "experience": 1.0,
+  "cookingtime": 200
+}

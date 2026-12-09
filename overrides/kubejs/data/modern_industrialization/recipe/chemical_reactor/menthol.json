@@ -1,0 +1,23 @@
+{
+  "type": "modern_industrialization:chemical_reactor",
+  "eu": 16,
+  "duration": 300,
+  "item_inputs": [
+    {
+        "item": "neapolitan:mint_leaves",
+        "amount": 4
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "modern_industrialization:plant_oil",
+      "amount": 1000
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "fluid": "modern_industrialization:menthol",
+      "amount": 1000
+    }
+  ]
+}

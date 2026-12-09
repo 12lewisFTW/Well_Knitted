@@ -1,0 +1,35 @@
+{
+  "type": "createdieselgenerators:bulk_fermenting",
+  "ingredients": [
+    {
+      "tag": "c:crop/mashable"
+    },
+    {
+      "tag": "c:crop/mashable"
+    },
+    {
+      "tag": "c:crop/mashable"
+    },
+    {
+      "tag": "c:crop/mashable"
+    },
+    {
+      "item": "create:limestone"
+    },
+    {
+      "type": "fluid_stack",
+      "fluid": "minecraft:water",
+      "amount": 2000
+    }
+  ],
+  "processing_time": 200,
+  "results": [
+    {
+      "id": "kubejs:crop_mash",
+      "amount": 4000
+    },
+    {
+      "id": "create:limestone"
+    }
+  ]
+}

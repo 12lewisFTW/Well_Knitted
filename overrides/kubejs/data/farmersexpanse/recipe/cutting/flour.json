@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "brewery:dried_wheat"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 2,
+        "id": "farmersexpanse:wheat_flour"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/hammer"
+  }
+}

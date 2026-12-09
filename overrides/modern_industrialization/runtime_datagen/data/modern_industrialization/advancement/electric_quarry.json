@@ -1,0 +1,32 @@
+{
+  "parent": "modern_industrialization:electronic_circuit",
+  "criteria": {
+    "buildMultiblock": {
+      "conditions": {
+        "multiblock": {
+          "id": "modern_industrialization:electric_quarry"
+        }
+      },
+      "trigger": "modern_industrialization:built_multiblock"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.modern_industrialization.electric_quarry.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "modern_industrialization:electric_quarry"
+    },
+    "title": {
+      "translate": "advancements.modern_industrialization.electric_quarry"
+    }
+  },
+  "requirements": [
+    [
+      "buildMultiblock"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

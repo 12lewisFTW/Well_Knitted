@@ -1,0 +1,21 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "none",
+  "ingredients": [
+    {
+      "item": "neapolitan:strawberry_ice_cream"
+    },
+    {
+      "item": "neapolitan:vanilla_ice_cream"
+    },
+    {
+      "item": "neapolitan:chocolate_ice_cream"
+    }
+  ],
+  "results": [
+    {
+      "count": 3,
+      "id": "neapolitan:neapolitan_ice_cream"
+    }
+  ]
+}

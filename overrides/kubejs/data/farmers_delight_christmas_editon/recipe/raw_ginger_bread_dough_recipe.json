@@ -1,0 +1,22 @@
+{
+  "type": "farm_and_charm:crafting_bowl",
+  "ingredients": [
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "kubejs:brown_sugar"
+    },
+    {
+      "item": "create:wheat_flour"
+    },
+    {
+      "tag": "c:eggs"
+    }
+  ],
+  "result": {
+    "id": "farmers_delight_christmas_editon:raw_gingerbread_dough",
+    "count": 4
+  },
+  "experience": 0.2
+}

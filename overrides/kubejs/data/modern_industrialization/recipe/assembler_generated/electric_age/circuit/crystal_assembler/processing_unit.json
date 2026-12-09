@@ -1,0 +1,44 @@
+{
+  "type": "extendedae:crystal_assembler",
+  "input_fluid": {
+    "amount": 30,
+    "ingredient": {
+      "fluid": "modern_industrialization:soldering_alloy"
+    }
+  },
+  "input_items": [
+    {
+      "ingredient": {
+        "item": "modern_industrialization:processing_unit_board"
+      }
+    },
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "modern_industrialization:random_access_memory"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "modern_industrialization:memory_management_unit"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "modern_industrialization:arithmetic_logic_unit"
+      }
+    },
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "modern_industrialization:digital_circuit"
+      }
+    }
+  ],
+  "output": {
+    "count": 1,
+    "id": "modern_industrialization:processing_unit"
+  }
+}

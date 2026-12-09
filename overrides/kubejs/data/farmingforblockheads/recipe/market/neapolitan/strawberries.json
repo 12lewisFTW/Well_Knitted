@@ -1,0 +1,8 @@
+{
+  "type": "farmingforblockheads:market",
+  "category": "farmingforblockheads:seeds",
+  "preset": "neapolitan:seeds",
+  "result": {
+    "item": "neapolitan:strawberry_pips"
+  }
+}

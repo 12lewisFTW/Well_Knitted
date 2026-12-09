@@ -1,0 +1,15 @@
+{
+  "type": "modern_industrialization:vacuum_freezer",
+  "duration": 400,
+  "eu": 128,
+  "fluid_outputs": {
+    "fluid": "sgearmetalworks:molten_crimson_steel",
+    "amount": 90
+  },
+  "item_inputs": [
+    {
+      "amount": 1,
+      "item": "silentgear:crimson_steel_dust"
+    }
+  ]
+}

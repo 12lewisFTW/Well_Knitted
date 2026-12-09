@@ -1,0 +1,17 @@
+{
+  "type": "farm_and_charm:stove",
+  "ingredients": [
+    {
+      "item": "create:dough"
+    },
+    {
+      "item": "create:bar_of_chocolate"
+    }
+  ],
+  "result": {
+    "id": "minecraft:cookie",
+    "count": 8
+  },
+  "experience": 0.5,
+  "requiresLearning": false
+}

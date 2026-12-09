@@ -1,0 +1,21 @@
+{
+  "type": "modern_industrialization:melter",
+  "eu": 4,
+  "duration": 200,
+  "fluid_inputs": [
+    {
+      "fluid": "modern_industrialization:sugar_solution",
+      "amount": 1000
+    }
+  ],
+  "fluid_outputs": [
+  {
+    "fluid": "kubejs:liquid_sugar",
+    "amount": 900
+  },
+  {
+    "fluid": "modern_industrialization:steam",
+    "amount": 10000
+  }
+  ]
+}

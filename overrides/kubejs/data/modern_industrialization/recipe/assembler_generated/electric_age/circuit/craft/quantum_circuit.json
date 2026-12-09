@@ -1,0 +1,35 @@
+{
+  "type": "modern_industrialization:assembler",
+  "duration": 500,
+  "eu": 128,
+  "fluid_inputs": [
+    {
+      "fluid": "modern_industrialization:soldering_alloy",
+      "amount": 45
+    }
+  ],
+  "item_inputs": [
+    {
+      "amount": 4,
+      "item": "modern_industrialization:processing_unit"
+    },
+    {
+      "amount": 2,
+      "item": "modern_industrialization:cooling_cell"
+    },
+    {
+      "amount": 2,
+      "item": "modern_industrialization:qubit"
+    },
+    {
+      "amount": 1,
+      "item": "modern_industrialization:quantum_circuit_board"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 1,
+      "item": "modern_industrialization:quantum_circuit"
+    }
+  ]
+}

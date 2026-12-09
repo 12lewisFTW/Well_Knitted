@@ -1,0 +1,20 @@
+{
+  "type": "immersiveengineering:cloche",
+  "input": {
+    "item": "expandeddelight:cranberries"
+  },
+  "render": {
+    "type": "immersiveengineering:crop",
+    "block": "expandeddelight:cranberry_plant"
+  },
+  "results": [
+    {
+        "count": 3,
+        "id": "expandeddelight:cranberries"
+    }
+  ],
+  "soil": {
+    "item": "minecraft:mud"
+  },
+  "time": 24000
+}

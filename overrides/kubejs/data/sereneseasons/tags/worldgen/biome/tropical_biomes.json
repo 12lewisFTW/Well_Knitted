@@ -1,0 +1,22 @@
+{
+  "values": [
+	"minecraft:desert",
+	"minecraft:badlands",
+	"minecraft:wooded_badlands",
+	"minecraft:eroded_badlands",
+    "minecraft:savanna",
+    "minecraft:savanna_plateau",
+    "minecraft:windswept_savanna",
+	"minecraft:mangrove_swamp",
+	"minecraft:jungle",
+	"minecraft:sparse_jungle",
+	"minecraft:bamboo_jungle",
+	"minecraft:mushroom_fields",
+	"minecraft:warm_ocean",
+	"#c:is_hot/overworld",
+	"#c:is_desert",
+	"#c:is_savanna",
+	"#c:is_jungle",
+	"#tropicraft:in_tropicraft"
+  ]
+}

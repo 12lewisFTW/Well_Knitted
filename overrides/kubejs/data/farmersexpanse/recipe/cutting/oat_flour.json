@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "brewery:dried_oat"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 2,
+        "id": "farmersexpanse:oat_flour"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/hammer"
+  }
+}

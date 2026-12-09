@@ -1,0 +1,27 @@
+{
+  "type": "immersivepetroleum:distillation",
+  "byproducts": [
+    {
+      "chance": 1.00,
+      "output": {
+        "id": "immersivepetroleum:bitumen"
+      }
+    }
+  ],
+  "energy": 1024,
+  "input": {
+    "amount": 100,
+    "fluid": "modern_industrialization:thick_fuel"
+  },
+  "results": [
+    {
+      "amount": 80,
+      "id": "modern_industrialization:sulfuric_heavy_fuel"
+    },
+    {
+      "amount": 20,
+      "id": "industrialforegoing:sludge"
+    }
+  ],
+  "time": 80
+}

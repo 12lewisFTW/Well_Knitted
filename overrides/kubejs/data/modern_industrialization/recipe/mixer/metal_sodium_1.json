@@ -1,0 +1,33 @@
+{
+  "type": "modern_industrialization:mixer",
+  "eu": 16,
+  "duration": 300,
+  "item_inputs": [
+    {
+        "item": "modern_industrialization:sodium_magnesium_dust",
+        "amount": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "modern_industrialization:dioxane",
+      "amount": 1000
+    }
+  ],
+  "item_outputs": [
+    {
+        "item": "modern_industrialization:sodium_dust",
+        "amount": 1
+    },
+    {
+        "item": "modern_industrialization:magnesium_dust",
+        "amount": 1
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "fluid": "modern_industrialization:dioxane",
+      "amount": 1000
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+
+{
+  "type": "farm_and_charm:stove",
+  "ingredients": [
+    {
+      "item": "create:dough"
+    },
+    {
+      "item": "farmersdelight_extended:rice_flour"
+    },
+    {
+      "item": "twilightforest:liveroot"
+    }
+  ],
+  "result": {
+    "id": "twilightforest:shika_senbei",
+    "count": 4
+  },
+  "experience": 0.3,
+  "requiresLearning": false
+}

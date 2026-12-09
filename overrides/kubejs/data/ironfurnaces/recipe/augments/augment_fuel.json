@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#P#",
+    "PXP",
+    "#P#"
+  ],
+  "key": {
+    "#": {
+      "tag": "c:stones"
+    },
+    "P": {
+      "item": "immersiveengineering:insulating_glass"
+    },
+    "X": {
+      "tag": "c:dusts/redstone"
+    }
+  },
+  "result": {
+    "id": "ironfurnaces:augment_fuel"
+  }
+}

@@ -1,0 +1,13 @@
+{
+    "type":"minecraft:crafting_shaped",
+    "category":"misc",
+    "key":{
+        "#":{"item":"mekanism:thermal_evaporation_block"},
+        "G":{"item":"modern_industrialization:electronic_circuit"}
+    },
+    "pattern":[
+        "G",
+        "#"],
+    
+    "result":{
+        "count":1,"id":"mekanism:thermal_evaporation_controller"}}

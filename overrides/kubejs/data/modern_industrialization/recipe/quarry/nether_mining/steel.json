@@ -1,0 +1,58 @@
+{
+  "type": "modern_industrialization:quarry",
+  "eu": 8,
+  "duration": 200,
+  "item_inputs": {
+    "item": "modern_industrialization:steel_drill",
+    "amount": 1,
+    "probability": 0.03
+  },
+  "item_outputs": [
+    {
+      "item": "minecraft:soul_soil",
+      "amount": 20,
+      "probability": 0.05
+    },
+    {
+      "item": "minecraft:magma_block",
+      "amount": 5,
+      "probability": 0.05
+    },
+    {
+      "item": "minecraft:soul_sand",
+      "amount": 20,
+      "probability": 0.15
+    },
+    {
+      "item": "minecraft:ancient_debris",
+      "amount": 1,
+      "probability": 0.05
+    },
+    {
+      "item": "minecraft:glowstone",
+      "amount": 4,
+      "probability": 0.05
+    },
+    {
+      "item": "minecraft:nether_quartz_ore",
+      "amount": 6,
+      "probability": 0.3
+    },
+    {
+      "item": "silentgear:crimson_iron_ore",
+      "amount": 1,
+      "probability": 0.4
+    },
+    {
+      "item": "minecraft:nether_gold_ore",
+      "amount": 1,
+      "probability": 0.1
+    }
+  ],
+  "process_conditions": [
+    {
+      "type": "modern_industrialization:dimension",
+      "dimension": "minecraft:nether"
+    }
+  ]
+}

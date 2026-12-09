@@ -1,0 +1,16 @@
+{
+  "type": "modern_industrialization:blast_furnace",
+  "eu": 32,
+  "duration": 400,
+
+  "item_inputs":[
+    {
+        "item": "modern_industrialization:cryolite_dust",
+        "amount": 10
+    }
+  ],
+  "fluid_outputs" : {
+    "fluid" : "kubejs:molten_cryolite",
+    "amount" : 1000
+  }
+}

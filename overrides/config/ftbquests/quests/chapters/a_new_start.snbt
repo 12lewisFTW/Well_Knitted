@@ -1,0 +1,1994 @@
+{
+	autofocus_id: "18B03CC6A4666C99"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "a_new_start"
+	group: "092A1EA9F947A84D"
+	icon: {
+		id: "minecraft:grass_block"
+	}
+	id: "62C57AA2061F9D54"
+	images: [
+		{
+			alpha: 100
+			height: 20.0d
+			id: "0221787CA710DD69"
+			image: "minecraft:item/iron_pickaxe"
+			order: -10
+			rotation: 130.0d
+			width: 20.0d
+			x: 17.5d
+			y: -4.0d
+		}
+		{
+			alpha: 100
+			height: 20.0d
+			id: "102D1E6E8AAEBB71"
+			image: "minecraft:item/stone_pickaxe"
+			rotation: 150.0d
+			width: 20.0d
+			x: -13.0d
+			y: 3.0d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0E8693E3E99AE36A"]
+			disable_recipe_mod: true
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:cobblestone"
+			}
+			id: "4CC2EA83AEF1A24A"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "4F4C73EDFFF1EBF0"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:cobblestones)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7254C4FCFB86CA0D"]
+			disable_recipe_mod: true
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "47E20C3EF51FA221"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "1DE45883EC436C23"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:rods/natural/wooden)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1F59DDF1002EED47"]
+			dependency_requirement: "one_started"
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "18B03CC6A4666C99"
+			optional: true
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "03786084E1A58CC9"
+					item: { count: 1, id: "silentgear:stone_anvil" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "18C98499C1B20525"
+					type: "checkmark"
+				}
+			]
+			x: 0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["18B03CC6A4666C99"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "6B2499D217C0D588"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "11BB5BC3C55C3FD0"
+				item: { count: 1, id: "silentgear:template_board" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			disable_toast: true
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "278433D98245D14E"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "minecraft:oak_log"
+				}
+				id: "01B9448FF209358C"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"47E20C3EF51FA221"
+				"71176940AB963D43"
+			]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "1F59DDF1002EED47"
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "0A17E0DAEB2E8FA3"
+					item: { count: 1, id: "silentgear:crude_hammer" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "3BFBFA10AC437B83"
+					item: { count: 1, id: "silentgear:crude_knife" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"4CC2EA83AEF1A24A"
+				"278433D98245D14E"
+				"7D14B9E9792A963D"
+			]
+			dependency_requirement: "one_completed"
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "69838D81E07C4407"
+			optional: true
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					icon: {
+						id: "minecraft:cobblestone"
+					}
+					id: "1A3BB1316E255CF5"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:cobblestones)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					icon: {
+						id: "minecraft:oak_planks"
+					}
+					id: "101F3EB2149FE38F"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:planks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "0C53873D295DAB31"
+					item: { count: 1, id: "minecraft:prismarine_shard" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3BFBFA10AC437B83"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "silentgear:pickaxe_template"
+			}
+			id: "367C27F801AF69B8"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "69E7DE5AADDE33EA"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(silentgear:blueprints)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"20680F4EDADB7FBD"
+				"378CBEFF607BCD62"
+			]
+			dependency_requirement: "one_completed"
+			disable_toast: true
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "0EEA41906D5E8E8D"
+			optional: true
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "7DAB529968468A92"
+					item: { count: 1, id: "minecraft:kelp" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "77CA92352767BF9A"
+					item: { count: 1, id: "minecraft:string" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "1FCC9A63F522A670"
+					item: { count: 1, id: "farmersdelight:straw" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "216EFCBCB7E93DB6"
+					item: { count: 1, id: "silentgear:sinew_fiber" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0EEA41906D5E8E8D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "farmersdelight:rope"
+			}
+			id: "6E94063A36E0CAFF"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "26BA2BCBFF061668"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ropes)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0EEA41906D5E8E8D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			hide_dependency_lines: true
+			id: "132338CE08D5DD64"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "2ABF4FD28090E5EF"
+				item: { components: { "silentgear:material_list": [{ item: { count: 1, id: "minecraft:string" }, material: "silentgear:string" }] }, count: 1, id: "silentgear:binding" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0EEA41906D5E8E8D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			hide_dependency_lines: true
+			id: "1ADE0B81D6253A06"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "79AF9289E35AC568"
+				item: { components: { "silentgear:material_list": [{ item: { count: 1, id: "silentgear:sinew_fiber" }, material: "silentgear:sinew" }] }, count: 1, id: "silentgear:binding" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0EEA41906D5E8E8D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			hide_dependent_lines: true
+			id: "7C190B0C5CA52B00"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "57C6CBDDA7006761"
+				item: { components: { "silentgear:material_list": [{ item: { count: 1, id: "minecraft:kelp" }, material: "minecraft:seaweed" }] }, count: 1, id: "silentgear:binding" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6E94063A36E0CAFF"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			hide_dependency_lines: false
+			hide_dependent_lines: true
+			id: "1C2F3D89F70DF99D"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "494B4CA3053F837A"
+				item: { components: { "silentgear:material_list": [{ item: { count: 1, id: "farmersdelight:rope" }, material: "farmersdelight:rope" }] }, count: 1, id: "silentgear:binding" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["47E20C3EF51FA221"]
+			disable_toast: true
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			hide_dependency_lines: true
+			icon: {
+				id: "silentgear:rough_rod"
+			}
+			id: "7B8E046F12AB34B1"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "12EFD22EBEAA8554"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:rods/natural/wooden)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["57FF36A0731A8E24"]
+			disable_toast: true
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			hide_dependency_lines: true
+			id: "7D14B9E9792A963D"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "444B3EE7B541F4C5"
+				item: { count: 1, id: "projectvibrantjourneys:seashells" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"69838D81E07C4407"
+				"7B8E046F12AB34B1"
+				"132338CE08D5DD64"
+				"7C190B0C5CA52B00"
+				"1ADE0B81D6253A06"
+				"1C2F3D89F70DF99D"
+				"367C27F801AF69B8"
+			]
+			dependency_requirement: "one_completed"
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "silentgear:pickaxe"
+			}
+			id: "58C46027C2F53CBB"
+			shape: "octagon"
+			size: 2.4375d
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "15C70C77C7DF37AC"
+					item: { count: 1, id: "silentgear:pickaxe" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "487AFE02B2EC3BF0"
+					item: { count: 1, id: "silentgear:axe" }
+					match_components: "fuzzy"
+					optional_task: true
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "5515B149ECE3976E"
+					item: { count: 1, id: "silentgear:sword" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "43EE05B70100E428"
+					item: { count: 1, id: "silentgear:katana" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "6735E3FC3533D27C"
+					item: { count: 1, id: "silentgear:machete" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "5C7760E71302D988"
+					item: { count: 1, id: "silentgear:knife" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "76B2A7582E311D32"
+					item: { count: 1, id: "silentgear:dagger" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "599208467937E917"
+					item: { count: 1, id: "silentgear:spear" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "58FFB0162E71BFF2"
+					item: { count: 1, id: "silentgear:shovel" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "7961F947C6BE805C"
+					item: { count: 1, id: "silentgear:hammer" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["58C46027C2F53CBB"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "silentgear:saw"
+			}
+			id: "563F42812B2CE6D1"
+			shape: "pentagon"
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "25EAC60500944604"
+					item: { count: 1, id: "silentgear:saw" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "48FD03CDF7399233"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: -4.5d
+		}
+		{
+			disable_toast: true
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:grass_block"
+			}
+			id: "7254C4FCFB86CA0D"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "57FF36A0731A8E24"
+				type: "dimension"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			disable_toast: true
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "1584D3EF686D47C5"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "133442B1DFF90EF2"
+				item: { count: 1, id: "minecraft:raw_copper" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -8.0d
+		}
+		{
+			disable_toast: true
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "0887392232FD5597"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "13840BF53C1444D7"
+				item: { count: 1, id: "modern_industrialization:raw_tin" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"5DD239492A6B0287"
+				"1584D3EF686D47C5"
+			]
+			disable_toast: true
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "6927836FE7CD0318"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "1A8F81BD52D99B78"
+				item: { count: 1, id: "modern_industrialization:copper_dust" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"5DD239492A6B0287"
+				"0887392232FD5597"
+			]
+			disable_toast: true
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "4C014D4DE4F780D9"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "41CBF7F78F34FFB4"
+				item: { count: 1, id: "modern_industrialization:tin_dust" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"6927836FE7CD0318"
+				"4C014D4DE4F780D9"
+			]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "69C8CA452ED76DB4"
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "310D8ABD1B9AC59F"
+					item: { count: 1, id: "modern_industrialization:bronze_dust" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "3DD06C8099FAB32E"
+					item: { count: 1, id: "modern_industrialization:bronze_ingot" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["18B03CC6A4666C99"]
+			disable_toast: true
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			hide_dependency_lines: true
+			id: "5DD239492A6B0287"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "200A6F9940D2C0C5"
+				item: { count: 1, id: "silentgear:stone_anvil" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7254C4FCFB86CA0D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			hide_dependency_lines: false
+			id: "71176940AB963D43"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "79D207D13413A690"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(projectvibrant:ground_rocks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7254C4FCFB86CA0D"]
+			disable_toast: true
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "20680F4EDADB7FBD"
+			shape: "diamond"
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7254C4FCFB86CA0D"]
+			disable_toast: true
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "0E8693E3E99AE36A"
+			shape: "diamond"
+			x: -3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5DECE800CE919F58"
+				"66A3DC456C699659"
+			]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "5DED883C5F9A4C16"
+			rewards: [{
+				id: "17C0C084990EBA8C"
+				item: {
+					count: 1
+					id: "minecraft:diamond"
+				}
+				type: "item"
+			}]
+			size: 2.875d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "42EAF0BFD666EF9B"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -12.0d
+		}
+		{
+			dependencies: [
+				"69C8CA452ED76DB4"
+				"58C46027C2F53CBB"
+			]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "5DECE800CE919F58"
+			shape: "diamond"
+			size: 1.75d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "45A94775D0D47CAE"
+				item: { components: { "silentgear:material_list": [ { item: { count: 1, id: "modern_industrialization:bronze_ingot" }, material: "silentgear:bronze" }, { item: { count: 1, id: "modern_industrialization:bronze_ingot" }, material: "silentgear:bronze" }, { item: { count: 1, id: "modern_industrialization:bronze_ingot" }, material: "silentgear:bronze" } ] }, count: 1, id: "silentgear:pickaxe_head" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["5DECE800CE919F58"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "66A3DC456C699659"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "6B521C1579C22E8C"
+				item: { count: 1, id: "minecraft:raw_iron" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6B2499D217C0D588"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "3A57F4FE6D7BDD6E"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "74C682C9410FC0C0"
+				item: { count: 1, id: "silentgear:knife_template" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3A57F4FE6D7BDD6E"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "378CBEFF607BCD62"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					components: {
+						"!minecraft:attribute_modifiers": { }
+						"minecraft:item_name": "{\"translate\":\"item.silentgear.knife.nameProper\",\"with\":[{\"translate\":\"material.silentgear.wood\"}]}"
+						"silentgear:construction": {
+							broken_count: 0
+							example: 0b
+							parts: [
+								{
+									item: {
+										components: {
+											"silentgear:material_list": [{
+												item: {
+													count: 1
+													id: "minecraft:oak_planks"
+												}
+												material: "silentgear:wood"
+											}]
+										}
+										count: 1
+										id: "silentgear:knife_blade"
+									}
+									part: "silentgear:knife_blade"
+								}
+								{
+									item: {
+										components: {
+											"silentgear:material_list": [{
+												item: {
+													count: 1
+													id: "minecraft:oak_planks"
+												}
+												material: "silentgear:wood"
+											}]
+										}
+										count: 1
+										id: "silentgear:rod"
+									}
+									part: "silentgear:rod"
+								}
+							]
+							repairedCount: 0
+						}
+						"silentgear:model_index": 2
+						"silentgear:model_key": "knife:knife_blade{wood},rod{wood},"
+						"silentgear:properties": {
+							"silentgear:armor_durability": 8.0f
+							"silentgear:attack_damage": 1.0f
+							"silentgear:attack_reach": 0.0f
+							"silentgear:attack_speed": 2.4f
+							"silentgear:block_reach": 0.0f
+							"silentgear:charging_value": 0.6f
+							"silentgear:durability": 73.75f
+							"silentgear:enchantment_value": 15.0f
+							"silentgear:harvest_speed": 2.0f
+							"silentgear:harvest_tier": {
+								incorrect_blocks_for_tool: "silentgear:incorrect_for_wood_tools"
+								level_hint: "0"
+								name: "wood"
+							}
+							"silentgear:magic_damage": 0.0f
+							"silentgear:rarity": 1.0f
+							"silentgear:repair_efficiency": 2.0f
+							"silentgear:repair_value": 0.25f
+							"silentgear:traits": [
+								{
+									conditions: [ ]
+									level: 1
+									trait: "silentgear:flammable"
+								}
+								{
+									conditions: [{
+										gear_type: "silentgear:tool"
+										type: "silentgear:gear_type"
+									}]
+									level: 1
+									trait: "silentgear:jagged"
+								}
+								{
+									conditions: [ ]
+									level: 2
+									trait: "silentgear:flexible"
+								}
+							]
+						}
+					}
+					id: "silentgear:knife"
+				}
+				id: "649C6343D24B182C"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:tools/knife)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"69C8CA452ED76DB4"
+				"02E455E0AB73696D"
+			]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "139D103CF59DE794"
+			tasks: [{
+				count: 8L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "27B8139583567428"
+				item: { count: 1, id: "immersiveengineering:alloybrick" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["542F4CF7A3770517"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "02E455E0AB73696D"
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "24D552792A987B6A"
+					item: { count: 1, id: "hexalia:mortar_and_pestle" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "39D9D4CFBDB81079"
+					item: { count: 1, id: "lilis_pottery:yellow_clay_ball" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: -10.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "542F4CF7A3770517"
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "2D8E27D05951E3FE"
+					item: { count: 1, id: "minecraft:sand" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "2D743CAE19C74A9F"
+					item: { count: 1, id: "minecraft:clay_ball" }
+					type: "item"
+				}
+			]
+			x: -6.5d
+			y: -10.0d
+		}
+		{
+			dependencies: [
+				"66A3DC456C699659"
+				"139D103CF59DE794"
+			]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "1D7299EDF0E04F00"
+			rewards: [{
+				count: 2
+				id: "14A32480309F5E33"
+				item: {
+					count: 1
+					id: "minecraft:iron_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "500BD1E647306ABD"
+					item: { count: 1, id: "minecraft:raw_iron" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "45B7FD3DB5F14464"
+					item: { count: 1, id: "paganbless:cinnabar" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -12.0d
+		}
+		{
+			dependencies: [
+				"075A6446653DB19C"
+				"6E94063A36E0CAFF"
+			]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "48B26528D9BAA7E6"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "6D40E7EEEBBF2429"
+				item: { components: { "sophisticatedcore:number_of_inventory_slots": 18, "sophisticatedcore:number_of_upgrade_slots": 0 }, count: 1, id: "sophisticatedbackpacks:backpack" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"48B26528D9BAA7E6"
+				"02B8C6C08C1B659D"
+			]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "20627B161A3BE2A2"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "72553248D4E5906C"
+				item: { components: { "sophisticatedcore:number_of_inventory_slots": 27, "sophisticatedcore:number_of_upgrade_slots": 1 }, count: 1, id: "sophisticatedbackpacks:copper_backpack" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["66A3DC456C699659"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "7D922B521F5749A2"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "6A4C1367B9CB522D"
+				item: { count: 1, id: "modern_industrialization:forge_hammer" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -10.0d
+		}
+		{
+			dependencies: [
+				"7D922B521F5749A2"
+				"3DD06C8099FAB32E"
+			]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "02B8C6C08C1B659D"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "738DF54432FB62A5"
+				item: { count: 1, id: "modern_industrialization:bronze_plate" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -8.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "075A6446653DB19C"
+			tasks: [
+				{
+					entity: "minecraft:cow"
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "06940172CB139B76"
+					type: "kill"
+					value: 1L
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "2ECF35E3C168E5CA"
+					item: { count: 1, id: "vegandelight:leather_substitute" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -5.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "2749DC10EF1D4BCB"
+			invisible: true
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "690DE6A15F069FBE"
+				item: { count: 1, id: "supplementaries:sack" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+	]
+}

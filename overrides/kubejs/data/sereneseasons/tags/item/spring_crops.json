@@ -1,0 +1,31 @@
+{
+  "replace": false,
+  "values": [
+	"#sereneseasons:year_round_crops",
+	"minecraft:birch_sapling",
+	"minecraft:spruce_sapling",
+	"minecraft:cherry_sapling",
+	"minecraft:azalea",
+	"minecraft:flowering_azalea",
+	"minecraft:sweet_berries",
+	"minecraft:bamboo",
+	"minecraft:carrot",
+	"minecraft:potato",
+	"silentgear:flax_seeds",
+	"silentgear:fluffy_seeds",
+	"immersiveengineering:seed",
+	"#vinery:grape_seeds",
+	"farm_and_charm:oat_seeds",
+	"farm_and_charm:barley_seeds",
+	"farm_and_charm:lettuce_seeds",
+	"farm_and_charm:kernels",
+	"neapolitan:mint_sprout",
+	"neapolitan:adzuki_beans",
+	"neapolitan:strawberry_pips",
+	"vinery:dark_cherry_sapling",
+	"vinery:apple_tree_sapling",
+	"#paganbless:herb_plants",
+	"undergarden:underbeans"
+
+  ]
+}

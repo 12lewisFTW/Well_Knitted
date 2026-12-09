@@ -1,0 +1,23 @@
+{
+  "type": "modern_industrialization:mixer",
+  "eu": 2,
+  "duration": 100,
+  "item_inputs": {
+    "item": "minecraft:paper",
+    "amount": 1
+  },
+  "fluid_inputs": [
+    {
+      "fluid": "modern_industrialization:synthetic_rubber",
+      "amount": 100
+    },
+    {
+      "fluid": "industrialforegoing:latex",
+      "amount": 10
+    }
+  ],
+  "item_outputs": {
+    "item": "modern_industrialization:rubber_sheet",
+    "amount": 24
+  }
+}

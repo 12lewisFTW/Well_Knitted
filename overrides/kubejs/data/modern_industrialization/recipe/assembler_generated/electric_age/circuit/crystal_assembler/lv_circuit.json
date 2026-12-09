@@ -1,0 +1,63 @@
+{
+  "type": "extendedae:crystal_assembler",
+  "input_items": [
+    {
+      "amount": 64,
+      "ingredient": {
+        "item": "modern_industrialization:analog_circuit_board"
+      }
+    },
+    {
+      "amount": 64,
+      "ingredient": {
+        "item": "modern_industrialization:inductor"
+      }
+    },
+    {
+      "amount": 64,
+      "ingredient": {
+        "item": "modern_industrialization:copper_wire"
+      }
+    },
+    {
+      "amount": 64,
+      "ingredient": {
+        "item": "modern_industrialization:copper_wire"
+      }
+    },
+    {
+      "amount": 64,
+      "ingredient": {
+        "item": "modern_industrialization:copper_wire"
+      }
+    },
+    {
+      "amount": 64,
+      "ingredient": {
+        "item": "modern_industrialization:capacitor"
+      }
+    },
+    {
+      "amount": 64,
+      "ingredient": {
+        "item": "modern_industrialization:capacitor"
+      }
+    },
+    {
+      "amount": 64,
+      "ingredient": {
+        "item": "modern_industrialization:resistor"
+      }
+    },
+    {
+      "amount": 64,
+      "ingredient": {
+        "item": "modern_industrialization:resistor"
+      }
+    }
+  ],
+  "output": {
+    "count": 64,
+    "id": "modern_industrialization:analog_circuit"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "modern_industrialization:chemical_reactor",
+  "eu": 16,
+  "duration": 100,
+  "fluid_inputs": [
+    {
+        "fluid": "modern_industrialization:bisphenol",
+        "amount": 1000
+    },
+    {
+        "fluid": "modern_industrialization:epichlorohydrin",
+        "amount": 1000
+    },
+    {
+        "fluid": "modern_industrialization:sodium_hydroxide",
+        "amount": 1000,
+        "probability": 0.0
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "fluid": "modern_industrialization:epoxy_resin",
+      "amount": 2000
+    }
+  ]
+}

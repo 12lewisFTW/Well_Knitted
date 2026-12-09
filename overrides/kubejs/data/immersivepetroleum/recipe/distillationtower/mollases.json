@@ -1,0 +1,25 @@
+{
+  "type": "immersivepetroleum:distillation",
+  "byproducts": [],
+  "energy": 1024,
+  "input": {
+    "amount": 250,
+    "fluid": "kubejs:molasses"
+  },
+  "results": [
+    {
+      "amount": 4000,
+      "id": "modern_industrialization:steam"
+    },    
+    {
+      "amount": 50,
+      "id": "kubejs:liquid_sugar"
+    },
+    {
+      "amount": 200,
+      "id": "kubejs:liquid_brown_sugar"
+    }
+
+  ],
+  "time": 80
+}

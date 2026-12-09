@@ -1,0 +1,27 @@
+{
+  "type": "immersivepetroleum:distillation",
+  "byproducts": [],
+  "energy": 1024,
+  "input": {
+    "amount": 100,
+    "fluid": "modern_industrialization:shale_oil"
+  },
+  "results": [
+    {
+      "amount": 5,
+      "id": "modern_industrialization:helium"
+    },     
+    {
+      "amount": 35,
+      "id": "modern_industrialization:sulfuric_heavy_fuel"
+    },   
+    {
+      "amount": 60,
+      "id": "modern_industrialization:crude_oil"
+    }
+
+
+
+  ],
+  "time": 80
+}

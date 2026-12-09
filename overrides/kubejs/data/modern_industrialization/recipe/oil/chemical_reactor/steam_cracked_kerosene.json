@@ -1,0 +1,21 @@
+{
+  "type": "modern_industrialization:chemical_reactor",
+  "eu": 16,
+  "duration": 300,
+  "fluid_inputs": [
+    {
+      "fluid": "immersivepetroleum:kerosene",
+      "amount": 1000
+    },
+    {
+      "fluid": "modern_industrialization:steam",
+      "amount": 100
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "fluid": "modern_industrialization:steam_cracked_kerosene",
+      "amount": 1000
+    }
+  ]
+}

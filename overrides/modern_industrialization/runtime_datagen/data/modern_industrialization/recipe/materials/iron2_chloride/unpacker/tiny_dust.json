@@ -1,0 +1,17 @@
+{
+  "type": "modern_industrialization:unpacker",
+  "duration": 200,
+  "eu": 2,
+  "item_inputs": [
+    {
+      "amount": 1,
+      "tag": "c:dusts/iron2_chloride"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 9,
+      "item": "modern_industrialization:iron2_chloride_tiny_dust"
+    }
+  ]
+}

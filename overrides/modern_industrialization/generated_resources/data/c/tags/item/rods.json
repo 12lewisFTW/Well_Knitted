@@ -1,0 +1,28 @@
+{
+  "remove": [],
+  "values": [
+    "#c:rods/aluminum",
+    "#c:rods/aluminum_steel",
+    "#c:rods/andesite_alloy",
+    "#c:rods/brass",
+    "#c:rods/bronze",
+    "#c:rods/cadmium",
+    "#c:rods/constantan",
+    "#c:rods/copper",
+    "#c:rods/crimson_steel",
+    "#c:rods/enderium",
+    "#c:rods/fiery",
+    "#c:rods/gold",
+    "#c:rods/he_mox",
+    "#c:rods/he_uranium",
+    "#c:rods/invar",
+    "#c:rods/iron",
+    "#c:rods/le_mox",
+    "#c:rods/le_uranium",
+    "#c:rods/stainless_steel",
+    "#c:rods/steel",
+    "#c:rods/tin",
+    "#c:rods/titanium",
+    "#c:rods/uranium"
+  ]
+}

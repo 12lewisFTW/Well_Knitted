@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "twilightforest:mazestone_brick"
+    },
+    "F": {
+      "tag": "c:plates/fiery"
+    },
+    "S": {
+      "item": "twilightforest:ironwood_shovel"
+    },
+    "W": {
+      "item": "farmersdelight:cooking_pot"
+    }
+  },
+  "pattern": [
+    "BSB",
+    "FWF",
+    "FFF"
+  ],
+  "result": {
+    "count": 1,
+    "id": "twilightdelight:fiery_cooking_pot"
+  }
+}

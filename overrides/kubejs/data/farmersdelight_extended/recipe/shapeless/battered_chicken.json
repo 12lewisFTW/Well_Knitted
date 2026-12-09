@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "farmersdelight:chicken_cuts"
+    },
+    {
+      "item": "farmersexpanse:batter"
+    }
+  ],
+  "result": {
+    "id": "farmersdelight_extended:battered_chicken"
+  }
+}

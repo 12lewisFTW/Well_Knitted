@@ -1,0 +1,17 @@
+{
+  "type": "modern_industrialization:compressor",
+  "duration": 500,
+  "eu": 64,
+  "item_inputs": [
+    {
+      "amount": 2,
+      "item": "kubejs:fiberglass_blend"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 1,
+      "item": "kubejs:fiberglass_board"
+    }
+  ]
+}

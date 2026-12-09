@@ -1,0 +1,20 @@
+{
+  "type": "farm_and_charm:stove",
+  "ingredients": [
+    {
+      "item": "create:dough"
+    },
+    {
+      "tag": "c:foods/banana"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "id": "neapolitan:banana_bread",
+    "count": 1
+  },
+  "experience": 0.3,
+  "requiresLearning": false
+}

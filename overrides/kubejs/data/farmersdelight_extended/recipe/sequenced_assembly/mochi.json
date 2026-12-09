@@ -1,0 +1,57 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "farmersdelight_extended:rice_flour"
+  },
+  "loops": 5,
+  "results": [
+    {
+      "id": "farmersdelight_extended:mochi"
+    }
+  ],
+  "sequence": [
+        {
+      "type": "create:filling",
+      "ingredients": [
+        { "item": "farmersdelight_extended:unprocessed_mochi" },
+        { "type": "neoforge:single",
+         "amount": 10,
+         "fluid": "minecraft:water" }
+      ],
+      "results": [
+        { "id": "farmersdelight_extended:unprocessed_mochi" }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        { "item": "farmersdelight_extended:unprocessed_mochi" },
+        { "item": "minecraft:sugar" }
+      ],
+      "results": [
+        { "id": "farmersdelight_extended:unprocessed_mochi" }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        { "item": "farmersdelight_extended:unprocessed_mochi" }
+      ],
+      "results": [
+        { "id": "farmersdelight_extended:unprocessed_mochi" }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        { "item": "farmersdelight_extended:unprocessed_mochi" }
+      ],
+      "results": [
+        { "id": "farmersdelight_extended:unprocessed_mochi" }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "farmersdelight_extended:unprocessed_mochi"
+  }
+}

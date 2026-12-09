@@ -1,0 +1,11 @@
+{
+  "type": "twilightforest:drying",
+  "filter_time": 3600,
+  "input": {
+    "tag": "c:foods/banana"
+  },
+  "result": {
+    "count": 1,
+    "id": "neapolitan:dried_banana"
+  }
+}

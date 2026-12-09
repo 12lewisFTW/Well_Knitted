@@ -1,0 +1,40 @@
+{
+  "type": "createdieselgenerators:bulk_fermenting",
+  "ingredients": [
+    {
+      "tag": "c:seeds"
+    },
+    {
+      "tag": "c:seeds"
+    },
+    {
+      "tag": "c:seeds"
+    },
+    {
+      "tag": "c:seeds"
+    },
+    {
+      "item": "create:limestone"
+    },
+    {
+      "type": "fluid_stack",
+      "fluid": "minecraft:water",
+      "amount": 2000
+    }
+  ],
+  "processing_time": 200,
+  "results": [
+    {
+      "id": "kubejs:crop_mash",
+      "amount": 4000
+    },
+    {
+        "id": "modern_industrialization:plant_oil",
+        "amount": 500,
+        "chance": 0.5
+    },
+    {
+      "id": "create:limestone"
+    }
+  ]
+}

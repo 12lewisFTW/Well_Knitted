@@ -1,0 +1,20 @@
+{
+  "type": "silentgear:tool_action",
+  "damage_to_tool": 5,
+  "ingredient": {
+    "item": "modern_industrialization:lignite_coal"
+  },
+  "result": {
+    "count": 1,
+    "id": "modern_industrialization:lignite_coal_dust"
+  },
+  "sound": {
+    "pitch": 1.0,
+    "pitch_deviation": 0.1,
+    "sound": "silentgear:block.silentgear.stone_anvil.hammer",
+    "volume": 1.0
+  },
+  "tool": {
+    "tag": "c:tools/hammer"
+  }
+}

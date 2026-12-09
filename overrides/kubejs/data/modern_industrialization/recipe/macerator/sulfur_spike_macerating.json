@@ -1,0 +1,22 @@
+{
+  "type": "modern_industrialization:macerator",
+  "duration": 300,
+  "eu": 2,
+  "item_inputs": [
+    {
+      "amount": 1,
+      "item": "minecraft:sulfur_spike"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 1,
+      "item": "mekanism:dust_sulfur"
+    },
+    {
+      "amount": 1,
+      "item": "mekanism:dust_sulfur",
+      "probability": 0.2
+    }
+  ]
+}

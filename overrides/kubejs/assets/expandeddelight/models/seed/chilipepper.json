@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer1": "expandeddelight:item/chili_pepper_seeds",
+    "layer0": "minecraft:item/paper"
+  }
+}

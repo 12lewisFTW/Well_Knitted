@@ -1,0 +1,21 @@
+{
+  "type": "modern_industrialization:chemical_reactor",
+  "eu": 16,
+  "duration": 300,
+  "fluid_inputs": [
+    {
+      "fluid": "modern_industrialization:toluene",
+      "amount": 1000
+    },
+    {
+      "fluid": "modern_industrialization:chlorine",
+      "amount": 1600
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "fluid": "modern_industrialization:benzotrichloride",
+      "amount": 1000
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+    "values": [
+        "mi_tweaks:large_melter",
+        "mi_tweaks:large_solidifier",
+        "mi_tweaks:large_cutting_machine",
+        "mi_tweaks:large_assembler",
+        "mi_tweaks:large_compressor",
+        "mi_tweaks:large_centrifuge",
+        "mi_tweaks:large_macerator",
+        "mi_tweaks:large_chemical_reactor",
+        "mi_tweaks:large_mixer",
+        "mi_tweaks:large_packer",
+        "mi_tweaks:large_unpacker",
+        "mi_tweaks:steam_shop",
+        "mi_tweaks:electric_shop",
+        "#c:ores/iron",
+        "projectvibrantjourneys:ferrous_gravel"
+    ]
+}

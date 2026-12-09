@@ -1,0 +1,21 @@
+{
+  "type": "expandeddelight:juicing",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bucket"
+  },
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "mekanism:block_bio_fuel"
+    },
+    {
+      "item": "mekanism:block_bio_fuel"
+    }
+  ],
+  "recipe_book_tab": "drinks",
+  "result": {
+    "count": 1,
+    "id": "modern_industrialization:plant_oil_bucket"
+  }
+}

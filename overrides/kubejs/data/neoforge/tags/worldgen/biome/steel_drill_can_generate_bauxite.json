@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#c:is_hot"
+  ],
+  "remove": [
+    "#c:is_desert",
+    "#c:is_underground"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "modern_industrialization:melter",
+  "eu": 4,
+  "duration": 300,
+  "fluid_inputs": {
+    "fluid": "modern_industrialization:raw_synthetic_oil",
+    "amount": 100
+  },
+  "fluid_outputs": {
+    "fluid": "modern_industrialization:synthetic_oil",
+    "amount": 100
+  },
+  "process_conditions": [
+    {
+      "type": "modern_industrialization:adjacent_block",
+      "block": "railcraft:high_pressure_steam_boiler_tank",
+      "position": "below"
+    }
+  ]
+}

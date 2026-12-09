@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ASA",
+    "ZBZ",
+    "ZZZ"
+  ],
+  "key": {
+    "A": {
+      "item": "modern_industrialization:andesite_alloy_bolt"
+    },
+    "S": {
+      "item": "modern_industrialization:andesite_alloy_rod"
+    },
+    "B": {
+      "tag": "c:barrels/wooden"
+    },
+    "Z": {
+      "tag": "c:plates/iron"
+    }
+  },
+  "result": {
+    "id": "createdieselgenerators:canister",
+    "count": 1
+  }
+}

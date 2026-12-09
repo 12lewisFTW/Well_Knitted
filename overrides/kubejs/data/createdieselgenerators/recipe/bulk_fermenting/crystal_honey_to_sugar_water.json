@@ -1,0 +1,20 @@
+{
+  "type": "createdieselgenerators:bulk_fermenting",
+  "ingredients": [
+    {
+      "item": "extended_industrialization:crystallized_honey"
+    },
+    {
+      "type": "fluid_stack",
+      "fluid": "minecraft:water",
+      "amount": 1000
+    }
+  ],
+  "processing_time": 80,
+  "results": [
+    {
+      "id": "modern_industrialization:sugar_solution",
+      "amount": 1000
+    }
+  ]
+}

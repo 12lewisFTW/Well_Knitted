@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#X#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "c:plates/iron"
+    },
+    "X": {
+       "item": "ironfurnaces:copper_furnace"
+    }
+  },
+  "result": {
+    "id": "ironfurnaces:iron_furnace"
+  }
+}

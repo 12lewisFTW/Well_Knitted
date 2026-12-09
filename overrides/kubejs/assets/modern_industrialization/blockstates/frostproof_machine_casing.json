@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "": {
+      "model": "minecraft:block/air"
+    }
+  },
+  
+  "athena:loader": "athena:ctm",
+  "ctm_textures": {
+    "center": "modern_industrialization:block/frostproof_machine_casing/ctm/particle",
+    "empty": "modern_industrialization:block/frostproof_machine_casing/ctm/empty",
+    "horizontal": "modern_industrialization:block/frostproof_machine_casing/ctm/horizontal",
+    "particle": "modern_industrialization:block/frostproof_machine_casing/ctm/center",
+    "vertical": "modern_industrialization:block/frostproof_machine_casing/ctm/vertical"
+  }
+}

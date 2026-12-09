@@ -1,0 +1,16 @@
+{
+  "type": "treetap:tap_extract",
+  "log": {
+    "item": "minecraft:spruce_log"
+  },
+  "required_block_count": 6,
+  "processing_time": 2400,
+  "result": {
+    "id": "industrialforegoing:latex_bucket"
+  },
+  "collect_bucket": true,
+  "display_fluid": {
+    "fluid": "industrialforegoing:latex"
+  },
+  "particle_color": "#f9f9fb"
+}

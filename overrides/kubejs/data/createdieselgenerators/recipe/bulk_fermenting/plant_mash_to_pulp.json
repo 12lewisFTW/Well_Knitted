@@ -1,0 +1,35 @@
+{
+  "type": "createdieselgenerators:bulk_fermenting",
+  "ingredients": [
+    {
+      "type": "fluid_stack",
+      "fluid": "kubejs:plant_mash",
+      "amount": 2000
+    },
+    {
+      "item": "create:limestone"
+    }
+  ],
+  "processing_time": 200,
+  "results": [
+    {
+      "id": "kubejs:crop_mash",
+      "amount": 200
+    },
+    {
+        "id": "create:pulp"
+    },
+    {
+        "id": "create:pulp"
+    },
+    {
+        "id": "minecraft:water",
+        "amount": 2000
+    },
+    {
+      "id": "create:limestone"
+    }
+
+
+  ]
+}

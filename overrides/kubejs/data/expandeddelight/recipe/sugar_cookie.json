@@ -1,0 +1,17 @@
+{
+  "type": "farm_and_charm:stove",
+  "ingredients": [
+    {
+      "item": "create:dough"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "id": "expandeddelight:sugar_cookie",
+    "count": 8
+  },
+  "experience": 0.5,
+  "requiresLearning": false
+}

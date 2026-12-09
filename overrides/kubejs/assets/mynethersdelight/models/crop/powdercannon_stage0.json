@@ -1,0 +1,6 @@
+{
+  "parent": "agricraft:crop/bamboo_shoot0",
+  "textures": {
+    "crop": "mynethersdelight:block/powdery_cannon_stage0"
+  }
+}

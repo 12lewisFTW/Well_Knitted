@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "tag": "c:plates/platinum"
+    },
+    "b": {
+      "item": "create:mechanical_piston"
+    },
+    "c": {
+      "item": "create:mechanical_arm"
+    },
+    "d": {
+      "item": "modern_industrialization:assembler"
+    }
+  },
+  "pattern": [
+    "aba",
+    "c c",
+    "ada"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ae2:inscriber"
+  }
+}

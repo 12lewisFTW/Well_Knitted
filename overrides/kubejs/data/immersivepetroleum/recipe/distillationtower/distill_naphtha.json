@@ -1,0 +1,28 @@
+{
+  "type": "immersivepetroleum:distillation",
+  "byproducts": [],
+  "energy": 1024,
+  "input": {
+    "amount": 15,
+    "fluid": "modern_industrialization:naphtha"
+  },
+  "results": [
+    {
+      "amount": 4,
+      "id": "modern_industrialization:toluene"
+    },
+    {
+      "amount": 4,
+      "id": "modern_industrialization:benzene"
+    },
+    {
+      "amount": 4,
+      "id": "modern_industrialization:acetylene"
+    },
+    {
+      "amount": 3,
+      "id": "immersivepetroleum:benzol"
+    }
+  ],
+  "time": 80
+}

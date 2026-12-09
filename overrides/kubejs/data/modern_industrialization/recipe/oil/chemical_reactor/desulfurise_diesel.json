@@ -1,0 +1,25 @@
+{
+  "type": "modern_industrialization:chemical_reactor",
+  "eu": 16,
+  "duration": 300,
+  "fluid_inputs": [
+    {
+      "fluid": "immersivepetroleum:diesel_sulfur",
+      "amount": 3000
+    },
+    {
+      "fluid": "modern_industrialization:hydrogen",
+      "amount": 500
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "fluid": "immersivepetroleum:diesel",
+      "amount": 3000
+    },
+    {
+      "fluid": "modern_industrialization:sulfuric_acid",
+      "amount": 500
+    }
+  ]
+}

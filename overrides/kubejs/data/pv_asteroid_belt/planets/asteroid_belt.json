@@ -1,0 +1,10 @@
+{
+  "dimension": "pv_asteroid_belt:asteroid_belt",
+  "gravity": 0.5,
+  "orbit": "pv_asteroid_belt:asteroid_belt_orbit",
+  "oxygen": false,
+  "solar_power": 2.5,
+  "solar_system": "ad_astra:solar_system",
+  "temperature": -50,
+  "tier": 3
+}

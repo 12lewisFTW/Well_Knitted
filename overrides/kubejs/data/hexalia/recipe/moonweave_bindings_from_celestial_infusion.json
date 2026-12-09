@@ -1,0 +1,23 @@
+{
+  "type": "hexalia:natures_ritual",
+  "center": {
+    "item": "hexalia:silkweave_bindings"
+  },
+  "energy_cost": 5,
+  "offerings": [
+    {
+      "item": "hexalia:celestial_crystal"
+    },
+    {
+      "item": "hexalia:silk_fiber"
+    },
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "item": "minecraft:diamond"
+    }
+  ],
+  "output": "hexalia:moonweave_bindings",
+  "ritual_kind": "celestial"
+}

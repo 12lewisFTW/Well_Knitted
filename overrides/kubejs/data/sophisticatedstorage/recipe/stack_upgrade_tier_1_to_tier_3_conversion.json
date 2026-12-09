@@ -1,0 +1,35 @@
+{
+  "type": "modern_industrialization:assembler",
+  "eu": 16,
+  "duration": 200,
+  "item_inputs": [
+    {
+      "item": "sophisticatedstorage:stack_upgrade_tier_1_to_tier_2_conversion",
+      "amount": 1
+    },
+    {
+      "tag": "c:plates/aluminum",
+      "amount": 4
+    },
+    {
+      "item": "modern_industrialization:aluminum_bolt",
+      "amount": 8
+    },
+    {
+      "item": "modern_industrialization:electronic_circuit",
+      "amount": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid" : "modern_industrialization:soldering_alloy",
+      "amount" : 90
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "sophisticatedstorage:stack_upgrade_tier_1_to_tier_3_conversion",
+      "amount": 1
+    }
+  ]
+}

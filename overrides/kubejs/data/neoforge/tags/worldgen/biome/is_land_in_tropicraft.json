@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#tropicraft:in_tropicraft"
+  ],
+  "remove": [
+    "#neoforge:is_ocean",
+    "#c:is_underground"
+  ]
+}

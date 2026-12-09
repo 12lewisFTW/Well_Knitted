@@ -1,0 +1,133 @@
+let MELTER;
+let SOLIDIFIER;
+let CUTTING_MACHINE;
+let COMPRESSOR;
+
+
+
+MIMachineEvents.registerCasings(event => {
+    event.registerBlockImitation("advanced_machine_casing", "modern_industrialization:advanced_machine_casing");
+});
+function createGenericTier(event, id, coilBlockId, workStation, genericRecipeType, maxBaseEu, multiplier, euCostMultiplier)
+
+{
+	const genericHatch = event.hatchOf("item_input", "item_output", "fluid_input", "fluid_output", "energy_input");
+	const advancedMember = event.memberOfBlock("modern_industrialization:advanced_machine_casing");
+	const CoilMember = event.memberOfBlock(coilBlockId);
+	const Accumulator = event.memberOfBlock("createaddition:modular_accumulator");
+	const genericShape = event.layeredShape("advanced_machine_casing",
+		[
+			["HAH", "HAH", "CCC", "HHH"],
+			["AHA", "A A", "C C", "HHH"],
+			["HA#", "HAH", "CCC", "HHH"],
+		])
+		.key("H", advancedMember, genericHatch)
+		.key("C", CoilMember, event.noHatch())
+		.key("A", Accumulator, event.noHatch())
+		.build();
+	return event.createTier(
+		id,
+		genericRecipeType,
+		genericShape,
+		(workstations) => workstations.add(workStation),
+		maxBaseEu,
+		multiplier,
+		euCostMultiplier
+	);
+}
+
+MITweaksMachineEvents.registerTieredMultiblocks((event) =>
+{
+	const melterCupronickel = createGenericTier(event, "large_cupronickel_melter", "modern_industrialization:cupronickel_coil","modern_industrialization:electric_melter", MELTER, 32, 8, 1);
+	const melterKanthal = createGenericTier(event, "large_kanthal_melter", "modern_industrialization:kanthal_coil","modern_industrialization:electric_melter", MELTER, 128, 16, 2.0);
+	const melterSuperconductor = createGenericTier(event, "large_superconductor_melter", "modern_industrialization:superconductor_coil","modern_industrialization:electric_melter", MELTER, 1024, 32, 4.0);
+	event.electricStandalone(
+		"Large Melter", "large_melter",
+		(tiers) => tiers.add(melterCupronickel).add(melterKanthal).add(melterSuperconductor),
+		event.progressBar(83, 33, "melt"),
+		(itemInputs) => itemInputs.addSlots(62, 27, 1, 2),
+		(itemOutputs) => itemOutputs.addSlots(109,27,2,2),
+		(fluidInputs) => fluidInputs.addSlots(42,27,1,2),
+		(fluidOutputs) => fluidOutputs.addSlots(149,27,1,2),
+		"frostproof_machine_casing", "large_melter", true, false, false
+	);
+	const solidifierCupronickel = createGenericTier(event, "large_cupronickel_solidifier", "modern_industrialization:cupronickel_coil","modern_industrialization:electric_solidifier", SOLIDIFIER, 32, 8, 1);
+	const solidifierKanthal = createGenericTier(event, "large_kanthal_solidifier", "modern_industrialization:kanthal_coil","modern_industrialization:electric_solidifier", SOLIDIFIER, 128, 16, 2.0);
+	const solidifierSuperconductor = createGenericTier(event, "large_superconductor_solidifier", "modern_industrialization:superconductor_coil","modern_industrialization:electric_solidifier", SOLIDIFIER, 1024, 32, 4.0);
+	event.electricStandalone(
+		"Large Solidifier", "large_solidifier",
+		(tiers) => tiers.add(solidifierCupronickel).add(solidifierKanthal).add(solidifierSuperconductor),
+		event.progressBar(83, 33, "cool"),
+		(itemInputs) => itemInputs.addSlots(62, 27, 1, 2),
+		(itemOutputs) => itemOutputs.addSlots(109,27,2,2),
+		(fluidInputs) => fluidInputs.addSlots(42,27,1,2),
+		(fluidOutputs) => fluidOutputs.addSlots(149,27,1,2),
+		"frostproof_machine_casing", "large_solidifier", true, false, false
+	);
+
+});
+
+MITweaksMachineEvents.registerBatchMultiblocks((event) =>
+{
+	const fluidOnlyHatch = event.hatchOf("fluid_input", "fluid_output");
+	const itemOnlyHatch = event.hatchOf("item_input", "item_output");
+	const energyOnlyHatch = event.hatchOf("energy_input");
+	const advancedMember = event.memberOfBlock("modern_industrialization:advanced_machine_casing");
+	const pipette = event.memberOfBlock("fluid:pipette");
+	const mechanicalArm = event.memberOfBlock("create:mechanical_arm");
+	const saw = event.memberOfBlock("create:mechanical_saw");
+	const glass = event.memberOfBlock("mekanism:structural_glass");
+	const CoilMember = event.memberOfBlock("modern_industrialization:cupronickel_coil");
+	const shape = event.layeredShape("advanced_machine_casing",
+		[
+			["CCCCC","HFHIH", "HGGGH", "HHHHH"],
+			["CHHHC","HPBAH", "G   G", "HHHHH"],
+			["CCCCC","HFHI#", "HGGGH", "HHHHH"],
+		])
+		.key("H", advancedMember, energyOnlyHatch)
+		.key("F", advancedMember, fluidOnlyHatch)
+		.key("I", advancedMember, itemOnlyHatch)
+		.key("C", CoilMember, event.noHatch())
+		.key("A", mechanicalArm, event.noHatch())
+		.key("P", pipette, event.noHatch())
+		.key("B", saw, event.noHatch())
+		.key("G", glass, event.noHatch())
+		.build();
+	event.electric(
+		"Large Cutting Machine", "large_cutting_machine",
+		event.getRecipeType("modern_industrialization:cutting_machine"), shape,
+		(workstations) => workstations.add("modern_industrialization:bronze_cutting_machine", "modern_industrialization:steel_cutting_machine", "modern_industrialization:electric_cutting_machine"),
+		"advanced_machine_casing", "large_cutting_machine", true, false, false,
+		128, 4.0,
+		false
+	);
+});
+
+MITweaksMachineEvents.registerTieredMultiblocks((event) =>
+{
+	const genericHatch = event.hatchOf("item_input", "item_output", "fluid_input", "fluid_output", "energy_input");
+	const advancedMember = event.memberOfBlock("modern_industrialization:advanced_machine_casing");
+	const CoilMember = event.memberOfBlock("modern_industrialization:cupronickel_coil");
+	const Accumulator = event.memberOfBlock("createaddition:modular_accumulator");
+	const genericShape = event.layeredShape("advanced_machine_casing",
+		[
+			["HAH", "HAH", "CCC", "HHH"],
+			["AHA", "A A", "C C", "HHH"],
+			["HA#", "HAH", "CCC", "HHH"],
+		])
+		.key("H", advancedMember, genericHatch)
+		.key("C", CoilMember, event.noHatch())
+		.key("A", Accumulator, event.noHatch())
+		.build();
+	const compressorCupronickel = event.createTier("cupronickelcompressor", event.getRecipeType("modern_industrialization:compressor"), genericShape, WorkStations, 32, 8, 1.0);
+	const WorkStations = (workstations) => workstations.add("modern_industrialization:bronze_compressor", "modern_industrialization:steel_compressor", "modern_industrialization:electric_compressor")
+
+	event.electric(
+		"Heavy Weight Compressor", "large_compressor",
+		(tiers) => tiers.add(compressorCupronickel),
+		(workstations) => workstations.add("modern_industrialization:bronze_compressor", "modern_industrialization:steel_compressor", "modern_industrialization:electric_compressor"),
+		"advanced_machine_casing", "large_compressor", true, false, false,
+		128, 4.0,
+		false
+	);
+});

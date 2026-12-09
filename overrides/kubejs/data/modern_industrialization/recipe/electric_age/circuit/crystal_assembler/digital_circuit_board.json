@@ -1,0 +1,39 @@
+{
+  "type": "extendedae:crystal_assembler",
+  "input_fluid": {
+    "amount": 2000,
+    "ingredient": {
+      "fluid": "modern_industrialization:polyvinyl_chloride"
+    }
+  },
+  "input_items": [
+    {
+      "amount": 4,
+      "ingredient": {
+        "item": "kubejs:fiberglass_board"
+      }
+    },
+    {
+      "amount": 24,
+      "ingredient": {
+        "item": "modern_industrialization:al_mag_fine_wire"
+      }
+    },
+    {
+      "amount": 4,
+      "ingredient": {
+        "item": "modern_industrialization:lithium_battery"
+      }
+    },
+    {
+      "amount": 8,
+      "ingredient": {
+        "item": "modern_industrialization:stainless_steel_plate"
+      }
+    }
+  ],
+  "output": {
+    "count": 4,
+    "id": "modern_industrialization:digital_circuit_board"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "modern_industrialization:macerator",
+  "duration": 300,
+  "eu": 2,
+  "item_inputs": [
+    {
+      "amount": 1,
+      "item": "tfmg:lignite"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 2,
+      "item": "modern_industrialization:lignite_coal",
+      "probability": 1
+    },
+    {
+      "amount": 2,
+      "item": "minecraft:coal",
+      "probability": 0.4
+    },
+    {
+      "amount": 1,
+      "item": "minecraft:gravel",
+      "probability": 0.8
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "type": "modern_industrialization:distillation_tower",
+  "eu" : 8,
+  "duration" : 40,
+
+  "fluid_inputs" : {
+    "fluid" : "modern_industrialization:liquid_air",
+    "amount" : 3000
+  },
+
+  "fluid_outputs" : [
+    {
+      "fluid" : "modern_industrialization:oxygen",
+      "amount" : 650
+    },
+
+    {
+      "fluid" : "modern_industrialization:nitrogen",
+      "amount" : 2315
+    },
+    {
+      "fluid" : "modern_industrialization:argon",
+      "amount" : 35
+    },
+    {
+      "fluid" : "modern_industrialization:xenon",
+      "amount" : 1
+    }
+  ]
+
+}

@@ -1,0 +1,23 @@
+{
+  "type": "modern_industrialization:electrolyzer",
+  "eu": 8,
+  "duration": 600,
+  "fluid_inputs": {
+    "fluid": "kubejs:molten_alumina_infused_cryolite",
+    "amount": 1000
+  },
+  "fluid_outputs": [
+    {
+      "fluid": "kubejs:molten_cryolite",
+      "amount": 900
+    },
+    {
+        "fluid": "productivemetalworks:molten_aluminum",
+        "amount": 900
+    },
+    {
+        "fluid": "modern_industrialization:oxygen",
+        "amount": 200 
+    }
+  ]
+}

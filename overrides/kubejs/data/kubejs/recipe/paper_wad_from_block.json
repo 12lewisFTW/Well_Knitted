@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "kubejs:paper_block"
+    }
+  ],
+  "result": {
+    "id": "kubejs:paper_wad",
+    "count": 4
+  }
+}

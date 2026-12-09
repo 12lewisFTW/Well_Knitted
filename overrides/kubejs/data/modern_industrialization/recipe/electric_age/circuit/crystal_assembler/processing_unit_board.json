@@ -1,0 +1,39 @@
+{
+  "type": "extendedae:crystal_assembler",
+  "input_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "fluid": "modern_industrialization:polyvinyl_chloride"
+    }
+  },
+  "input_items": [
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "modern_industrialization:digital_circuit_board"
+      }
+    },
+    {
+      "amount": 4,
+      "ingredient": {
+        "item": "modern_industrialization:annealed_copper_wire"
+      }
+    },
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "modern_industrialization:cadmium_battery"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "tag": "c:plates/enderium"
+      }
+    }
+  ],
+  "output": {
+    "count": 1,
+    "id": "modern_industrialization:processing_unit_board"
+  }
+}

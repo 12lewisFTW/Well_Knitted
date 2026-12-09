@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "modern_industrialization:steel_large_plate"
+    },
+    "S": {
+      "tag": "c:plates/stainless_steel"
+    },
+    "#": {
+      "tag": "ad_astra:steel_plates"
+    }
+  },
+  "pattern": [
+    " # ",
+    "#P#",
+    "S S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ad_astra:rocket_fin"
+  }
+}

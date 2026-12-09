@@ -1,0 +1,13 @@
+{
+  "type": "modern_industrialization:mixer",
+  "eu": 2,
+  "duration": 200,
+  "fluid_inputs": {
+    "tag": "c:milk",
+    "amount": 1000
+  },
+  "fluid_outputs": {
+    "fluid": "kubejs:cream",
+    "amount": 250
+  }
+}

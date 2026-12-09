@@ -1,0 +1,23 @@
+{
+  "elements": [
+    {
+      "element": {
+        "element_type": "galosphere:height_based_single_pool_element",
+        "location": "galosphere:forgotten_ruins/starts/light_tower",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "galosphere:height_based_single_pool_element",
+        "location": "galosphere:forgotten_ruins/starts/petrified_tree",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    }
+  ],
+  "fallback": "minecraft:empty"
+}

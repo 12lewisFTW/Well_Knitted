@@ -1,0 +1,20 @@
+{
+  "type": "immersiveengineering:cloche",
+  "input": {
+    "item": "brewery:hops"
+  },
+  "render": {
+    "type": "immersiveengineering:crop",
+    "block": "brewery:hops_crop"
+  },
+  "results": [
+    {
+      "count": 2,
+      "id": "brewery:hops"
+    }
+  ],
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 24000
+}

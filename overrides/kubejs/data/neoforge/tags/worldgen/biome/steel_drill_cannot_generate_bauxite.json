@@ -1,0 +1,8 @@
+{
+  "values": [
+    "#neoforge:is_land"
+  ],
+  "remove": [
+    "#neoforge:steel_drill_can_generate_baxuite"
+  ]
+}

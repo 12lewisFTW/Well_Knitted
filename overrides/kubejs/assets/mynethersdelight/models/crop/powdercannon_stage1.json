@@ -1,0 +1,6 @@
+{
+  "parent": "agricraft:crop/bamboo_shoot1",
+  "textures": {
+    "crop": "mynethersdelight:block/powdery_cane_base"
+  }
+}

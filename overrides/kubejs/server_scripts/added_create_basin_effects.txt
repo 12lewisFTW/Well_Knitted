@@ -1,0 +1,12 @@
+CreateHeatJS.registerHeatEvent(event => {
+    event.registerHeat("CHILLED", builder => builder
+        .color(0x27F2F5)
+        .addHeatSource("minecraft:packed_ice")
+        .satisfies("NONE")
+    ),
+    event.registerHeat("SUPERCOOLED", builder => builder
+        .color(0x2596be)
+        .addHeatSource("undergarden:froststeel_block")
+        .satisfies("CHILLED")
+    )    
+});

@@ -1,0 +1,36 @@
+{
+	"targets": [
+		"chipped:ancient_waxed_copper_block",
+		"chipped:chipped_waxed_copper_block",
+		"chipped:embossed_waxed_copper_block",
+		"chipped:engraved_waxed_copper_block",
+		"chipped:layered_waxed_copper_block",
+		"chipped:plated_waxed_copper_block",
+		"chipped:pressed_waxed_copper_block",
+		"chipped:reinforced_waxed_copper_block",
+		"chipped:sheet_waxed_copper_block",
+		"chipped:shuttered_waxed_copper_block",
+		"chipped:stacked_waxed_copper_block",
+		"minecraft:waxed_copper_block"
+	],
+	"ignore_missing_targets": true,
+	"append_models": [
+		{
+			"model": "snowrealmagic:block/leaf_snowy_leaves",
+			"conditions": [
+				{
+					"type": "fusion:match_block",
+					"blocks": [
+						"minecraft:snow",
+						"minecraft:snow_block"
+					],
+					"offset": [
+						0.0,
+						1.0,
+						0.0
+					]
+				}
+			]
+		}
+	]
+}

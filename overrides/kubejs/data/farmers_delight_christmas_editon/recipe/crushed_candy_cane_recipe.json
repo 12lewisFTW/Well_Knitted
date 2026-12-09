@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "farmers_delight_christmas_editon:candy_cane"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 6,
+        "id": "farmers_delight_christmas_editon:crushed_candy_cane"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/hammer"
+  }
+}

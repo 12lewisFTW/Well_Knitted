@@ -1,0 +1,17 @@
+{
+  "type": "modern_industrialization:blast_furnace",
+  "eu": 128,
+  "duration": 400,
+
+  "item_inputs":[
+    {
+      "item": "modern_industrialization:enderium_dust",
+      "amount": 1
+    }
+  ],
+  
+  "fluid_outputs": {
+    "fluid": "productivemetalworks:molten_enderium",
+    "amount": 90
+  }
+}

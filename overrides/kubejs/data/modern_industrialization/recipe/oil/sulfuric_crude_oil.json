@@ -1,0 +1,22 @@
+{
+  "type": "modern_industrialization:oil_drilling_rig",
+  "eu": 8,
+  "duration": 200,
+  "item_inputs": {
+    "item": "modern_industrialization:aluminum_steel_drill",
+    "amount": 1,
+    "probability": 0.03
+  },
+  "fluid_outputs": {
+    "fluid": "modern_industrialization:sulfuric_crude_oil",
+    "amount": 1000
+  },
+  "process_conditions": [
+    {
+      "type": "modern_industrialization:biome",
+      "tag": "neoforge:is_oil_bearing"
+      
+
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+    "casing":"basic_machine_hull",
+    "default_overlays": {
+      "front": "modern_industrialization:block/machines/melter/overlay_front_electric",
+      "front_active": "modern_industrialization:block/machines/melter/overlay_front_electric_active",
+      "item_auto": "modern_industrialization:block/overlays/item_auto",
+      "output": "modern_industrialization:block/overlays/output",
+      "fluid_auto": "modern_industrialization:block/overlays/fluid_auto"
+    },
+    "loader": "modern_industrialization:machine"
+}

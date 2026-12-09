@@ -1,0 +1,12 @@
+{
+  "type": "farm_and_charm:mincer",
+  "ingredient": {
+    "tag": "minecraft:redstone_ores"
+  },
+  "recipe_type": "METAL",
+  "result": {
+    "id": "minecraft:redstone",
+    "count": 7
+  },
+  "experience": 0.2
+}

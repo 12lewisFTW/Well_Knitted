@@ -1,0 +1,12 @@
+{
+  "type": "farm_and_charm:mincer",
+  "ingredient": {
+    "tag": "minecraft:lapis_ores"
+  },
+  "recipe_type": "METAL",
+  "result": {
+    "id": "minecraft:lapis_lazuli",
+    "count": 15
+  },
+  "experience": 0.2
+}

@@ -1,0 +1,71 @@
+const $DataComponents = Java.loadClass('net.minecraft.core.component.DataComponents')
+const $BuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+
+ServerEvents.loaded(event => {
+    let configPath = 'kubejs/config/food_values.json'
+    
+    let existingData = JsonIO.read(configPath)
+    let foodData = existingData != null ? existingData : {}
+    
+    let addedFoods = 0
+    let updatedProperties = 0
+
+    $BuiltInRegistries.ITEM.forEach(item => {
+        let stack = item.getDefaultInstance()
+        let food = stack.get($DataComponents.FOOD)
+        if (food == null) return
+
+        let id = $BuiltInRegistries.ITEM.getKey(item).toString()
+        let hunger = food.nutrition()
+        let saturation = Math.round(food.saturation() * 100) / 100
+        let canAlwaysEat = food.canAlwaysEat()
+        let eatSeconds = Math.round(food.eatSeconds() * 100) / 100
+
+        let effectsList = []
+        food.effects().forEach(possibleEffect => {
+            let instance = possibleEffect.effect()
+            let effectKey = instance.getEffect().unwrapKey()
+            if (effectKey.isPresent()) {
+                effectsList.push({
+                    effect: effectKey.get().location().toString(),
+                    duration: instance.getDuration(),
+                    amplifier: instance.getAmplifier(),
+                    probability: Math.round(possibleEffect.probability() * 1000) / 1000
+                })
+            }
+        })
+
+        if (foodData[id] == null) {
+            foodData[id] = {
+                hunger: hunger,
+                saturation: saturation,
+                canAlwaysEat: canAlwaysEat,
+                eatSeconds: eatSeconds,
+                effects: effectsList
+            }
+            addedFoods++
+            console.info(`[FoodConfig] Added new food: ${id}`)
+        } else {
+            let entry = foodData[id]
+            let modified = false
+
+            if (entry.hunger == null) { entry.hunger = hunger; modified = true }
+            if (entry.saturation == null) { entry.saturation = saturation; modified = true }
+            if (entry.canAlwaysEat == null) { entry.canAlwaysEat = canAlwaysEat; modified = true }
+            if (entry.eatSeconds == null) { entry.eatSeconds = eatSeconds; modified = true }
+            if (entry.effects == null) { entry.effects = effectsList; modified = true }
+
+            if (modified) {
+                updatedProperties++
+                console.info(`[FoodConfig] Appended missing properties to existing food: ${id}`)
+            }
+        }
+    })
+
+    if (addedFoods > 0 || updatedProperties > 0 || existingData == null) {
+        JsonIO.write(configPath, foodData)
+        console.info(`[FoodConfig] Saved ${configPath} (New foods: ${addedFoods}, Updated existing entries: ${updatedProperties})`)
+    } else {
+        console.info(`[FoodConfig] No new foods or missing properties found in ${configPath}.`)
+    }
+})

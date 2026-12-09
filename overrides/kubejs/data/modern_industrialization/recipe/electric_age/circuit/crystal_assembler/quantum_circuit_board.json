@@ -1,0 +1,39 @@
+{
+  "type": "extendedae:crystal_assembler",
+  "input_fluid": {
+    "amount": 50,
+    "ingredient": {
+      "fluid": "modern_industrialization:helium_3"
+    }
+  },
+  "input_items": [
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "modern_industrialization:processing_unit_board"
+      }
+    },
+    {
+      "amount": 8,
+      "ingredient": {
+        "item": "modern_industrialization:superconductor_wire"
+      }
+    },
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "modern_industrialization:plutonium_battery"
+      }
+    },
+    {
+      "amount": 5,
+      "ingredient": {
+        "tag": "c:plates/iridium"
+      }
+    }
+  ],
+  "output": {
+    "count": 1,
+    "id": "modern_industrialization:quantum_circuit_board"
+  }
+}

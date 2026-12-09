@@ -1,0 +1,35 @@
+{
+  "type": "modern_industrialization:assembler",
+  "duration": 80,
+  "eu": 32,
+  "fluid_inputs": [
+    {
+      "fluid": "modern_industrialization:soldering_alloy",
+      "amount": 45
+    }
+  ],
+  "item_inputs": [
+    {
+      "amount": 2,
+      "item": "modern_industrialization:diode"
+    },
+    {
+      "amount": 2,
+      "item": "modern_industrialization:analog_circuit"
+    },
+    {
+      "amount": 2,
+      "item": "kubejs:transistor_pile"
+    },
+    {
+      "amount": 1,
+      "item": "modern_industrialization:electronic_circuit_board"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 1,
+      "item": "modern_industrialization:electronic_circuit"
+    }
+  ]
+}

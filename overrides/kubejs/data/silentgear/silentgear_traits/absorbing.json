@@ -1,0 +1,46 @@
+{
+  "conditions": [],
+  "description": {
+    "text": "Grants extra health at the cost of speed."
+  },
+  "effects": [
+    {
+      "type": "silentgear:attribute",
+      "attribute_modifiers": {
+        "all/any": [
+          {
+            "attribute": "minecraft:generic.movement_speed",
+            "operation": "add_value",
+            "values": [
+              -0.005,
+              -0.01,
+              -0.015,
+              -0.02
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "silentgear:attribute",
+      "attribute_modifiers": {
+        "all/any": [
+          {
+            "attribute": "minecraft:generic.max_health",
+            "operation": "add_value",
+            "values": [
+              2.5,
+              5.0,
+              7.5,
+              10.0
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "max_level": 4,
+  "name": {
+    "text": "Absorbing"
+  }
+}

@@ -1,0 +1,21 @@
+{
+	"type": "modern_industrialization:shop",
+	"eu": 2,
+	"duration": 60,
+	"item_inputs": [
+		{
+			"item": "brewinandchewin:glow_berry_marmalade",
+			"amount": 16
+		},
+		{
+			"item": "brewinandchewin:glow_berry_marmalade",
+			"amount": 12
+		}
+	],
+	"item_outputs": [
+		{
+			"item": "create_currency_shops:copper_coin",
+			"amount": 1
+		}
+	]
+}

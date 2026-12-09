@@ -1,0 +1,12 @@
+{
+  "type": "farm_and_charm:mincer",
+  "ingredient": {
+    "item": "minecraft:porkchop"
+  },
+  "recipe_type": "MEAT",
+  "result": {
+    "id": "farmersexpanse:minced_pork",
+    "count": 3
+  },
+  "experience": 0.2
+}

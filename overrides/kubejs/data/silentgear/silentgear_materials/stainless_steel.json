@@ -1,0 +1,87 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "metal",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/stainless_steel"
+    },
+    "part_substitutes": {
+      "silentgear:rod": {
+        "item": "modern_industrialization:stainless_steel_rod_magnetic"
+      }
+    }
+  },
+  "display": {
+    "color": "0xC8C8DC",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "text": "Stainless Steel"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 27.0,
+      "armor/boots": 5.0,
+      "armor/chestplate": 11.0,
+      "armor/helmet": 5.0,
+      "armor/leggings": 6.0,
+      "armor_durability": 27.0,
+      "armor_toughness": 6.0,
+      "attack_damage": 5.0,
+      "attack_speed": 0.0,
+      "charging_value": 1.0,
+      "draw_speed": -0.1,
+      "durability": 1600.0,
+      "enchantment_value": 15.0,
+      "harvest_speed": 6.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
+        "level_hint": "4",
+        "name": "Netherite"
+      },
+      "magic_armor": 6.0,
+      "magic_damage": 1.0,
+      "ranged_damage": 4.0,
+      "rarity": 50.0,
+      "repair_value": 0.15,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:fortunate"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.4
+      },
+      "rarity": 40.0,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentgear:magnetic"
+        }
+      ]
+    }
+  }
+}

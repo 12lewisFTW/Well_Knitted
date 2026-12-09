@@ -1,0 +1,23 @@
+{
+  "type": "modern_industrialization:melter",
+  "eu": 16,
+  "duration": 300,
+  "item_inputs": [
+    {
+        "tag": "c:dusts/salt",
+        "amount": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 1000
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "fluid": "modern_industrialization:brine",
+      "amount": 1000
+    }
+  ]
+}

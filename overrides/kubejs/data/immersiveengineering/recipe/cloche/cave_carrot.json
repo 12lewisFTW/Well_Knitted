@@ -1,0 +1,20 @@
+{
+  "type": "immersiveengineering:cloche",
+  "input": {
+    "item": "minersdelight:cave_carrot"
+  },
+  "render": {
+    "type": "immersiveengineering:crop",
+    "block": "minersdelight:cave_carrots"
+  },
+  "results": [
+    {
+      "count": 3,
+      "id": "minersdelight:cave_carrot"
+    }
+  ],
+  "soil": {
+    "item": "supplementaries:raked_gravel"
+  },
+  "time": 24000
+}

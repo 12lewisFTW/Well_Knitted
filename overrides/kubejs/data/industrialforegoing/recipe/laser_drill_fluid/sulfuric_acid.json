@@ -1,0 +1,27 @@
+{
+  "type": "industrialforegoing:laser_drill_fluid",
+  "catalyst": {
+    "item": "industrialforegoing:red_laser_lens"
+  },
+  "output": {
+    "amount": 150,
+    "fluid": "modern_industrialization:sulfuric_acid"
+  },
+  "rarity": [
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": []
+      },
+      "depth_max": 20,
+      "depth_min": 5,
+      "dimension_filter": {
+        "blacklist": [],
+        "whitelist": [
+          "ad_astra:venus"
+        ]
+      },
+      "weight": 8
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "meadow:cooking",
+  "ingredients": [
+    {
+      "item": "minecraft:chicken"
+    },
+        {
+      "item": "minecraft:chicken"
+    },
+        {
+      "item": "minecraft:chicken"
+    },
+    {
+      "tag": "c:dusts/salt"
+    }
+  ],
+  "liquid": {
+    "id": "meadow:water",
+    "amount": 1
+  },
+  "crafting_duration": 40,
+  "result": {
+    "id": "minecraft:cooked_chicken",
+    "count": 4
+  }
+}

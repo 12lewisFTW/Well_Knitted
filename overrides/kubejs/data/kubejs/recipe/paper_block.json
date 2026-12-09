@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AA",
+    "AA"
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:paper_wad"
+    }
+    },
+  "result": {
+    "id": "kubejs:paper_block",
+    "count": 1
+  }
+}

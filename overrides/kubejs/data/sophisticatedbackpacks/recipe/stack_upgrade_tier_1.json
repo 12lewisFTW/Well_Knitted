@@ -1,0 +1,51 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "sophisticatedbackpacks:stack_upgrade_starter_tier"
+  },
+  "loops": 4,
+  "results": [
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_tier_1"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item":"sophisticatedbackpacks:stack_upgrade_starter_tier"
+        },
+        {
+          "item":"modern_industrialization:fiery_large_plate"
+        }
+      ],
+      "results":[
+      {
+        "id":"sophisticatedbackpacks:stack_upgrade_starter_tier"
+      }
+    ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "sophisticatedbackpacks:stack_upgrade_starter_tier"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 90,
+          "fluid": "sgearmetalworks:molten_blaze_gold"
+        }
+      ],
+      "results": [
+        {
+          "id": "sophisticatedbackpacks:stack_upgrade_starter_tier"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "sophisticatedbackpacks:stack_upgrade_starter_tier"
+  }
+}

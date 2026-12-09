@@ -1,0 +1,17 @@
+{
+  "type": "modern_industrialization:macerator",
+  "duration": 600,
+  "eu": 8,
+  "item_inputs": [
+    {
+      "amount": 1,
+      "item": "railcraft:firestone_ore"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 1,
+      "item": "railcraft:raw_firestone"
+    }
+  ]
+}

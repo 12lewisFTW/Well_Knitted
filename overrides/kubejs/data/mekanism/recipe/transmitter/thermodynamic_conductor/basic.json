@@ -1,0 +1,17 @@
+{
+    "type":"minecraft:crafting_shaped",
+    "category":"misc",
+    "key":{
+        "G":{"tag":"c:glass_blocks/colorless"},
+        "S":{"item":"modern_industrialization:steel_tiny_plate"},
+        "C":{"item":"modern_industrialization:constantan_heat_pipe"}
+    },
+    "pattern":[
+        "SGS",
+        "CCC",
+        "SGS"
+    ],
+    "result":{
+        "count":4,
+        "id":"mekanism:basic_thermodynamic_conductor"}
+}

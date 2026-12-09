@@ -1,0 +1,32 @@
+{
+  "type": "modern_industrialization:quarry",
+  "eu": 128,
+  "duration": 600,
+  "item_inputs": {
+    "item": "modern_industrialization:brass_drill",
+    "amount": 1,
+    "probability": 0.05
+  },
+  "item_outputs": [
+    {
+      "item": "create:asurine",
+      "amount": 16,
+      "probability": 0.5
+    },
+    {
+      "item": "create:crimsite",
+      "amount": 16,
+      "probability": 0.4
+    },
+    {
+      "item": "create:ochrum",
+      "amount": 16,
+      "probability": 0.1
+    },
+    {
+      "item": "create:veridium",
+      "amount": 16,
+      "probability": 0.4
+    }
+  ]
+}

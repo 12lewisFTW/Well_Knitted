@@ -1,0 +1,31 @@
+{
+  "type": "immersiveengineering:alloy",
+  "input0": [
+  {
+    "tag": "c:dusts/zinc"
+  },
+  {
+    "tag": "c:ingots/zinc"
+  },
+  {
+    "tag": "c:raw_materials/zinc"
+  }
+  ],
+  "input1": [
+  {
+    "tag": "c:dusts/lead"
+  },
+  {
+    "tag": "c:ingots/lead"
+  },
+  {
+    "tag": "c:raw_materials/lead"
+  }
+  ],
+  "result": {
+    "basePredicate": {
+      "item": "create:andesite_alloy"
+    },
+    "count": 2
+  }
+}

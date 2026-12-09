@@ -1,0 +1,21 @@
+{
+  "type": "modern_industrialization:blast_furnace",
+  "eu": 2048,
+  "duration": 800,
+
+  "item_inputs":[
+    {
+      "item": "silentgear:tyrian_steel_dust",
+      "amount": 1
+    },
+    {
+      "item": "silentgear:crushed_shulker_shell",
+      "amount": 1
+    }
+  ],
+  
+  "fluid_outputs": {
+    "fluid": "sgearmetalworks:molten_tyrian_steel",
+    "amount": 90
+  }
+}

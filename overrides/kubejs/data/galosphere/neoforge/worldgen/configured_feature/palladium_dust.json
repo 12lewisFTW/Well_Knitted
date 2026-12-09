@@ -1,0 +1,22 @@
+{
+  "type": "galosphere:palladium_dust",
+  "config": {
+    "block": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "galosphere:palladium_dust",
+        "Properties": {
+          "down": "false",
+          "east": "false",
+          "north": "false",
+          "powered": "false",
+          "south": "false",
+          "up": "false",
+          "waterlogged": "false",
+          "west": "false"
+        }
+      }
+    },
+    "can_be_placed_on": "#minecraft:base_stone_overworld"
+  }
+}

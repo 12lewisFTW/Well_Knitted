@@ -1,0 +1,27 @@
+{
+  "type": "immersivepetroleum:distillation",
+  "byproducts": [
+    {
+      "chance": 1.00,
+      "output": {
+        "id": "extended_industrialization:mulch"
+      }
+    }
+  ],
+  "energy": 1024,
+  "input": {
+    "amount": 500,
+    "fluid": "kubejs:sugar_mash"
+  },
+  "results": [
+    {
+      "amount": 125,
+      "id": "modern_industrialization:ethanol"
+    },
+    {
+      "amount": 375,
+      "id": "minecraft:water"
+    }
+  ],
+  "time": 160
+}

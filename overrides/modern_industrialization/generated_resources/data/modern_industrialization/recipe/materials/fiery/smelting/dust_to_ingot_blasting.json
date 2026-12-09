@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "ingredient": {
+    "item": "modern_industrialization:fiery_dust"
+  },
+  "result": {
+    "count": 1,
+    "id": "twilightforest:fiery_ingot"
+  }
+}

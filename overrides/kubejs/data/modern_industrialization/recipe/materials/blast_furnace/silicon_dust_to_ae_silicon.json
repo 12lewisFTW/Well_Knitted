@@ -1,0 +1,16 @@
+{
+  "type": "modern_industrialization:blast_furnace",
+  "eu": 16,
+  "duration": 40,
+
+  "item_inputs":[
+    {
+      "item": "modern_industrialization:silicon_dust",
+      "amount": 1
+    }
+  ],
+  "item_outputs" : {
+    "item" : "ae2:silicon",
+    "amount" : 4
+  }
+}

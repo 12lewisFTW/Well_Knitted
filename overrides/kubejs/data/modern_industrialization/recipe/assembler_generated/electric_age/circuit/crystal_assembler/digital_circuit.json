@@ -1,0 +1,51 @@
+{
+  "type": "extendedae:crystal_assembler",
+  "input_fluid": {
+    "amount": 120,
+    "ingredient": {
+      "fluid": "modern_industrialization:soldering_alloy"
+    }
+  },
+  "input_items": [
+    {
+      "amount": 4,
+      "ingredient": {
+        "item": "modern_industrialization:digital_circuit_board"
+      }
+    },
+    {
+      "amount": 4,
+      "ingredient": {
+        "item": "modern_industrialization:or_gate"
+      }
+    },
+    {
+      "amount": 4,
+      "ingredient": {
+        "item": "modern_industrialization:and_gate"
+      }
+    },
+    {
+      "amount": 4,
+      "ingredient": {
+        "item": "modern_industrialization:random_access_memory"
+      }
+    },
+    {
+      "amount": 8,
+      "ingredient": {
+        "item": "modern_industrialization:not_gate"
+      }
+    },
+    {
+      "amount": 8,
+      "ingredient": {
+        "item": "modern_industrialization:electronic_circuit"
+      }
+    }
+  ],
+  "output": {
+    "count": 4,
+    "id": "modern_industrialization:digital_circuit"
+  }
+}

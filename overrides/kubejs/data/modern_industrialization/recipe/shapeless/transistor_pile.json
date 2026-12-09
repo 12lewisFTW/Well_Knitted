@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "modern_industrialization:transistor"
+    },
+    {
+      "item": "modern_industrialization:transistor"
+    },
+    {
+      "item": "modern_industrialization:transistor"
+    },
+    {
+      "item": "modern_industrialization:transistor"
+    },
+    {
+      "item": "modern_industrialization:transistor"
+    },
+    {
+      "item": "modern_industrialization:transistor"
+    },
+    {
+      "item": "modern_industrialization:transistor"
+    },
+    {
+      "item": "modern_industrialization:transistor"
+    },
+    {
+      "item": "modern_industrialization:transistor"
+    }
+  ],
+  "result": {
+    "id": "kubejs:transistor_pile"
+  }
+}

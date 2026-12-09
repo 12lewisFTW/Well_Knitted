@@ -1,0 +1,33 @@
+{
+  "type": "modern_industrialization:chemical_reactor",
+  "eu": 16,
+  "duration": 300,
+  "item_inputs": [
+    {
+        "item": "kubejs:xenon_lamp",
+        "amount": 1,
+        "probability": 0.0
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "modern_industrialization:benzophenone",
+      "amount": 10
+    },
+    {
+      "fluid": "modern_industrialization:epoxy_resin",
+      "amount": 1000
+    },
+    {
+      "fluid": "modern_industrialization:argon",
+      "amount": 10,
+      "probability": 0.1
+    }
+  ],
+    "item_outputs": [
+    {
+        "item": "kubejs:plastic_polymer",
+        "amount": 16
+    }
+  ]
+}

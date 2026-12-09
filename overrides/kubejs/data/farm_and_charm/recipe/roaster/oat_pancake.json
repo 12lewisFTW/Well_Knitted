@@ -1,0 +1,30 @@
+{
+  "type": "farm_and_charm:roaster",
+  "ingredients": [
+    {
+      "item": "brewery:dried_oat"
+    },
+    {
+      "item": "brewery:dried_oat"
+    },
+    {
+      "item": "create:dough"
+    },
+    {
+      "tag": "farm_and_charm:butter"
+    },
+    {
+      "tag": "farm_and_charm:strawberry"
+    }
+  ],
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "result": {
+    "id": "farm_and_charm:oat_pancake",
+    "count": 3
+  },
+  "requiresLearning": false,
+  "experience": 0.35
+}

@@ -1,0 +1,15 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "type": "neoforge:single",
+      "amount": 900,
+      "fluid": "kubejs:liquid_sugar"
+    }
+  ],
+  "results": [
+    {
+      "id": "supplementaries:sugar_cube"
+    }
+  ]
+}

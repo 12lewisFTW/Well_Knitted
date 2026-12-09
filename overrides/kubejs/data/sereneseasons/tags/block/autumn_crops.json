@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+	"#sereneseasons:year_round_crops",
+	"minecraft:birch_sapling",
+	"minecraft:spruce_sapling",
+	"minecraft:dark_oak_sapling",
+	"minecraft:wheat",
+	"minecraft:pumpkin_stem",
+	"minecraft:beetroots",
+	"minecraft:carrots",
+	"neapolitan:mint",
+	"herbalbrews:tea_plant",
+	"herbalbrews:yerba_mate_plant",
+	"vinery:dark_cherry_leaves",
+	"vinery:apple_leaves",
+	"brewery:hops_crop"
+  ]
+}

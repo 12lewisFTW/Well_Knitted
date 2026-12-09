@@ -1,0 +1,16 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "type": "neoforge:single",
+      "amount": 250,
+      "fluid": "kubejs:cream"
+    }
+  ],
+  "results": [
+    {
+      "id": "farm_and_charm:butter",
+      "count": 4
+    }
+  ]
+}

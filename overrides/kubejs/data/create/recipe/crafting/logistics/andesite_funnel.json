@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "createdeco:andesite_sheet"
+    },
+    "K": {
+      "item": "modern_industrialization:rubber_sheet"
+    }
+  },
+  "pattern": [
+    "AAA",
+    "AKA"
+  ],
+  "result": {
+    "count": 5,
+    "id": "create:andesite_funnel"
+  }
+}

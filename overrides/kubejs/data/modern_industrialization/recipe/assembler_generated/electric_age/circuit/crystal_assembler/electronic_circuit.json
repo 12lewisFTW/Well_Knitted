@@ -1,0 +1,39 @@
+{
+  "type": "extendedae:crystal_assembler",
+  "input_fluid": {
+    "amount": 240,
+    "ingredient": {
+      "fluid": "modern_industrialization:soldering_alloy"
+    }
+  },
+  "input_items": [
+    {
+      "amount": 8,
+      "ingredient": {
+        "item": "modern_industrialization:electronic_circuit_board"
+      }
+    },
+    {
+      "amount": 16,
+      "ingredient": {
+        "item": "modern_industrialization:diode"
+      }
+    },
+    {
+      "amount": 16,
+      "ingredient": {
+        "item": "kubejs:transistor_pile"
+      }
+    },
+    {
+      "amount": 16,
+      "ingredient": {
+        "item": "modern_industrialization:analog_circuit"
+      }
+    }
+  ],
+  "output": {
+    "count": 8,
+    "id": "modern_industrialization:electronic_circuit"
+  }
+}

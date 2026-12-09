@@ -1,0 +1,28 @@
+{
+  "type": "modern_industrialization:chemical_reactor",
+  "eu": 16,
+  "duration": 100,
+  "item_inputs": [
+    {
+        "item": "modern_industrialization:aluminum_chloride_dust",
+        "amount": 10,
+        "probability": 0.0
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "modern_industrialization:benzene",
+      "amount": 1000
+    },
+    {
+        "fluid": "modern_industrialization:benzoyl_chloride",
+        "amount": 1000
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "fluid": "modern_industrialization:benzophenone",
+      "amount": 2000
+    }
+  ]
+}

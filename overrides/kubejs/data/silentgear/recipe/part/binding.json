@@ -1,0 +1,15 @@
+{
+  "type": "silentgear:compound_part",
+  "category": "misc",
+  "ingredients": [
+    {
+      "type": "silentgear:material",
+      "gear_type": "silentgear:tool",
+      "part_type": "silentgear:binding"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentgear:binding"
+  }
+}

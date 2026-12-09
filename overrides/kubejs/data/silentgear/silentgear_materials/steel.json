@@ -1,0 +1,82 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "metal",
+      "intermediate"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/steel"
+    },
+    "part_substitutes": {
+      "silentgear:rod": {
+        "item": "modern_industrialization:steel_rod_magnetic"
+      }
+    }
+  },
+  "display": {
+    "color": "#3f3f3f",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.silentgear.steel"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 23.0,
+      "armor/boots": 4.0,
+      "armor/chestplate": 10.0,
+      "armor/helmet": 4.0,
+      "armor/leggings": 7.0,
+      "armor_durability": 25.0,
+      "armor_toughness": 5.0,
+      "attack_damage": 4.0,
+      "attack_speed": -0.1,
+      "charging_value": 0.8,
+      "draw_speed": -0.2,
+      "durability": 1300.0,
+      "enchantment_value": 11.0,
+      "harvest_speed": 6.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_diamond_tools",
+        "level_hint": "3",
+        "name": "Diamond"
+      },
+      "magic_armor": 6.0,
+      "magic_damage": 1.0,
+      "ranged_damage": 2.0,
+      "rarity": 50.0,
+      "repair_value": 0.15,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 5,
+          "trait": "silentgear:malleable"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.25
+      },
+      "rarity": 40.0,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 5,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:magnetic"
+        }
+      ]
+    }
+  }
+}

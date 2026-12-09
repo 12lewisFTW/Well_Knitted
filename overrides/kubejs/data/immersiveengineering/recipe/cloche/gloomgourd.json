@@ -1,0 +1,21 @@
+{
+  "type": "immersiveengineering:cloche",
+  "input": {
+    "item": "undergarden:gloomgourd_seeds"
+  },
+  "render": {
+    "type": "immersiveengineering:stem",
+    "attachedStem": "undergarden:gloomgourd_stem_attached",
+    "crop": "undergarden:gloomgourd",
+    "stem": "undergarden:gloomgourd_stem"
+  },
+  "results": [
+    {
+      "id": "undergarden:gloomgourd"
+    }
+  ],
+  "soil": {
+    "item": "undergarden:deepsoil"
+  },
+  "time": 24000
+}

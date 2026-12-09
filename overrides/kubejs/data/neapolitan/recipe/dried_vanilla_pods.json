@@ -1,0 +1,11 @@
+{
+  "type": "twilightforest:drying",
+  "filter_time": 3600,
+  "input": {
+    "item": "neapolitan:vanilla_pods"
+  },
+  "result": {
+    "count": 1,
+    "id": "neapolitan:dried_vanilla_pods"
+  }
+}

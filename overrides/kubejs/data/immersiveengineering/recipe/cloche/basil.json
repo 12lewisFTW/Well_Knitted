@@ -1,0 +1,20 @@
+{
+  "type": "immersiveengineering:cloche",
+  "input": {
+    "item": "farmerspizzeria:basil"
+  },
+  "render": {
+    "type": "immersiveengineering:generic",
+    "block": "farmerspizzeria:basil"
+  },
+  "results": [
+    {
+      "count": 3,
+      "id": "farmerspizzeria:basil_leaves"
+    }
+  ],
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 24000
+}

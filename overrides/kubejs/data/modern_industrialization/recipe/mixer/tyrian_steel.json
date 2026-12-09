@@ -1,0 +1,35 @@
+{
+  "type": "modern_industrialization:mixer",
+  "eu": 2000,
+  "duration": 200,
+  "fluid_inputs": [
+    {
+      "fluid": "modern_industrialization:argon",
+      "amount": 100
+    }
+  ],
+  "item_inputs": [
+    {
+        "item": "silentgear:crimson_steel_dust",
+        "amount": 2
+    },
+    {
+        "item": "silentgear:azure_electrum_dust",
+        "amount": 2
+    },
+    {
+        "item": "modern_industrialization:superconductor_dust",
+        "amount": 1
+    },
+    {
+        "item": "modern_industrialization:titanium_dust",
+        "amount": 1
+    }
+  ],
+  "item_outputs": [
+  {
+    "item": "silentgear:tyrian_steel_dust",
+    "amount": 4
+  }
+  ]
+}

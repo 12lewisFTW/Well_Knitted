@@ -1,0 +1,20 @@
+{
+  "type": "immersiveengineering:cloche",
+  "input": {
+    "item": "expandeddelight:chili_pepper_seeds"
+  },
+  "render": {
+    "type": "immersiveengineering:crop",
+    "block": "expandeddelight:chili_pepper_crop"
+  },
+  "results": [
+    {
+        "count": 3,
+        "id": "expandeddelight:chili_pepper"
+    }
+  ],
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 24000
+}

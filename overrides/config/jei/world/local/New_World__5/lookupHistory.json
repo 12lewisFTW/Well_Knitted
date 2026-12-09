@@ -1,0 +1,5 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"undergarden:utherium_growth"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mekanism:osmium_ore"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

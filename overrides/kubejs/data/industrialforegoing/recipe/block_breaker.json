@@ -1,0 +1,42 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "industrialforegoing:block_breaker"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {
+      "item": "minecraft:diamond_shovel"
+    },
+    "G": {
+      "tag": "c:gears/gold"
+    },
+    "I": {
+      "item": "minecraft:diamond_pickaxe"
+    },
+    "M": {
+      "item": "modern_industrialization:basic_machine_hull"
+    },
+    "P": {
+      "tag": "c:plastics"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "tag": "c:gears/invar"
+    }
+  },
+  "pattern": [
+    "PGP",
+    "IMD",
+    "SRS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "industrialforegoing:block_breaker"
+  }
+}

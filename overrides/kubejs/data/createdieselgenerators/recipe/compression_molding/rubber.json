@@ -1,0 +1,20 @@
+{
+  "type": "createdieselgenerators:compression_molding",
+  "ingredients": [
+    {
+      "item": "industrialforegoing:dryrubber"
+    },
+    {
+      "type": "fluid_stack",
+      "fluid": "modern_industrialization:steam",
+      "amount": 100
+    }
+  ],
+  "mold": "createdieselgenerators:bar",
+  "results": [
+    {
+      "id": "modern_industrialization:rubber_sheet",
+      "count": 16
+    }
+  ]
+}

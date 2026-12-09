@@ -1,0 +1,23 @@
+{
+  "type": "meadow:cooking",
+  "ingredients": [
+    {
+      "tag": "c:eggs"
+    },
+    {
+      "tag": "c:dusts/salt"
+    }
+  ],
+  "liquid": {
+    "id": "meadow:water",
+    "amount": 1
+  },
+  "container": "minecraft:glass_bottle",
+  "crafting_duration": 60,
+  "result": {
+    "id": "meadow:rennet",
+    "count": 2
+  }
+}
+
+

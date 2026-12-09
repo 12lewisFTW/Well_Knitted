@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "dGd",
+    "dCd",
+    "pRp"
+  ],
+  "key": {
+    "d": {
+      "tag": "productivemetalworks:fire_bricks"
+    },
+    "G": {
+      "item": "productivemetalworks:liquid_heating_coil"
+    },
+    "C": {
+      "item": "modern_industrialization:bronze_machine_casing"
+    },
+    "R": {
+      "item": "modern_industrialization:andesite_alloy_rotor"
+    },
+    "p": {
+      "tag": "modern_industrialization:fluid_pipes"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:bronze_melter",
+    "count": 1
+  }
+}

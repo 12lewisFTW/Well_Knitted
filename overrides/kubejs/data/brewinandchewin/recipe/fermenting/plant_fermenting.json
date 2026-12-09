@@ -1,0 +1,28 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "fermenting_time": 200,  
+  "base_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "tag": "#c:water"
+    },
+    "unit": "millibuckets"
+  },
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "create:pulpifiable"
+    },
+    {
+      "tag": "create:pulpifiable"
+    },
+    [],
+    []
+  ],
+  "result": {
+    "amount": 1000,
+    "id": "kubejs:plant_mash"
+  },
+  "unit": "millibuckets",
+  "temperature": 4
+}

@@ -1,0 +1,17 @@
+{
+  "type": "modern_industrialization:solidifier",
+  "eu": 4,
+  "duration": 200,
+  "fluid_inputs": [
+    {
+      "fluid": "kubejs:liquid_sugar",
+      "amount": 100
+    }
+  ],
+  "item_outputs": [
+  {
+    "item": "minecraft:sugar",
+    "amount": 1
+  }
+  ]
+}

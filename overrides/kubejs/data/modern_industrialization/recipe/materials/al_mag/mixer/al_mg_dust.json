@@ -1,0 +1,18 @@
+{
+  "type": "modern_industrialization:mixer",
+  "eu": 8,
+  "duration": 20,
+  "item_inputs": [{
+    "item": "modern_industrialization:magnesium_dust",
+    "amount": 1
+  },
+  {
+    "item": "modern_industrialization:aluminum_dust",
+    "amount": 3
+  }
+  ],
+  "item_outputs": {
+    "item": "modern_industrialization:al_mag_dust",
+    "amount": 4
+  }
+}

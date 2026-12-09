@@ -1,0 +1,19 @@
+{
+    "type":"minecraft:crafting_shaped",
+    "category":"misc",
+    "key":{
+        "#":{"item":"mekanismgenerators:solar_panel"},
+        "A":{"item":"modern_industrialization:kanthal_cable"},
+        "E":{"item":"modern_industrialization:lithium_battery"},
+        "I":{"item":"modern_industrialization:steel_large_plate"},
+        "O":{"tag":"c:plates/steel"}
+    },
+    "pattern":[
+        "###",
+        "AIA",
+        "OEO"
+    ],
+    "result":{
+        "count":1,
+        "id":"mekanismgenerators:solar_generator"}
+}

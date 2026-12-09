@@ -1,0 +1,17 @@
+{
+  "type": "immersiveengineering:alloy",
+  "input0":
+  {
+    "tag": "c:raw_materials/lead"
+  },
+  "input1": 
+  {
+    "item": "paganbless:cinnabar"
+  },
+  "result": {
+    "basePredicate": {
+      "item": "modern_industrialization:lead_ingot"
+    },
+    "count": 2
+  }
+}

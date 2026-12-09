@@ -1,0 +1,30 @@
+{
+  "type": "immersivepetroleum:distillation",
+  "byproducts": [],
+  "energy": 1024,
+  "input": {
+    "amount": 100,
+    "tag": "c:crude_oil"
+  },
+  "results": [
+    {
+      "amount": 45,
+      "id": "modern_industrialization:sulfuric_light_fuel"
+    },    
+    {
+      "amount": 20,
+      "id": "modern_industrialization:sulfuric_naphtha"
+    },
+    {
+      "amount": 5,
+      "id": "immersivepetroleum:kerosene"
+    },
+    {
+      "amount": 35,
+      "id": "modern_industrialization:sulfuric_heavy_fuel"
+    }
+
+
+  ],
+  "time": 80
+}

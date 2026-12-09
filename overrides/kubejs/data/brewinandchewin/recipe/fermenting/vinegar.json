@@ -1,0 +1,21 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "base_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "fluid": "kubejs:sweet_berry_wine"
+    },
+    "unit": "millibuckets"
+  },
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "farm_and_charm:yeast"
+    }
+  ],
+  "result": {
+    "amount": 1000,
+    "id": "kubejs:vinegar"
+  },
+  "unit": "millibuckets"
+}

@@ -1,0 +1,22 @@
+{
+  "type": "modern_industrialization:blast_furnace",
+  "eu": 16,
+  "duration": 50,
+
+  "item_outputs":[
+    {
+      "item": "immersiveengineering:insulating_glass",
+      "amount": 2
+    }
+  ],
+  "item_inputs": [
+    {
+      "amount": 1,
+      "tag": "c:dusts/iron"
+    },
+    {
+      "amount": 2,
+      "tag": "c:glass_blocks"
+    }
+  ]
+}

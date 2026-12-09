@@ -1,0 +1,65 @@
+{
+  "type": "immersiveengineering:mineral_mix",
+  "biome_predicates": [
+    [
+      "neoforge:is_overworld_like"
+    ]
+  ],
+  "fail_chance": 0.1,
+  "ores": [
+    {
+      "chance": 0.6,
+      "output": {
+        "tag": "c:ores/redstone"
+      }
+    },
+    {
+      "chance": 0.2,
+      "output": {
+        "id": "paganbless:cinnabar"
+      }
+    },
+    {
+      "chance": 0.2,
+      "output": {
+        "id": "minecraft:cinnabar"
+      }
+    },
+    {
+      "chance": 0.3,
+      "conditions": [
+        {
+          "type": "neoforge:not",
+          "value": {
+            "type": "neoforge:tag_empty",
+            "tag": "c:ores/mercury"
+          }
+        }
+      ],
+      "output": {
+        "tag": "c:ores/mercury"
+      }
+    }
+  ],
+  "spoils": [
+    {
+      "chance": 0.2,
+      "output": {
+        "id": "minecraft:gravel"
+      }
+    },
+    {
+      "chance": 0.5,
+      "output": {
+        "id": "minecraft:cobblestone"
+      }
+    },
+    {
+      "chance": 0.3,
+      "output": {
+        "id": "minecraft:cobbled_deepslate"
+      }
+    }
+  ],
+  "weight": 20
+}

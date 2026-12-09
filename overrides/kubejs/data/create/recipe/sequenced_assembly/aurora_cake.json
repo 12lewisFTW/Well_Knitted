@@ -1,0 +1,70 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createaddition:cake_base_baked"
+  },
+  "results": [
+    {
+      "id": "twilightdelight:aurora_cake"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createaddition:cake_base_baked"
+        },
+        [
+          {
+            "item": "twilightforest:aurora_block"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "createaddition:cake_base_baked"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createaddition:cake_base_baked"
+        },
+        [
+          {
+            "item": "twilightforest:aurora_block"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "createaddition:cake_base_baked"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createaddition:cake_base_baked"
+        },
+        [
+          {
+            "item": "minecraft:sugar"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "createaddition:cake_base_baked"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createaddition:cake_base_baked"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "immersivepetroleum:distillation",
+  "byproducts": [],
+  "energy": 1024,
+  "input": {
+    "amount": 45,
+    "fluid": "modern_industrialization:steam_cracked_light_fuel"
+  },
+  "results": [
+    {
+      "amount": 80,
+      "id": "modern_industrialization:methane"
+    },
+    {
+      "amount": 80,
+      "id": "immersivepetroleum:petroleum_gas"
+    },
+    {
+      "amount": 35,
+      "id": "immersivepetroleum:gasoline"
+    }
+  ],
+  "time": 80
+}

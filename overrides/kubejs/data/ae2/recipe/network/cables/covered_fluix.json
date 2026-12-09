@@ -1,0 +1,23 @@
+{
+  "type": "modern_industrialization:assembler",
+  "eu": 16,
+  "duration": 40,
+  "item_inputs": [
+    {
+      "item": "ae2:fluix_glass_cable",
+      "amount": 8
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid" : "modern_industrialization:synthetic_rubber",
+      "amount" : 80
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "ae2:fluix_covered_cable",
+      "amount": 8
+    }
+  ]
+}

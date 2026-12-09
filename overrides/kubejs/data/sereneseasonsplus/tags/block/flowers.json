@@ -1,0 +1,20 @@
+{
+  "replace": true,
+  "values":[
+    "minecraft:dandelion",
+    "minecraft:poppy",
+    "minecraft:red_tulip",
+    "minecraft:orange_tulip",
+    "minecraft:white_tulip",
+    "minecraft:pink_tulip",
+    "minecraft:sunflower",
+    "minecraft:rose_bush",
+    "minecraft:bush",
+    "farm_and_charm:wild_nettle",
+    "projectvibrantjourneys:yellow_wildflowers",
+    "projectvibrantjourneys:orange_wildflowers",
+    "projectvibrantjourneys:blue_wildflowers",
+    "projectvibrantjourneys:purple_wildflowers",
+    "projectvibrantjourneys:white_wildflowers"
+  ]
+}

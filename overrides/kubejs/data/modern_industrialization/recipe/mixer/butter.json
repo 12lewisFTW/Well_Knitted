@@ -1,0 +1,13 @@
+{
+  "type": "modern_industrialization:mixer",
+  "eu": 2,
+  "duration": 200,
+  "fluid_inputs": {
+    "fluid": "kubejs:cream",
+    "amount": 250
+  },
+  "item_outputs": {
+    "item": "farm_and_charm:butter",
+    "amount": 4
+  }
+}

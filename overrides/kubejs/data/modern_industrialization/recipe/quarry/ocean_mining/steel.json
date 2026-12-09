@@ -1,0 +1,58 @@
+{
+  "type": "modern_industrialization:quarry",
+  "eu": 8,
+  "duration": 400,
+  "item_inputs": {
+    "item": "modern_industrialization:steel_drill",
+    "amount": 1,
+    "probability": 0.04
+  },
+  "item_outputs": [
+    {
+      "item": "modern_industrialization:antimony_ore",
+      "amount": 1,
+      "probability": 0.05
+    },
+    {
+      "item": "minecraft:lapis_ore",
+      "amount": 1,
+      "probability": 0.05
+    },
+    {
+      "item": "modern_industrialization:lead_ore",
+      "amount": 1,
+      "probability": 0.1
+    },
+    {
+      "item": "modern_industrialization:nickel_ore",
+      "amount": 1,
+      "probability": 0.1
+    },
+    {
+      "item": "modern_industrialization:salt_ore",
+      "amount": 1,
+      "probability": 0.9
+    },
+    {
+      "item": "minecraft:sand",
+      "amount": 4,
+      "probability": 0.75
+    },
+    {
+      "item": "minecraft:gravel",
+      "amount": 4,
+      "probability": 0.75
+    },
+    {
+      "item": "minecraft:clay",
+      "amount": 2,
+      "probability": 0.3
+    }
+  ],
+    "process_conditions": [
+    {
+      "type": "modern_industrialization:biome",
+      "tag": "neoforge:is_ocean"
+    }
+  ]
+}

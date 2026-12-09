@@ -1,0 +1,20 @@
+{
+  "type": "farm_and_charm:stove",
+  "ingredients": [
+    {
+      "item": "create:dough"
+    },
+    {
+      "item": "twilightforest:liveroot"
+    },
+    {
+      "tag": "farm_and_charm:milk"
+    }
+  ],
+  "result": {
+    "id": "twilightforest:maze_wafer",
+    "count": 12
+  },
+  "experience": 0.5,
+  "requiresLearning": false
+}

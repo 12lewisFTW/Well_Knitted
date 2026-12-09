@@ -1,0 +1,12 @@
+{
+    "entity.minecraft.villager.industrialist": "Industrialist",
+    "dimension.minecraft.nether": "Nether",
+    "dimension.twilightforest.twilight_forest": "Twilight Forest",
+    "tag.worldgen.biome.neoforge.is_oil_bearing": "Tundra, Desert Or Ocean",
+    "tag.worldgen.biome.neoforge.steel_drill_can_generate_bauxite": "Hot But Not A Desert Or Underground",
+    "tag.worldgen.biome.neoforge.steel_drill_cannot_generate_bauxite": "Not Hot Or Ocean And Considered 'Overworld-Like' In Any Dimension",
+    "tag.worldgen.biome.neoforge.is_ocean": "Considered Ocean In Any Dimension",
+    "tag.worldgen.biome.neoforge.is_land": "Considered 'Overworld-Like' In Any Dimension Not An Ocean Or Underground",
+    "tag.worldgen.biome.neoforge.is_overworld_like_not_twilight": "Considered 'Overworld-Like' In Any Dimension Not Twilight",
+    "tag.worldgen.biome.neoforge.is_overworld_like": "Considered 'Overworld-Like' In Any Dimension"
+}

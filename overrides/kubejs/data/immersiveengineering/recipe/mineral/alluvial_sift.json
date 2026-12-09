@@ -1,0 +1,53 @@
+{
+  "type": "immersiveengineering:mineral_mix",
+  "biome_predicates": [
+    [
+      "neoforge:is_overworld_like"
+    ],
+    [
+      "neoforge:is_river"
+    ]
+  ],
+  "fail_chance": 0.2,
+  "ores": [
+    {
+      "chance": 0.05,
+      "output": {
+        "tag": "c:gems/diamond"
+      }
+    },
+    {
+      "chance": 0.475,
+      "output": {
+        "id": "minecraft:clay"
+      }
+    },
+    {
+      "chance": 0.475,
+      "output": {
+        "id": "minecraft:sand"
+      }
+    }
+  ],
+  "spoils": [
+    {
+      "chance": 0.6,
+      "output": {
+        "id": "minecraft:gravel"
+      }
+    },
+    {
+      "chance": 0.3,
+      "output": {
+        "id": "minecraft:cobblestone"
+      }
+    },
+    {
+      "chance": 0.1,
+      "output": {
+        "id": "minecraft:coarse_dirt"
+      }
+    }
+  ],
+  "weight": 15
+}

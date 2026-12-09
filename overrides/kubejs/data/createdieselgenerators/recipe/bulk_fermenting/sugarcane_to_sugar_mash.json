@@ -1,0 +1,30 @@
+{
+  "type": "createdieselgenerators:bulk_fermenting",
+  "ingredients": [
+    {
+      "tag": "c:crops/fermentable"
+    },
+    {
+      "tag": "c:crops/fermentable"
+    },
+    {
+      "tag": "c:crops/fermentable"
+    },
+    {
+      "type": "fluid_stack",
+      "fluid": "minecraft:water",
+      "amount": 3000
+    }
+  ],
+  "processing_time": 400,
+  "results": [
+    {
+        "id": "kubejs:sugar_mash",
+        "amount": 2000
+    },
+    {
+      "id": "kubejs:plant_mash",
+      "amount": 1000
+    }
+  ]
+}

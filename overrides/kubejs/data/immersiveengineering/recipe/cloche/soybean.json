@@ -1,0 +1,20 @@
+{
+  "type": "immersiveengineering:cloche",
+  "input": {
+    "item": "vegandelight:soybean"
+  },
+  "render": {
+    "type": "immersiveengineering:crop",
+    "block": "vegandelight:soybean_crop"
+  },
+  "results": [
+    {
+      "count": 3,
+      "id": "vegandelight:soybean"
+    }
+  ],
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 24000
+}

@@ -1,0 +1,15 @@
+{
+  "type": "productivemetalworks:block_casting",
+  "cast": {
+    "item": "productivemetalworks:powered_heating_coil"
+  },
+  "consume_cast": true,
+  "fluid": {
+    "amount": 900,
+    "fluid": "sgearmetalworks:molten_crimson_steel"
+  },
+  "result": {
+    "count": 1,
+    "id": "productivemetalworks:high_powered_heating_coil"
+  }
+}

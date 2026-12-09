@@ -1,0 +1,23 @@
+{
+  "type": "modern_industrialization:coke_oven",
+  "duration": 100,
+  "eu": 2,
+  "fluid_outputs": [
+    {
+      "amount": 100,
+      "fluid": "immersiveengineering:creosote"
+    }
+  ],
+  "item_inputs": [
+    {
+      "amount": 1,
+      "item": "minecraft:charcoal"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 1,
+      "item": "supplementaries:ash"
+    }
+  ]
+}

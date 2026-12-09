@@ -1,0 +1,22 @@
+{
+  "type": "extended_industrialization:canning_machine",
+  "eu": 32,
+  "duration": 200,
+  "item_inputs": [
+    {
+      "item" : "immersiveengineering:light_bulb",
+      "amount": 1
+    }
+  ],
+
+  "fluid_inputs": [
+    {
+      "fluid" : "modern_industrialization:xenon",
+      "amount" : 250
+    }
+  ],
+  "item_outputs": {
+    "item" : "kubejs:xenon_lamp",
+    "amount": 1
+  }
+}

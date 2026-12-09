@@ -1,0 +1,45 @@
+{
+  "type": "modern_industrialization:chemical_reactor",
+  "eu": 16,
+  "duration": 300,
+  "item_inputs": [
+    {
+        "item": "modern_industrialization:magnesium_dust",
+        "amount": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "modern_industrialization:menthol",
+      "amount": 1000
+    },
+    {
+      "fluid": "modern_industrialization:sodium_hydroxide",
+      "amount": 1000
+    },
+    {
+      "fluid": "modern_industrialization:parafin",
+      "amount": 1000
+    }
+  ],
+  "item_outputs": [
+    {
+        "item": "modern_industrialization:sodium_magnesium_dust",
+        "amount": 1
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "fluid": "modern_industrialization:hydrogen",
+      "amount": 500
+    },
+    {
+      "fluid": "modern_industrialization:menthol",
+      "amount": 1000
+    },
+    {
+      "fluid": "modern_industrialization:parafin",
+      "amount": 1000
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+    "type":"minecraft:crafting_shaped",
+    "category":"misc",
+    "key":{
+        "#":{"item":"minecraft:furnace"},
+        "S":{"tag":"c:plates/steel"},
+        "X":{"item":"immersiveengineering:radiator"},
+        "C":{"item":"modern_industrialization:constantan_heat_pipe"}
+    },
+    "pattern":[
+        "SCS",
+        "#X#",
+        "SSS"
+    ],
+    "result":{
+        "count":1,
+        "id":"mekanism:fuelwood_heater"}
+}

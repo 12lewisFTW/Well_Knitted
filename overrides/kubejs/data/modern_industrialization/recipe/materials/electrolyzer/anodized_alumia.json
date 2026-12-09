@@ -1,0 +1,19 @@
+{
+  "type": "modern_industrialization:electrolyzer",
+  "eu": 32,
+  "duration": 6000,
+  "item_inputs": {
+    "item": "modern_industrialization:aluminum_large_plate",
+    "amount": 1
+  },
+    "fluid_inputs": {
+    "fluid": "modern_industrialization:hydrochloric_acid",
+    "amount": 2000
+  },
+  "item_outputs": [
+    {
+      "item": "modern_industrialization:anodized_alumina_large_plate",
+      "amount": 1
+    }
+  ]
+}

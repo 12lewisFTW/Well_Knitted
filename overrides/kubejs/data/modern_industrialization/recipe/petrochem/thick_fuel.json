@@ -1,0 +1,27 @@
+{
+  "type": "modern_industrialization:centrifuge",
+  "eu": 8,
+  "duration": 200,
+  "fluid_inputs" : [
+    {
+      "fluid" :  "modern_industrialization:thick_fuel",
+      "amount": 100
+    }
+  ],
+  "item_outputs":[
+    {
+      "item": "immersivepetroleum:bitumen",
+      "amount": 1
+
+    }
+  ],
+  "fluid_outputs": [
+  {
+    "fluid": "modern_industrialization:sulfuric_heavy_fuel",
+    "amount": 80
+  },
+  {
+    "fluid": "industrialforegoing:sludge",
+    "amount": 20
+  }
+]}

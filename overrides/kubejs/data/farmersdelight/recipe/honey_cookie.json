@@ -1,0 +1,17 @@
+{
+  "type": "farm_and_charm:stove",
+  "ingredients": [
+    {
+      "item": "create:dough"
+    },
+    {
+      "item": "extended_industrialization:crystallized_honey"
+    }
+  ],
+  "result": {
+    "id": "farmersdelight:honey_cookie",
+    "count": 8
+  },
+  "experience": 0.5,
+  "requiresLearning": false
+}

@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "tropicraft:coconut"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 4,
+        "id": "tropicraft:coconut_chunk"
+      }
+    }
+  ],
+  "tool": [
+    {
+      "tag": "c:tools/hammer"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "modern_industrialization:shop",
+  "eu": 2,
+  "duration": 100,
+  "item_inputs": [
+    {
+      "tag" : "c:crops/melon",
+    "amount": 64
+    }
+    ],
+  "item_outputs": {
+    "item" : "create_currency_shops:copper_coin",
+    "amount": 1
+  }
+}

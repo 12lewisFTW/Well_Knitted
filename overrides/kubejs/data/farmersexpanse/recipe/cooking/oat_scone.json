@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cooking",
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "brewery:dried_oat"
+    },
+    {
+      "item": "farmersexpanse:batter"
+    },
+    {
+      "item": "farmersexpanse:butter"
+    },
+    {
+      "tag": "c:foods/dough/plant"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "farmersexpanse:oat_scone"
+  },
+  "container": {
+    "id": "minecraft:bowl"
+  },
+
+  "cookingtime": 200
+}

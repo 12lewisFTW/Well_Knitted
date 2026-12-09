@@ -1,0 +1,26 @@
+{
+	"targets": [
+		"minecraft:blue_ice",
+		"minecraft:packed_ice"
+	],
+	"ignore_missing_targets": true,
+	"append_models": [
+		{
+			"model": "snowrealmagic:block/leaf_snowy_leaves",
+			"conditions": [
+				{
+					"type": "fusion:match_block",
+					"blocks": [
+						"minecraft:snow",
+						"minecraft:snow_block"
+					],
+					"offset": [
+						0.0,
+						1.0,
+						0.0
+					]
+				}
+			]
+		}
+	]
+}

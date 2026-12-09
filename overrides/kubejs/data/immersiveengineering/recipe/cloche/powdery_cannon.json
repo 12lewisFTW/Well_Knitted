@@ -1,0 +1,27 @@
+{
+  "type": "immersiveengineering:cloche",
+    "fluid": {
+    "fluid": "minecraft:lava"
+  },
+  "input": {
+    "item": "mynethersdelight:powder_cannon"
+  },
+  "render": {
+    "type": "immersiveengineering:stacking",
+    "block": "mynethersdelight:powdery_cane"
+  },
+  "results": [
+    {
+      "count": 10,
+      "id": "mynethersdelight:powder_cannon"
+    },
+    {
+        "count": 1,
+        "id": "mynethersdelight:bullet_pepper"
+    }
+  ],
+  "soil": {
+    "item": "minecraft:crimson_nylium"
+  },
+  "time": 16000
+}

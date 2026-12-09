@@ -1,0 +1,16 @@
+{
+  "type": "sophisticatedbackpacks:smithing_backpack_upgrade",
+  "addition": {
+    "item": "modern_industrialization:titanium_large_plate"
+  },
+  "base": {
+    "item": "sophisticatedbackpacks:gold_backpack"
+  },
+  "result": {
+    "count": 1,
+    "id": "sophisticatedbackpacks:diamond_backpack"
+  },
+  "template": {
+    "item": "twilightforest:tanned_leather"
+  }
+}

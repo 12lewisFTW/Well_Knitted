@@ -1,0 +1,20 @@
+{
+  "type": "modern_industrialization:centrifuge",
+  "eu": 8,
+  "duration": 200,
+  "item_inputs" : [
+    {"item" :  "create:pulp",
+    "amount": 1}
+  ],
+  "item_outputs":[
+    {
+      "item": "mekanism:bio_fuel",
+      "amount": 1
+
+    }
+  ],
+  "fluid_outputs": {
+    "fluid": "modern_industrialization:sugar_solution",
+    "amount": 150
+  }
+}

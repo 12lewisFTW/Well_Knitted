@@ -1,0 +1,23 @@
+{
+  "type": "modern_industrialization:melter",
+  "eu": 2,
+  "duration": 20,
+  "fluid_inputs": [
+    {
+      "fluid": "modern_industrialization:sodium_hydroxide",
+      "amount": 250
+    }
+  ],
+  "item_inputs": [
+    {
+      "item": "modern_industrialization:bauxite_dust",
+      "amount": 10
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "fluid": "kubejs:alumina_slurry",
+      "amount": 250
+    }
+  ]
+}

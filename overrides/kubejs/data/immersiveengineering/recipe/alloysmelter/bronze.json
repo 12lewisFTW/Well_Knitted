@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/bronze"
+      }
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/tin"
+      }
+    }
+  ],
+  "type": "immersiveengineering:alloy",
+  "input0": {
+    "basePredicate": [{
+      "tag": "c:ingots/copper"
+    },
+    {
+      "tag": "c:dusts/copper"
+    },
+    {
+      "tag": "c:raw_materials/copper"
+    }
+    ],
+    "count": 3
+  },
+  "input1": [{
+    "tag": "c:ingots/tin"
+  },
+  {
+    "tag": "c:dusts/tin"
+  },
+  {
+    "tag": "c:raw_materials/tin"
+  }
+  ],
+  "result": {
+    "basePredicate": {
+      "tag": "c:ingots/bronze"
+    },
+    "count": 4
+  }
+}

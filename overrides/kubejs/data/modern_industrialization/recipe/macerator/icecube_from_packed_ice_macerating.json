@@ -1,0 +1,17 @@
+{
+  "type": "modern_industrialization:macerator",
+  "duration": 300,
+  "eu": 2,
+  "item_inputs": [
+    {
+      "amount": 1,
+      "item": "minecraft:packed_ice"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 54,
+      "item": "neapolitan:ice_cubes"
+    }
+  ]
+}

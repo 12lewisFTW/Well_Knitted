@@ -1,0 +1,21 @@
+{
+  "type": "modern_industrialization:centrifuge",
+  "eu": 8,
+  "duration": 400,
+  "fluid_inputs":{
+    "fluid":"modern_industrialization:superconcentrated_brine",
+    "amount": 1000
+  },
+  "fluid_outputs": [{
+    "fluid": "minecraft:water",
+    "amount": 200
+  },
+  {
+    "fluid": "modern_industrialization:sodium_hydroxide",
+    "amount": 700
+  },
+  {
+    "fluid": "mekanism:lithium",
+    "amount": 100
+  }]
+}

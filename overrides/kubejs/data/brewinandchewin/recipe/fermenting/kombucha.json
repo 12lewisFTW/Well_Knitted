@@ -1,0 +1,29 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "base_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "id": "brewinandchewin:vodka"
+    },
+    "unit": "millibuckets"
+  },
+  "fermentingtime": 9600,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "c:foods/vegetable/carrot"
+    },
+    {
+      "item": "minecraft:sweet_berries"
+    },
+    {
+      "item": "herbalbrews:dried_black_tea"
+    }
+  ],
+  "result": {
+    "amount": 1000,
+    "id": "brewinandchewin:kombucha"
+  },
+  "temperature": 3,
+  "unit": "millibuckets"
+}

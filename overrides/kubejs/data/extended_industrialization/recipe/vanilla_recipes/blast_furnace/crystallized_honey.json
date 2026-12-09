@@ -1,0 +1,17 @@
+{
+  "type": "modern_industrialization:melter",
+  "duration": 2000,
+  "eu": 2,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "tag": "c:honey"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 1,
+      "item": "extended_industrialization:crystallized_honey"
+    }
+  ]
+}

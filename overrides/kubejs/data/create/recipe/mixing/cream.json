@@ -1,0 +1,14 @@
+{
+  "type": "create:mixing",
+  "ingredients": [{
+    "type": "neoforge:tag",
+      "amount": 1000,
+      "tag": "c:milk"
+    }],
+  "results": [
+    {
+      "id": "kubejs:cream",
+      "amount": 250
+    }
+  ]
+}

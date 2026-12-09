@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "gdg",
+    "GCG",
+    "pRp"
+  ],
+  "key": {
+    "d": {
+      "item": "minecraft:diamond"
+    },
+    "G": {
+      "tag": "c:gears/brass"
+    },
+    "C": {
+      "item": "modern_industrialization:bronze_machine_casing"
+    },
+    "p": {
+      "tag": "modern_industrialization:fluid_pipes"
+    },
+    "R": {
+      "item": "modern_industrialization:andesite_alloy_rotor"
+    },
+    "g" :{
+      "tag": "c:glass_blocks"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:bronze_cutting_machine",
+    "count": 1
+  }
+}

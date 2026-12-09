@@ -1,0 +1,27 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "none",
+  "ingredients": [
+    {
+      "tag": "c:foods/strawberry"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "neapolitan:ice_cubes"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 1000,
+      "tag": "c:milk"
+      
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "neapolitan:strawberry_ice_cream_block"
+    }
+  ]
+}

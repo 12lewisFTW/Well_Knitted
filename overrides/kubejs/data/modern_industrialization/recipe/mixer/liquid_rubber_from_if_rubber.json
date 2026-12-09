@@ -1,0 +1,27 @@
+{
+  "type": "modern_industrialization:mixer",
+  "eu": 4,
+  "duration": 25,
+  "fluid_inputs": [
+    {
+      "fluid": "modern_industrialization:synthetic_oil",
+      "amount": 2000
+    }
+  ],
+  "item_inputs": [
+    {
+        "item": "industrialforegoing:dryrubber",
+        "amount": 1
+    },
+    {
+        "tag": "c:dusts/sulfur",
+        "amount": 1
+    }
+  ],
+  "fluid_outputs": [
+  {
+    "fluid": "modern_industrialization:synthetic_rubber",
+    "amount": 2000
+  }
+  ]
+}

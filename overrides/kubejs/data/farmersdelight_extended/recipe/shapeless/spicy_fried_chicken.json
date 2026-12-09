@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "farmersdelight_extended:fried_chicken"
+    },
+    {
+      "item": "farmersdelight_extended:fried_chicken"
+    },
+    {
+      "item": "farmersdelight_extended:fried_chicken"
+    },
+    {
+      "item": "farmersdelight_extended:fried_chicken"
+    },
+    {
+      "tag": "mynethersdeight:hot_spice"
+    }
+  ],
+  "result": {
+    "id": "farmersdelight_extended:spicy_fried_chicken",
+    "count": 4
+  }
+}

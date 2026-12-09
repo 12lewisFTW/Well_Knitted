@@ -1,0 +1,16 @@
+{
+  "type": "ae2:inscriber",
+  "ingredients": {
+    "middle": {
+      "item": "modern_industrialization:conductive_quartz_plate"
+    },
+    "top": {
+      "item": "ae2:calculation_processor_press"
+    }
+  },
+  "mode": "inscribe",
+  "result": {
+    "count": 1,
+    "id": "ae2:printed_calculation_processor"
+  }
+}

@@ -1,0 +1,29 @@
+{
+	"type": "modern_industrialization:shop",
+	"eu": 2,
+	"duration": 60,
+	"item_inputs": [
+		{
+			"item": "farmers_delight_christmas_editon:hot_cocoa_with_marshmallows_and_candy_cane",
+			"amount": 16
+		},
+		{
+			"item": "farmers_delight_christmas_editon:hot_cocoa_with_marshmallows_and_candy_cane",
+			"amount": 16
+		},
+		{
+			"item": "farmers_delight_christmas_editon:hot_cocoa_with_marshmallows_and_candy_cane",
+			"amount": 16
+		},
+		{
+			"item": "farmers_delight_christmas_editon:hot_cocoa_with_marshmallows_and_candy_cane",
+			"amount": 2
+		}
+	],
+	"item_outputs": [
+		{
+			"item": "create_currency_shops:copper_coin",
+			"amount": 1
+		}
+	]
+}

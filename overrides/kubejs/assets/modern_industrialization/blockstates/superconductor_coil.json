@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "": {
+      "model": "minecraft:block/air"
+    }
+  },
+  
+  "athena:loader": "athena:limited_pillar",
+  "ctm_textures": {
+    "bottom": "modern_industrialization:block/superconductor_coil/ctm/coil_side_bottom",
+    "center": "modern_industrialization:block/superconductor_coil/ctm/coil_side_middle",
+    "particle": "modern_industrialization:block/superconductor_coil/ctm/coil_side_self",
+    "self": "modern_industrialization:block/superconductor_coil/ctm/coil_side_self",
+    "top": "modern_industrialization:block/superconductor_coil/ctm/coil_side_top"
+  }
+}

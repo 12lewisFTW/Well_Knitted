@@ -1,0 +1,14 @@
+{
+  "type": "immersiveengineering:coke_oven",
+  "creosote": 100,
+  "input": {
+    "basePredicate": {
+      "item": "minecraft:charcoal"
+    },
+    "count": 8
+  },
+  "result": {
+    "id": "supplementaries:ash"
+  },
+  "time": 300
+}

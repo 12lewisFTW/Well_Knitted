@@ -1,0 +1,21 @@
+{
+  "type": "modern_industrialization:blast_furnace",
+  "eu": 16,
+  "duration": 100,
+
+  "item_inputs":[
+    {
+      "tag": "ae2:all_quartz_dust",
+      "amount": 4
+    },
+    {
+      "tag": "c:glass_blocks/cheap",
+      "amount": 4
+    }
+  ],
+  
+  "item_outputs": {
+    "item": "ae2:quartz_glass",
+    "amount": 4
+  }
+}

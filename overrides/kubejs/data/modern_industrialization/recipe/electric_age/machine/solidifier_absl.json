@@ -1,0 +1,30 @@
+{
+  "type" : "minecraft:crafting_shaped",
+  "pattern" : [
+    "CXC",
+    "CHC",
+    "AcA"
+  ],
+  "key":
+  {
+    "A" : {
+      "item" : "modern_industrialization:tin_cable"
+    },
+    "c" : {
+      "item" : "modern_industrialization:electronic_circuit"
+    },
+    "X" : {
+      "item": "productivemetalworks:casting_basin"
+    },
+    "C" : {
+      "item": "minecraft:packed_ice"
+    },
+    "H" :{
+      "item" : "modern_industrialization:basic_machine_hull"
+    }
+  },
+
+  "result": {
+    "id": "modern_industrialization:electric_solidifier"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "modern_industrialization:cutting_machine",
+  "duration": 100,
+  "eu": 8,
+  "fluid_inputs": [
+    {
+      "amount": 1,
+      "fluid": "modern_industrialization:lubricant"
+    }
+  ],
+  "item_inputs": [
+    {
+      "amount": 1,
+      "item": "modern_industrialization:silicon_n_doped_plate"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 9,
+      "item": "kubejs:silicon_n_doped_tiny_plate"
+    }
+  ]
+}

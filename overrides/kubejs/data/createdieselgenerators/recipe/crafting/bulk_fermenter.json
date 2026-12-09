@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "SBS",
+    "AAA"
+  ],
+  "key": {
+    "B": {
+      "item": "brewinandchewin:keg"
+    },
+    "S": {
+      "item": "modern_industrialization:steel_tiny_plate"
+    },
+    "A": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "result": {
+    "id": "createdieselgenerators:bulk_fermenter",
+    "count": 3
+  }
+}

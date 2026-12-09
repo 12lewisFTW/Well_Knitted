@@ -1,0 +1,58 @@
+{
+  "values": {
+    "#c:dusts/coal": {
+      "burn_time": 2400
+    },
+    "modern_industrialization:carbon_dust": {
+      "burn_time": 6400
+    },
+    "modern_industrialization:carbon_tiny_dust": {
+      "burn_time": 640
+    },
+    "modern_industrialization:coal_crushed_dust": {
+      "burn_time": 2400
+    },
+    "modern_industrialization:coal_tiny_dust": {
+      "burn_time": 200
+    },
+    "modern_industrialization:coke": {
+      "burn_time": 6400
+    },
+    "modern_industrialization:coke_block": {
+      "burn_time": 64000
+    },
+    "modern_industrialization:coke_dust": {
+      "burn_time": 6400
+    },
+    "modern_industrialization:guidebook": {
+      "burn_time": 300
+    },
+    "modern_industrialization:lignite_coal": {
+      "burn_time": 1200
+    },
+    "modern_industrialization:lignite_coal_block": {
+      "burn_time": 12000
+    },
+    "modern_industrialization:lignite_coal_crushed_dust": {
+      "burn_time": 1400
+    },
+    "modern_industrialization:lignite_coal_dust": {
+      "burn_time": 1400
+    },
+    "modern_industrialization:lignite_coal_tiny_dust": {
+      "burn_time": 140
+    },
+    "minecraft:coal": {
+      "burn_time": 2000
+    },
+    "minecraft:coal_block": {
+      "burn_time": 20000
+    },
+      "mekanism:bio_fuel": {
+      "burn_time": 400
+    },
+      "mekanism:block_bio_fuel": {
+      "burn_time": 4000
+    }
+  }   
+}

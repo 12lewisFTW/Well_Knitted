@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "industrialforegoing:sludge_refiner"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:bucket"
+    },
+    "G": {
+      "tag": "c:gears/invar"
+    },
+    "L": {
+      "item": "modern_industrialization:steel_boiler"
+    },
+    "M": {
+      "item": "modern_industrialization:basic_machine_hull"
+    },
+    "P": {
+      "tag": "c:plastics"
+    },
+    "R": {
+      "tag": "c:gears/gold"
+    }
+  },
+  "pattern": [
+    "PBP",
+    "LML",
+    "GRG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "industrialforegoing:sludge_refiner"
+  }
+}

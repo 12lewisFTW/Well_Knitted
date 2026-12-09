@@ -1,0 +1,35 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedstorage:stack_upgrade_tier_1"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "farmersdelight:canvas"
+    },
+    "L": [
+    {
+      "tag": "c:rods/natural/wooden"
+    },
+    {
+      "tag": "c:rods/wooden"
+    }
+    ],
+    "S": {
+      "tag": "c:strings"
+    }
+  },
+  "pattern": [
+    "SLS",
+    "LBL",
+    "SLS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sophisticatedstorage:stack_upgrade_tier_1"
+  }
+}

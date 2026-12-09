@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "": {
+      "model": "minecraft:block/air"
+    }
+  },
+  
+  "athena:loader": "athena:limited_pillar",
+  "ctm_textures": {
+    "bottom": "modern_industrialization:block/cupronickel_coil/ctm/cupronickel_coil/1",
+    "center": "modern_industrialization:block/cupronickel_coil/ctm/cupronickel_coil/2",
+    "particle": "modern_industrialization:block/cupronickel_coil/ctm/cupronickel_coil/3",
+    "self": "modern_industrialization:block/cupronickel_coil/ctm/cupronickel_coil/3",
+    "top": "modern_industrialization:block/cupronickel_coil/ctm/cupronickel_coil/4"
+  }
+}

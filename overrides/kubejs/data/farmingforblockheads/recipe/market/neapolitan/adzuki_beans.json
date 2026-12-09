@@ -1,0 +1,8 @@
+{
+  "type": "farmingforblockheads:market",
+  "category": "farmingforblockheads:seeds",
+  "preset": "neapolitan:seeds",
+  "result": {
+    "item": "neapolitan:adzuki_beans"
+  }
+}

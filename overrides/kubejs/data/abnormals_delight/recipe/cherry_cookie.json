@@ -1,0 +1,17 @@
+{
+  "type": "farm_and_charm:stove",
+  "ingredients": [
+    {
+      "item": "create:dough"
+    },
+    {
+      "tag": "c:foods/cherry"
+    }
+  ],
+  "result": {
+    "id": "abnormals_delight:cherry_cookie",
+    "count": 8
+  },
+  "experience": 0.5,
+  "requiresLearning": false
+}

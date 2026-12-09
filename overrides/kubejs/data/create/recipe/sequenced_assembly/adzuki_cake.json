@@ -1,0 +1,70 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createaddition:cake_base_baked"
+  },
+  "results": [
+    {
+      "id": "neapolitan:adzuki_cake"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createaddition:cake_base_baked"
+        },
+        [
+          {
+            "item": "farmers_delight_christmas_editio:royal_frosting_red"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "createaddition:cake_base_baked"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createaddition:cake_base_baked"
+        },
+        [
+          {
+            "item": "neapolitan:roasted_adzuki_beans"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "createaddition:cake_base_baked"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createaddition:cake_base_baked"
+        },
+        [
+          {
+            "item": "neapolitan:roasted_adzuki_beans"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "createaddition:cake_base_baked"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createaddition:cake_base_baked"
+  }
+}

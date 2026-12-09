@@ -1,0 +1,13 @@
+{
+  "type": "immersiveengineering:blast_furnace",
+  "input": {
+    "item": "modern_industrialization:uncooked_steel_dust"
+  },
+  "result": {
+    "tag": "c:ingots/steel"
+  },
+  "slag": {
+    "tag": "c:slag"
+  },
+  "time": 600
+}

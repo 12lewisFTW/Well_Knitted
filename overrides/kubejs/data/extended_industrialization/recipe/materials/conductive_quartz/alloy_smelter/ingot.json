@@ -1,0 +1,34 @@
+{
+  "type": "extended_industrialization:alloy_smelter",
+  "duration": 200,
+  "eu": 4,
+  "item_inputs": [
+    {
+      "type": "neoforge:compound",
+      "amount": 3,
+      "children": [
+        {
+          "item": "modern_industrialization:copper_tiny_dust"
+        },
+        {
+          "tag": "c:nuggets/copper"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:compound",
+      "amount": 1,
+      "children": [
+        {
+          "tag": "c:dusts/certus_quartz"
+        }
+      ]
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 2,
+      "item": "modern_industrialization:conductive_quartz_ingot"
+    }
+  ]
+}

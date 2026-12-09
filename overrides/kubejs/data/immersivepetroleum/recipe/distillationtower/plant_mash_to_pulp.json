@@ -1,0 +1,27 @@
+{
+  "type": "immersivepetroleum:distillation",
+  "byproducts": [
+    {
+      "chance": 1.00,
+      "output": {
+        "id": "create:pulp"
+      }
+    }
+  ],
+  "energy": 1024,
+  "input": {
+    "amount": 500,
+    "fluid": "kubejs:plant_mash"
+  },
+  "results": [
+    {
+      "amount": 50,
+      "id": "kubejs:crop_mash"
+    },
+    {
+      "amount": 500,
+      "id": "minecraft:water"
+    }
+  ],
+  "time": 80
+}

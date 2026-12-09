@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "agricraft"
+    }
+  ],
+  "type": "pylons:harvesting",
+  "block": [{
+    "agricraft:crop": [
+      {
+      "genes": [
+        {
+        "species": [
+          {
+            "dom": "mynethersdelights:powdercannon"
+          }
+        ]
+        }
+      ]
+      }
+    ]  
+    }
+  ],
+  "output": {
+        "chance": 1,
+        "count": 3,
+        "id": "mynethersdelight:powder_cannon"
+    }
+
+}

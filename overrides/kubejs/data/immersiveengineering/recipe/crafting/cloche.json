@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "immersiveengineering:basic_engineering"
+    },
+    "e": {
+      "item": "immersiveengineering:light_bulb"
+    },
+    "g": {
+      "tag": "c:glass_blocks"
+    },
+    "w": {
+      "item": "create:mechanical_arm"
+    },
+    "m": {
+      "item": "create:mechanical_harvester"
+    }
+  },
+  "pattern": [
+    "geg",
+    "gmg",
+    "cwc"
+  ],
+  "result": {
+    "count": 1,
+    "id": "immersiveengineering:cloche"
+  }
+}

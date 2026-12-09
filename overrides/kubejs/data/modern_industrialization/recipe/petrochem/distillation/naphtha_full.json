@@ -1,0 +1,29 @@
+{
+  "type": "modern_industrialization:distillation_tower",
+  "duration": 100,
+  "eu": 120,
+  "fluid_inputs": [
+    {
+      "amount": 15,
+      "fluid": "modern_industrialization:naphtha"
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "amount": 4,
+      "fluid": "modern_industrialization:toluene"
+    },
+    {
+      "amount": 4,
+      "fluid": "modern_industrialization:benzene"
+    },
+    {
+      "amount": 4,
+      "fluid": "modern_industrialization:acetylene"
+    },
+    {
+      "amount": 4,
+      "fluid": "immersivepetroleum:benzol"
+    }
+  ]
+}

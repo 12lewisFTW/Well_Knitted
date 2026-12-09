@@ -1,0 +1,56 @@
+{
+  "type": "immersiveengineering:mineral_mix",
+  "biome_predicates": [
+    [
+      "twilightforest:in_twilight_forest"
+    ]
+  ],
+  "fail_chance": 0.05,
+  "ores": [
+    {
+      "chance": 0.4,
+      "output": {
+        "tag": "c:ores/lead"
+      }
+    },
+    {
+      "chance": 0.25,
+      "output": {
+        "id": "mekmm:silver_ore"
+      }
+    },
+    {
+      "chance": 0.25,
+      "output": {
+        "tag": "c:ores/gold"
+      }
+    },
+    {
+      "chance": 0.1,
+      "output": {
+        "id": "modern_industrialization:raw_magnesite"
+      }
+    }
+  ],
+  "spoils": [
+    {
+      "chance": 0.2,
+      "output": {
+        "id": "minecraft:gravel"
+      }
+    },
+    {
+      "chance": 0.5,
+      "output": {
+        "id": "minecraft:cobblestone"
+      }
+    },
+    {
+      "chance": 0.3,
+      "output": {
+        "id": "minecraft:cobbled_deepslate"
+      }
+    }
+  ],
+  "weight": 20
+}

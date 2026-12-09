@@ -1,0 +1,13 @@
+ServerEvents.recipes(event => {
+    event.replaceInput('*', 'minecraft:egg', '#c:eggs')
+    event.replaceInput({type: 'minecraft:crafting_shaped'}, 'minecraft:bread', '#c:foods/bread')
+    event.replaceInput({type: 'minecraft:crafting_shapeless'}, 'minecraft:bread', '#c:foods/bread')
+    event.replaceInput({output: '/burger/'}, '#c:foods/bread', 'farmers_sandwiches:burger_buns' )
+    event.remove({id: 'farmersdelight_extended:cutting/bread_slice'})
+    event.replaceInput({id: 'farmersexpanse:deluxe_hamburger'}, '#farmersexpanse:condiments', '#farmers_sandwiches:sauces')
+    event.replaceInput({output: '/pie/'}, 'minecraft:wheat', 'create:dough')
+    event.replaceInput({output: '/cobbler/'}, 'minecraft:wheat', 'create:dough')
+    event.replaceInput({output: '/tart/'}, 'minecraft:wheat', 'create:dough')
+    event.replaceInput({type: 'minecraft:crafting_shaped'}, '#c:drinks/milk', '#c:foods/milk')
+    event.replaceInput({type: 'minecraft:crafting_shapeless'}, '#c:drinks/milk', '#c:foods/milk')
+})

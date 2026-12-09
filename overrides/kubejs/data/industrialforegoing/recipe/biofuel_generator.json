@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "industrialforegoing:biofuel_generator"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "c:gears/gold"
+    },
+    "D": {
+      "item": "modern_industrialization:steel_boiler"
+    },
+    "M": {
+      "item": "modern_industrialization:basic_machine_hull"
+    },
+    "P": {
+      "tag": "c:plastics"
+    },
+    "S": {
+      "item": "minecraft:piston"
+    }
+  },
+  "pattern": [
+    "PDP",
+    "SMS",
+    "ASA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "industrialforegoing:biofuel_generator"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "type": "extendedae:crystal_assembler",
+  "input_fluid": {
+    "amount": 80,
+    "ingredient": {
+      "fluid": "modern_industrialization:soldering_alloy"
+    }
+  },
+  "input_items": [
+    {
+      "amount": 8,
+      "ingredient": {
+        "item": "modern_industrialization:analog_circuit_board"
+      }
+    },
+    {
+      "amount": 16,
+      "ingredient": {
+        "item": "modern_industrialization:electrum_fine_wire"
+      }
+    },
+    {
+      "amount": 8,
+      "ingredient": {
+        "item": "modern_industrialization:redstone_battery"
+      }
+    },
+    {
+      "amount": 8,
+      "ingredient": {
+        "item": "modern_industrialization:al_mag_plate"
+      }
+    }
+  ],
+  "output": {
+    "count": 8,
+    "id": "modern_industrialization:electronic_circuit_board"
+  }
+}

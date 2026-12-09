@@ -1,0 +1,15 @@
+{
+  "type": "modern_industrialization:shop",
+  "eu": 256,
+  "duration": 100,
+  "item_outputs": [
+    {
+      "item" : "modern_industrialization:aluminum_steel_drill",
+    "amount": 1
+    }
+    ],
+  "item_inputs": {
+    "item" : "create_currency_shops:gold_coin",
+    "amount": 1
+  }
+}

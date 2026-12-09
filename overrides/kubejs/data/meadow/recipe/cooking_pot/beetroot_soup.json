@@ -1,0 +1,30 @@
+{
+  "type": "meadow:cooking",
+  "ingredients": [
+    {
+      "item": "minecraft:beetroot"
+    },
+    {
+      "item": "minecraft:beetroot"
+    },
+    {
+      "item": "minecraft:beetroot"
+    },
+    {
+      "item": "minecraft:beetroot"
+    },
+    {
+      "item": "minecraft:beetroot"
+    }
+  ],
+  "liquid": {
+    "id": "meadow:water",
+    "amount": 1
+  },
+  "container": "minecraft:bowl",
+  "crafting_duration": 30,
+  "result": {
+    "id": "minecraft:beetroot_soup",
+    "count": 2
+  }
+}

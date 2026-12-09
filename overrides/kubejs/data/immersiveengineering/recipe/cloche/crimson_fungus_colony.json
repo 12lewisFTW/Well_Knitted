@@ -1,0 +1,23 @@
+{
+  "type": "immersiveengineering:cloche",
+    "fluid": {
+    "fluid": "minecraft:lava"
+  },
+  "input": {
+    "item": "mynethersdelight:crimson_fungus_colony"
+  },
+  "render": {
+    "type": "immersiveengineering:generic",
+    "block": "mynethersdelight:crimson_fungus_colony"
+  },
+  "results": [
+    {
+      "count": 5,
+      "id": "minecraft:crimson_fungus"
+    }
+  ],
+  "soil": {
+    "item": "minecraft:crimson_nylium"
+  },
+  "time": 24000
+}

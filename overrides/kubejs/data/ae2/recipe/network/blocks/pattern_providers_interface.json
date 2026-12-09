@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "tag": "c:plates/iron"
+    },
+    "c": {
+      "item": "ae2:annihilation_core"
+    },
+    "m": {
+      "item": "ae2:interface"
+    },
+    "d": {
+      "item": "ae2:formation_core"
+    }
+  },
+  "pattern": [
+    "ada",
+    "cmc",
+    "ada"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ae2:pattern_provider"
+  }
+}

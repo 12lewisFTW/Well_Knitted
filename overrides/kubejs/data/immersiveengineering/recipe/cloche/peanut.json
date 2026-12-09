@@ -1,0 +1,20 @@
+{
+  "type": "immersiveengineering:cloche",
+  "input": {
+    "item": "expandeddelight:peanut"
+  },
+  "render": {
+    "type": "immersiveengineering:crop",
+    "block": "expandeddelight:peanut_crop"
+  },
+  "results": [
+    {
+        "count": 3,
+        "id": "expandeddelight:peanut"
+    }
+  ],
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 24000
+}

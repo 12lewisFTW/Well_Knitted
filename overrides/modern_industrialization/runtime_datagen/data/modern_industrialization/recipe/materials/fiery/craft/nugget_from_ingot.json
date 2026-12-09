@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "twilightforest:fiery_ingot"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "modern_industrialization:fiery_nugget"
+  }
+}

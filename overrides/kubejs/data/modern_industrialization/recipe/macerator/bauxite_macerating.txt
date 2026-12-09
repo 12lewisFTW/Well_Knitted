@@ -1,0 +1,28 @@
+{
+  "type": "modern_industrialization:macerator",
+  "duration": 300,
+  "eu": 2,
+  "item_inputs": [
+    {
+      "amount": 1,
+      "item": "tfmg:bauxite"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 3,
+      "item": "tfmg:bauxite_dust",
+      "probability": 1
+    },
+    {
+      "amount": 1,
+      "item": "tfmg:bauxite_dust",
+      "probability": 0.2
+    },
+    {
+      "amount": 1,
+      "item": "minecraft:gravel",
+      "probability": 0.8
+    }
+  ]
+}

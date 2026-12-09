@@ -1,0 +1,63 @@
+{
+  "type": "immersiveengineering:mineral_mix",
+  "biome_predicates": [
+    [
+      "c:is_nether"
+    ]
+  ],
+  "fail_chance": 0.05,
+  "ores": [
+    {
+      "chance": 0.4,
+      "output": {
+        "id": "minecraft:magma_block"
+      }
+    },
+    {
+      "chance": 0.1,
+      "output": {
+        "id": "silentgear:blackstone_crimson_iron_ore"
+      }
+    },
+    {
+      "chance": 0.2,
+      "output": {
+        "id": "minecraft:smooth_basalt"
+      }
+    },
+    {
+      "chance": 0.1,
+      "output": {
+        "id": "railcraft:firestone_ore"
+      }
+    },
+    {
+      "chance": 0.2,
+      "output": {
+        "id": "minecraft:obsidian"
+      }
+    }
+  ],
+  "sample_background": "minecraft:netherrack",
+  "spoils": [
+    {
+      "chance": 0.5,
+      "output": {
+        "id": "minecraft:netherrack"
+      }
+    },
+    {
+      "chance": 0.3,
+      "output": {
+        "id": "minecraft:basalt"
+      }
+    },
+    {
+      "chance": 0.2,
+      "output": {
+        "id": "minecraft:gravel"
+      }
+    }
+  ],
+  "weight": 15
+}

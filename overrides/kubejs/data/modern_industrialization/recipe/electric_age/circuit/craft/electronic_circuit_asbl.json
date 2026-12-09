@@ -1,0 +1,119 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "modern_industrialization:electronic_circuit_board"
+  },
+  "loops": 2,
+  "results": [
+    {
+      "id": "modern_industrialization:electronic_circuit"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item":"modern_industrialization:electronic_circuit_board"
+        },
+        {
+          "item":"modern_industrialization:analog_circuit"
+        }
+      ],
+      "results":[
+      {
+        "id":"modern_industrialization:electronic_circuit_board"
+      }
+    ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "modern_industrialization:electronic_circuit_board"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 10,
+          "fluid": "modern_industrialization:soldering_alloy"
+        }
+      ],
+      "results": [
+        {
+          "id": "modern_industrialization:electronic_circuit_board"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item":"modern_industrialization:electronic_circuit_board"
+        },
+        {
+          "item":"modern_industrialization:diode"
+        }
+      ],
+      "results":[
+      {
+        "id":"modern_industrialization:electronic_circuit_board"
+      }
+    ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "modern_industrialization:electronic_circuit_board"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 10,
+          "fluid": "modern_industrialization:soldering_alloy"
+        }
+      ],
+      "results": [
+        {
+          "id": "modern_industrialization:electronic_circuit_board"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item":"modern_industrialization:electronic_circuit_board"
+        },
+        {
+          "item":"kubejs:transistor_pile"
+        }
+      ],
+      "results":[
+      {
+        "id":"modern_industrialization:electronic_circuit_board"
+      }
+    ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "modern_industrialization:electronic_circuit_board"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 10,
+          "fluid": "modern_industrialization:soldering_alloy"
+        }
+      ],
+      "results": [
+        {
+          "id": "modern_industrialization:electronic_circuit_board"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "modern_industrialization:electronic_circuit_board"
+  }
+}

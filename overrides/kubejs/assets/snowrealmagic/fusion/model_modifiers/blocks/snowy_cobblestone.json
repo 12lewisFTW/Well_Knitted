@@ -1,0 +1,32 @@
+{
+	"targets": [
+		"minecraft:cobbled_deepslate",
+		"minecraft:cobblestone",
+		"minecraft:infested_cobblestone",
+		"minecraft:mossy_cobblestone",
+		"undergarden:depthrock",
+		"undergarden:dreadrock",
+		"undergarden:shiverstone",
+		"undergarden:tremblecrust"
+	],
+	"ignore_missing_targets": true,
+	"append_models": [
+		{
+			"model": "snowrealmagic:block/leaf_snowy_leaves",
+			"conditions": [
+				{
+					"type": "fusion:match_block",
+					"blocks": [
+						"minecraft:snow",
+						"minecraft:snow_block"
+					],
+					"offset": [
+						0.0,
+						1.0,
+						0.0
+					]
+				}
+			]
+		}
+	]
+}

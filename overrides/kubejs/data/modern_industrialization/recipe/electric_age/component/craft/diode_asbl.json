@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern" : [
+    "ePg",
+    "eSg",
+    "ePg"
+  ],
+
+  "key":
+  {
+    "S" : {
+      "item" : "modern_industrialization:silicon_tiny_plate"
+    },
+    "g" : {
+      "tag" : "c:glass_panes"
+    },
+    "e" : {
+      "item" : "modern_industrialization:electrum_wispy_wire"
+    },
+    "P" :{
+      "item" : "modern_industrialization:steel_tiny_plate"
+    }
+  },
+
+  "result": {
+    "id": "modern_industrialization:diode"
+  }
+
+}

@@ -1,0 +1,23 @@
+{
+  "type": "modern_industrialization:assembler",
+  "duration": 200,
+  "eu": 8,
+  "item_inputs": [
+    {
+      "amount": 1,
+      "item": "kubejs:empty_battery"
+    }
+  ],
+    "fluid_inputs": [
+    {
+      "fluid": "immersiveengineering:redstone_acid",
+      "amount": 250
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 1,
+      "item": "modern_industrialization:redstone_battery"
+    }
+  ]
+}

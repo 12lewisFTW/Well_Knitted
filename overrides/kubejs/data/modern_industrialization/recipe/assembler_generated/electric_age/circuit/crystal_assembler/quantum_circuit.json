@@ -1,0 +1,38 @@
+{
+  "type": "extendedae:crystal_assembler",
+  "input_fluid": {
+    "amount": 30,
+    "ingredient": {
+      "fluid": "modern_industrialization:soldering_alloy"
+    }
+  },
+  "input_items": [
+    {
+      "ingredient": {
+        "item": "modern_industrialization:quantum_circuit_board"
+      }
+    },
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "modern_industrialization:qubit"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "modern_industrialization:cooling_cell"
+      }
+    },
+    {
+      "amount": 4,
+      "ingredient": {
+        "item": "modern_industrialization:processing_unit"
+      }
+    }
+  ],
+  "output": {
+    "count": 1,
+    "id": "modern_industrialization:quantum_circuit"
+  }
+}

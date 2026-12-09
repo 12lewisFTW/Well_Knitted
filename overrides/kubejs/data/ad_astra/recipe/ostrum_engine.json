@@ -1,0 +1,35 @@
+{
+  "type": "hexalia:natures_ritual",
+  "center": {
+    "item": "ad_astra:desh_engine"
+  },
+  "energy_cost": 15,
+  "offerings": [
+    {
+      "tag": "ad_astra:ostrum_plates"
+    },
+    {
+      "tag": "ad_astra:ostrum_plates"
+    },
+    {
+      "tag": "ad_astra:ostrum_plates"
+    },
+    {
+      "tag": "ad_astra:ostrum_plates"
+    },
+    {
+      "tag": "ad_astra:ostrum_plates"
+    },
+    {
+      "tag": "c:plates/platinum"
+    },
+    {
+      "item": "create:chute"
+    },
+    {
+      "tag": "c:plates/platinum"
+    }
+  ],
+  "output": "ad_astra:ostrum_engine",
+  "ritual_kind": "celestial"
+}

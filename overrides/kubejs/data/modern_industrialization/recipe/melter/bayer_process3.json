@@ -1,0 +1,17 @@
+{
+  "type": "modern_industrialization:melter",
+  "eu": 4,
+  "duration": 200,
+  "fluid_inputs": [
+    {
+      "fluid": "kubejs:alumina_solution",
+      "amount": 250
+    }
+  ],
+  "item_outputs": [
+  {
+    "item": "modern_industrialization:alumina_dust",
+    "amount": 4
+  }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "mod_priorities": [
+    "minecraft",
+    "kubejs",
+    "crafttweaker",
+    "hexalia",
+    "modern_industrialization",
+    "create",
+    "immersiveengineering",
+    "mekanism",
+    "farmersdelight",
+    "neapolitan",
+    "paganbless",
+    "createaddition",
+    "tfmg",
+    "farm_and_charm",
+    "meadow",
+    "expandeddelight"
+  ],
+  "priority_overrides": {},
+  "stone_variants": [
+    "stone",
+    "andesite",
+    "deepslate",
+    "diorite",
+    "granite",
+    "netherrack",
+    "end_stone"
+  ],
+  "tags": [
+    "c:dusts/{material}",
+    "c:gears/{material}",
+    "c:gems/{material}",
+    "c:ingots/{material}",
+    "c:nuggets/{material}",
+    "c:ores/{material}",
+    "c:plates/{material}",
+    "c:raw_materials/{material}",
+    "c:rods/{material}",
+    "c:storage_blocks/raw_{material}",
+    "c:storage_blocks/{material}",
+    "c:wires/{material}",
+    "c:crops/onion",
+    "c:crops/tomato",
+    "c:crops/strawberries",
+    "c:seeds/strawberry",
+    "c:seeds/tomato",
+    "c:coal_coke",
+    "c:storage_blocks/coal_coke",
+    "c:foods/chocolate",
+    "c:crops/cinnamon",
+    "c:crops/lavender",
+    "c:plant/lavender",
+    "c:fuels/bio",
+    "c:dusts/coal_coke",
+    "c:flours/wheat",
+    "c:foods/dough/plant",
+    "c:foods/ingredient/raw_sliced_chicken",
+    "c:foods/ingredient/raw_sliced_beef",
+    "c:foods/ingredient/raw_bacon",
+    "c:foods/ingredient/raw_pasta",
+    "farm_and_charm:butter",
+    "c:cheese/generic",
+    "c:cheese/goat",
+    "c:cheese_wheel/generic",
+    "c:cheese_wheel/goat",
+    "c:bottle/milk"
+  ],
+  "ignored_tags": [
+    "c:ores/{material}"
+  ],
+  "ignored_items": [
+    "neapolitan:white_strawberries",
+    "vegandelight:soymilk_bottle"
+  ],
+  "ignored_recipe_types": [
+    "cucumber:shaped_tag"
+  ],
+  "ignored_recipe_ids": [],
+  "recipe_viewer_hiding": true,
+  "loot_unification": true,
+  "ignored_loot_tables": []
+}

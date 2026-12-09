@@ -1,0 +1,26 @@
+{
+  "type": "createdieselgenerators:distillation",
+  "ingredients": [
+    {
+      "type": "fluid_stack",
+      "fluid": "kubejs:sugar_mash",
+      "amount": 1000
+    }
+  ],
+  "heat_requirement": "heated",
+  "processing_time": 40,
+  "results": [
+    {
+      "id": "kubejs:molasses",
+      "amount": 250
+    },
+    {
+      "id": "kubejs:liquid_sugar",
+      "amount": 750
+    },
+    {
+      "id": "modern_industrialization:steam",
+      "amount": 12000
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "type": "hexalia:natures_ritual",
+  "center": {
+    "item": "ad_astra:ostrum_engine"
+  },
+  "energy_cost": 20,
+  "offerings": [
+    {
+      "tag": "ad_astra:calorite_plates"
+    },
+    {
+      "tag": "ad_astra:calorite_plates"
+    },
+    {
+      "tag": "ad_astra:calorite_plates"
+    },
+    {
+      "tag": "ad_astra:calorite_plates"
+    },
+    {
+      "tag": "ad_astra:calorite_plates"
+    },
+    {
+      "tag": "c:ingots/osmium"
+    },
+    {
+      "item": "create:chute"
+    },
+    {
+      "tag": "c:ingots/osmium"
+    }
+  ],
+  "output": "ad_astra:calorite_engine",
+  "ritual_kind": "celestial"
+}

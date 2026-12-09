@@ -1,0 +1,28 @@
+{
+  "type": "createdieselgenerators:bulk_fermenting",
+  "ingredients": [
+    {
+      "type": "fluid_stack",
+      "fluid": "modern_industrialization:ethanol",
+      "amount": 200
+    },
+    {
+      "type": "fluid_stack",
+      "fluid": "modern_industrialization:plant_oil",
+      "amount": 800
+    },
+    {
+      "item": "create:limestone"
+    }
+  ],
+  "processing_time": 500,
+  "results": [
+    {
+      "id": "modern_industrialization:biodiesel",
+      "amount": 1000
+    },
+    {
+      "id": "create:limestone"
+    }
+  ]
+}

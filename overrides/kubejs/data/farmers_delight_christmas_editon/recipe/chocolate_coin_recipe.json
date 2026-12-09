@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "tag": "c:foods/chocolate"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 6,
+        "id": "farmers_delight_christmas_editon:chocolate_coin"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

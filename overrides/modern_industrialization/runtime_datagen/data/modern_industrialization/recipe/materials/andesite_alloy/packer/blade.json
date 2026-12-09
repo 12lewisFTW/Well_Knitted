@@ -1,0 +1,21 @@
+{
+  "type": "modern_industrialization:packer",
+  "duration": 200,
+  "eu": 2,
+  "item_inputs": [
+    {
+      "amount": 2,
+      "item": "modern_industrialization:andesite_alloy_curved_plate"
+    },
+    {
+      "amount": 1,
+      "tag": "c:rods/andesite_alloy"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 4,
+      "item": "modern_industrialization:andesite_alloy_blade"
+    }
+  ]
+}

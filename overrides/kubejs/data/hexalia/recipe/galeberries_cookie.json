@@ -1,0 +1,20 @@
+{
+  "type": "farm_and_charm:stove",
+  "ingredients": [
+    {
+      "item": "create:dough"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "hexalia:galeberries"
+    }
+  ],
+  "result": {
+    "id": "hexalia:galeberries_cookie",
+    "count": 8
+  },
+  "experience": 0.5,
+  "requiresLearning": false
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "": {
+      "model": "minecraft:block/air"
+    }
+  },
+  
+  "athena:loader": "athena:ctm",
+  "ctm_textures": {
+    "center": "extended_industrialization:block/steel_plated_bricks/ctm/particle",
+    "empty": "extended_industrialization:block/steel_plated_bricks/ctm/center",
+    "horizontal": "extended_industrialization:block/steel_plated_bricks/ctm/horizontal",
+    "particle": "extended_industrialization:block/steel_plated_bricks/ctm/empty",
+    "vertical": "extended_industrialization:block/steel_plated_bricks/ctm/vertical"
+  }
+}

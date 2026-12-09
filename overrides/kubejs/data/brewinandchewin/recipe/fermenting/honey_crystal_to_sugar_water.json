@@ -1,0 +1,25 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "fermenting_time": 50,  
+  "base_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "tag": "#c:water"
+    },
+    "unit": "millibuckets"
+  },
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "extended_industrialization:crystallized_honey"
+    },
+    [],
+    []
+  ],
+  "result": {
+    "amount": 1000,
+    "id": "modern_industrialization:sugar_solution"
+  },
+  "unit": "millibuckets",
+  "temperature": 4
+}

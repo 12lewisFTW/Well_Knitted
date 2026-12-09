@@ -1,0 +1,12 @@
+{
+  "type": "farm_and_charm:mincer",
+  "ingredient": {
+    "tag": "minecraft:copper_ores"
+  },
+  "recipe_type": "METAL",
+  "result": {
+    "id": "minecraft:raw_copper",
+    "count": 4
+  },
+  "experience": 0.2
+}

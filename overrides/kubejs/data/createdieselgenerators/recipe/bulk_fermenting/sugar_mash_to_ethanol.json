@@ -1,0 +1,35 @@
+{
+  "type": "createdieselgenerators:bulk_fermenting",
+  "ingredients": [
+    {
+      "type": "fluid_stack",
+      "fluid": "kubejs:sugar_mash",
+      "amount": 2000
+    },
+    {
+      "item": "farm_and_charm:yeast"
+    }
+  ],
+  "processing_time": 1000,
+  "results": [
+    {
+      "id": "modern_industrialization:ethanol",
+      "amount": 500
+    },
+    {
+        "id": "extended_industrialization:mulch"
+    },
+    {
+        "id": "extended_industrialization:mulch"
+    },
+    {
+        "id": "minecraft:water",
+        "amount": 1500
+    },
+    {
+      "id": "farm_and_charm:yeast"
+    }
+
+
+  ]
+}

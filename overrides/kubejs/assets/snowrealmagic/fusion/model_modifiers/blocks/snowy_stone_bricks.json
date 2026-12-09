@@ -1,0 +1,45 @@
+{
+	"targets": [
+		"ad_astra:chiseled_glacio_stone_bricks",
+		"ad_astra:chiseled_mars_stone_bricks",
+		"ad_astra:chiseled_mercury_stone_bricks",
+		"ad_astra:chiseled_moon_stone_bricks",
+		"ad_astra:chiseled_venus_stone_bricks",
+		"ad_astra:cracked_glacio_stone_bricks",
+		"ad_astra:cracked_mars_stone_bricks",
+		"ad_astra:cracked_mercury_stone_bricks",
+		"ad_astra:cracked_moon_stone_bricks",
+		"ad_astra:cracked_venus_stone_bricks",
+		"ad_astra:glacio_stone_bricks",
+		"ad_astra:mars_stone_bricks",
+		"ad_astra:mercury_stone_bricks",
+		"ad_astra:moon_stone_bricks",
+		"ad_astra:permafrost_bricks",
+		"ad_astra:permafrost_tiles",
+		"ad_astra:venus_stone_bricks",
+		"minecraft:chiseled_stone_bricks",
+		"minecraft:cracked_stone_bricks",
+		"minecraft:mossy_stone_bricks",
+		"minecraft:stone_bricks"
+	],
+	"ignore_missing_targets": true,
+	"append_models": [
+		{
+			"model": "snowrealmagic:block/leaf_snowy_leaves",
+			"conditions": [
+				{
+					"type": "fusion:match_block",
+					"blocks": [
+						"minecraft:snow",
+						"minecraft:snow_block"
+					],
+					"offset": [
+						0.0,
+						1.0,
+						0.0
+					]
+				}
+			]
+		}
+	]
+}

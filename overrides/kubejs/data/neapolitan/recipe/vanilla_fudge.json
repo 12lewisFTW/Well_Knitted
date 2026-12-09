@@ -1,0 +1,22 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "neapolitan:dried_vanilla_pods"
+    },
+    {
+      "item": "kubejs:brown_sugar"
+    },
+    {
+      "item": "farm_and_charm:butter"
+    },
+    {
+      "tag": "farm_and_charm:milk"
+    }
+  ],
+  "result": {
+    "count": 6,
+    "id": "neapolitan:vanilla_fudge"
+  }
+}

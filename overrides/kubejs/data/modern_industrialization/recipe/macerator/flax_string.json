@@ -1,0 +1,32 @@
+{
+  "type": "modern_industrialization:macerator",
+  "duration": 100,
+  "eu": 2,
+  "item_inputs": [
+    {
+      "amount": 1,
+      "item": "supplementaries:flax"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 2,
+      "item": "silentgear:flax_string"
+    },
+    {
+      "amount": 1,
+      "item": "farmersdelight:straw"
+    },
+    {
+      "amount": 1,
+      "item": "silentgear:flax_string",
+      "probability": 0.3
+    },
+    {
+      "amount": 1,
+      "item": "supplementaries:flax_seeds",
+      "probability": 0.1
+    }
+
+  ]
+}

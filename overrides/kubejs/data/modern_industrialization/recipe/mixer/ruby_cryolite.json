@@ -1,0 +1,18 @@
+{
+  "type": "modern_industrialization:mixer",
+  "eu": 8,
+  "duration": 200,
+  "item_inputs": {
+    "item": "modern_industrialization:ruby_dust",
+    "amount": 12
+  },
+  "fluid_inputs": {
+    "fluid": "kubejs:molten_cryolite",
+    "amount": 1000
+  },
+  "fluid_outputs": [{
+    "fluid": "kubejs:molten_ruby_infused_cryolite",
+    "amount": 1000
+  }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "immersiveengineering:alloy",
+  "input0":
+  {
+    "tag": "c:raw_materials/palladium"
+  },
+  "input1": 
+  {
+    "item": "paganbless:cinnabar"
+  },
+  "result": {
+    "basePredicate": {
+      "item": "galosphere:palladium_ingot"
+    },
+    "count": 2
+  }
+}

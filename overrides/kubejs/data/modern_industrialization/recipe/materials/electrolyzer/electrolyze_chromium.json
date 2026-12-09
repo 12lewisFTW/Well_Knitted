@@ -1,0 +1,34 @@
+{
+  "type": "modern_industrialization:electrolyzer",
+  "eu": 8,
+  "duration": 600,
+  "fluid_inputs": {
+    "fluid": "kubejs:molten_ruby_infused_cryolite",
+    "amount": 1000
+  },
+  "fluid_outputs": [
+    {
+      "fluid": "kubejs:molten_cryolite",
+      "amount": 900
+    },
+    {
+        "fluid": "productivemetalworks:molten_aluminum",
+        "amount": 360
+    },
+    {
+        "fluid": "modern_industrialization:oxygen",
+        "amount": 200 
+    }
+  ],
+  "item_outputs": [
+    {
+        "item": "modern_industrialization:chromium_tiny_dust",
+        "amount":1
+    },
+    {
+        "item": "modern_industrialization:chromium_tiny_dust",
+        "amount":1,
+        "probability":0.5
+    }
+  ]
+}

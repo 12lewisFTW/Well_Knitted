@@ -1,0 +1,38 @@
+{
+  "type": "modern_industrialization:assembler",
+  "eu": 128,
+  "duration": 400,
+  "item_inputs": [
+    {
+      "item" : "modern_industrialization:memory_management_unit",
+      "amount": 16
+    },
+    {
+      "item" : "kubejs:sliced_fiberglass_board",
+      "amount": 1
+    },
+    {
+      "item" : "modern_industrialization:enderium_fine_wire",
+      "amount": 4
+    },
+    {
+      "item" : "modern_industrialization:kanthal_wispy_wire",
+      "amount": 16
+    }
+  ],
+
+  "fluid_inputs": [
+    {
+      "fluid" : "modern_industrialization:argon",
+      "amount" : 125
+    },
+    {
+      "fluid" : "modern_industrialization:soldering_alloy",
+      "amount" : 180
+    }
+  ],
+  "item_outputs": {
+    "item" : "modern_industrialization:random_access_memory",
+    "amount": 1
+  }
+}

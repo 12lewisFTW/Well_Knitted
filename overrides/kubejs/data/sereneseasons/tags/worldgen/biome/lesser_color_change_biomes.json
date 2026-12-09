@@ -1,0 +1,10 @@
+{
+  "values": [
+	"minecraft:swamp",
+  "#c:is_hot/overworld",
+  "#c:is_beach",
+  "#c:is_desert",
+	"#c:is_savanna",
+  "#c:is_jungle"
+  ]
+}

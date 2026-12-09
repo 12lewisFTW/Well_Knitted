@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#R#",
+    "PXP",
+    "#H#"
+  ],
+  "key": {
+    "#": {
+      "tag": "c:stones"
+    },
+    "X": {
+      "item": "immersiveengineering:furnace_heater"
+    },
+    "P": {
+      "item": "create:belt_connector"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "H": {
+      "item": "createaddition:electric_motor"
+    }
+  },
+  "result": {
+    "id": "ironfurnaces:augment_factory"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "brewinandchewin:keg_pouring",
+  "can_fill": false,
+  "container": {
+    "count": 1,
+    "id": "farmers_sandwiches:sauce_bottle"
+  },
+  "fluid": {
+    "amount": 250,
+    "id": "kubejs:vinegar"
+  },
+  "output": {
+    "count": 1,
+    "id": "farmers_sandwiches:vinegar"
+  },
+  "unit": "millibuckets"
+}

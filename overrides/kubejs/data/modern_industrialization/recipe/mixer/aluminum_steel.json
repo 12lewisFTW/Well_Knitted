@@ -1,0 +1,18 @@
+{
+  "type": "modern_industrialization:mixer",
+  "eu": 8,
+  "duration": 200,
+  "item_inputs": [  {
+    "tag": "c:dusts/aluminum",
+    "amount": 1
+  },
+  {
+    "tag": "c:dusts/steel",
+    "amount": 2
+  }
+  ],
+  "item_outputs": {
+    "item": "modern_industrialization:aluminum_steel_dust",
+    "amount": 3
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "fluid:honeycomb_mold"
+    },
+    {
+      "type": "fluid_stack",
+      "amount": 150,
+      "fluid": "create:honey"
+    },
+    {
+      "type": "fluid_stack",
+      "amount": 50,
+      "fluid": "productivemetalworks:molten_wax"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:honeycomb"
+    },
+    {
+      "id": "fluid:honeycomb_mold"
+    }
+  ]
+}

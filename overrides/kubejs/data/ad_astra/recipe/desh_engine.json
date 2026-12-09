@@ -1,0 +1,35 @@
+{
+  "type": "hexalia:natures_ritual",
+  "center": {
+    "item": "ad_astra:steel_engine"
+  },
+  "energy_cost": 10,
+  "offerings": [
+    {
+      "tag": "ad_astra:desh_plates"
+    },
+    {
+      "tag": "ad_astra:desh_plates"
+    },
+    {
+      "tag": "ad_astra:desh_plates"
+    },
+    {
+      "tag": "ad_astra:desh_plates"
+    },
+    {
+      "tag": "ad_astra:desh_plates"
+    },
+    {
+      "tag": "c:plates/titanium"
+    },
+    {
+      "item": "create:chute"
+    },
+    {
+      "tag": "c:plates/titanium"
+    }
+  ],
+  "output": "ad_astra:desh_engine",
+  "ritual_kind": "celestial"
+}

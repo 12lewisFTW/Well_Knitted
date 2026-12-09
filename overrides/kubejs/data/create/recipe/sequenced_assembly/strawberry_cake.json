@@ -1,0 +1,70 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createaddition:cake_base_baked"
+  },
+  "results": [
+    {
+      "id": "neapolitan:strawberry_cake"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createaddition:cake_base_baked"
+        },
+        [
+          {
+            "item": "farmers_delight_christmas_editio:pink_royal_frosting"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "createaddition:cake_base_baked"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createaddition:cake_base_baked"
+        },
+        [
+          {
+            "tag": "c:crops/strawberries"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "createaddition:cake_base_baked"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createaddition:cake_base_baked"
+        },
+        [
+          {
+            "tag": "c:crops/strawberries"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "createaddition:cake_base_baked"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createaddition:cake_base_baked"
+  }
+}

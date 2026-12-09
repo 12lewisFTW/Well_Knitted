@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "rTr",
+    "GCG",
+    "pRp"
+  ],
+  "key": {
+    "r": {
+      "item": "modern_industrialization:brass_rotor"
+    },
+    "C": {
+      "item": "modern_industrialization:bronze_machine_casing"
+    },
+    "p": {
+      "tag": "modern_industrialization:fluid_pipes"
+    },
+    "G": {
+      "tag": "c:gears/copper"
+    },
+    "R": {
+      "item": "modern_industrialization:andesite_alloy_rotor"
+    },
+    "T": {
+      "item": "modern_industrialization:bronze_tank"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:bronze_water_pump",
+    "count": 1
+  }
+}

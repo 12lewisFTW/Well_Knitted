@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PCP",
+    "AIA"
+  ],
+  "key": {
+    "A": {
+      "item": "createdeco:andesite_sheet"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "C": {
+      "item": "minecraft:compass"
+    },
+    "P": {
+      "item": "create:fluid_pipe"
+    }
+  },
+  "result": {
+    "id": "createdieselgenerators:distillation_controller",
+    "count": 4
+  }
+}

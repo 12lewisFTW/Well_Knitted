@@ -1,0 +1,16 @@
+{
+	id: "523C60A12D63013E"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{ id: "78909FA1D6763B3F", item: { count: 1, id: "minecraft:iron_ore" } }
+		{ id: "4301AFB05DD577EB", item: { count: 1, id: "minecraft:coal_ore" } }
+		{ id: "5ABE2AC94B33266D", item: { count: 1, id: "minecraft:copper_ore" } }
+		{ id: "01F6B8484A34D500", item: { count: 1, id: "modern_industrialization:lignite_coal_ore" } }
+		{ id: "449417A7A8AF0D24", item: { count: 1, id: "modern_industrialization:tin_ore" } }
+		{ id: "35E3ABBF516F1181", item: { count: 1, id: "minecraft:gold_ore" } }
+		{ id: "22D97B9C11BDD7D4", item: { count: 1, id: "minecraft:redstone_ore" } }
+		{ id: "152C4701B43EB028", item: { count: 1, id: "create:zinc_ore" } }
+		{ id: "439BD69D658F303E", item: { count: 1, id: "silentgear:bort_ore" } }
+	]
+}

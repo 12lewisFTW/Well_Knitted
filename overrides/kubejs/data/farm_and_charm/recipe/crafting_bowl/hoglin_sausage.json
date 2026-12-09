@@ -1,0 +1,19 @@
+{
+  "type": "farm_and_charm:crafting_bowl",
+  "ingredients": [
+    {
+      "item": "farmers_sandwiches:crimson_pepper"
+    },
+    {
+      "item": "farmersexpanse:minced_pork"
+    },
+    {
+      "item": "mynethersdelight:pepper_powder"
+    }
+  ],
+  "result": {
+    "id": "mynethersdelight:hoglin_sausage",
+    "count": 1
+  },
+  "experience": 0.2
+}

@@ -1,0 +1,21 @@
+{
+  "type": "modern_industrialization:chemical_reactor",
+  "eu": 16,
+  "duration": 100,
+  "fluid_inputs": [
+    {
+      "fluid": "modern_industrialization:dichlorohydrin",
+      "amount": 1000
+    },
+    {
+        "fluid": "modern_industrialization:sodium_hydroxide",
+        "amount": 100
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "fluid": "modern_industrialization:epichlorohydrin",
+      "amount": 1000
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "modern_industrialization:mixer",
+  "eu": 2,
+  "duration": 100,
+  "fluid_inputs": [
+    {
+      "fluid": "kubejs:alumina_slurry",
+      "amount": 250
+    },
+    {
+        "fluid": "minecraft:water",
+        "amount": 1000
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "fluid": "kubejs:alumina_solution",
+      "amount": 250
+    },
+    {
+        "fluid": "industrialforegoing:sludge",
+        "amount": 1000
+    }
+  ]
+
+}

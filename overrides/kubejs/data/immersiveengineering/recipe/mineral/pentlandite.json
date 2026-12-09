@@ -1,0 +1,65 @@
+{
+  "type": "immersiveengineering:mineral_mix",
+  "biome_predicates": [
+    [
+      "neoforge:is_overworld_like"
+    ]
+  ],
+  "fail_chance": 0.1,
+  "ores": [
+    {
+      "chance": 0.65,
+      "output": {
+        "tag": "c:ores/nickel"
+      }
+    },
+    {
+      "chance": 0.25,
+      "output": {
+        "tag": "c:ores/iron"
+      }
+    },
+    {
+      "chance": 0.19,
+      "output": {
+        "id": "minecraft:sulfur"
+      }
+    },
+    {
+      "chance": 0.01,
+      "conditions": [
+        {
+          "type": "neoforge:not",
+          "value": {
+            "type": "neoforge:tag_empty",
+            "tag": "c:ores/platinum"
+          }
+        }
+      ],
+      "output": {
+        "tag": "c:ores/platinum"
+      }
+    }
+  ],
+  "spoils": [
+    {
+      "chance": 0.2,
+      "output": {
+        "id": "minecraft:gravel"
+      }
+    },
+    {
+      "chance": 0.5,
+      "output": {
+        "id": "minecraft:cobblestone"
+      }
+    },
+    {
+      "chance": 0.3,
+      "output": {
+        "id": "minecraft:cobbled_deepslate"
+      }
+    }
+  ],
+  "weight": 15
+}

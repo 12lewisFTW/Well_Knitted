@@ -1,0 +1,51 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "tag": "minecraft:planks"
+  },
+  "loops": 4,
+  "results": [
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_2_conversion"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "tag": "minecraft:planks"
+        },
+        {
+          "tag":"c:plates/fiery"
+        }
+      ],
+      "results":[
+      {
+        "id": "minecraft:oak_planks"
+      }
+    ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "tag": "minecraft:planks"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 90,
+          "fluid": "sgearmetalworks:molten_blaze_gold"
+        }
+      ],
+      "results": [
+        {
+          "id": "minecraft:oak_planks"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "minecraft:oak_planks"
+  }
+}

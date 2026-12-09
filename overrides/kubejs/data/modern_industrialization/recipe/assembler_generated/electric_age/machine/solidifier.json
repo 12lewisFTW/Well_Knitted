@@ -1,0 +1,33 @@
+{
+  "type": "modern_industrialization:assembler",
+  "duration": 200,
+  "eu": 8,
+  "item_inputs": [
+    {
+      "amount": 1,
+      "item": "modern_industrialization:basic_machine_hull"
+    },
+    {
+      "amount": 2,
+      "item": "modern_industrialization:tin_cable"
+    },
+    {
+      "amount": 1,
+      "item": "productivemetalworks:casting_basin"
+    },
+    {
+      "amount": 4,
+      "item": "minecraft:packed_ice"
+    },
+    {
+      "amount": 1,
+      "item": "modern_industrialization:electronic_circuit"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 1,
+      "item": "modern_industrialization:electric_solidifier"
+    }
+  ]
+}

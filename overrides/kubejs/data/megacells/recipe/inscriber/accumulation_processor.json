@@ -1,0 +1,19 @@
+{
+  "type": "ae2:inscriber",
+  "ingredients": {
+    "bottom": {
+      "item": "ae2:printed_silicon"
+    },
+    "middle": {
+      "item": "modern_industrialization:fluix_wispy_wire"
+    },
+    "top": {
+      "item": "megacells:printed_accumulation_processor"
+    }
+  },
+  "mode": "press",
+  "result": {
+    "count": 1,
+    "id": "megacells:accumulation_processor"
+  }
+}

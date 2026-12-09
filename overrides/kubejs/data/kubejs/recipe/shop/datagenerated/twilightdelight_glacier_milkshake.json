@@ -1,0 +1,25 @@
+{
+	"type": "modern_industrialization:shop",
+	"eu": 2,
+	"duration": 60,
+	"item_inputs": [
+		{
+			"item": "twilightdelight:glacier_milkshake",
+			"amount": 16
+		},
+		{
+			"item": "twilightdelight:glacier_milkshake",
+			"amount": 16
+		},
+		{
+			"item": "twilightdelight:glacier_milkshake",
+			"amount": 14
+		}
+	],
+	"item_outputs": [
+		{
+			"item": "create_currency_shops:copper_coin",
+			"amount": 1
+		}
+	]
+}

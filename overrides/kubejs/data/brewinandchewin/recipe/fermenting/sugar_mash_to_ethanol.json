@@ -1,0 +1,21 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "fermenting_time": 500,  
+  "base_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "fluid": "kubejs:sugar_mash"
+    },
+    "unit": "millibuckets"
+  },
+  "experience": 1.0,
+  "ingredients": [
+    [],
+    []
+  ],
+  "result": {
+    "amount": 125,
+    "id": "modern_industrialization:ethanol"
+  },
+  "temperature": 4
+}

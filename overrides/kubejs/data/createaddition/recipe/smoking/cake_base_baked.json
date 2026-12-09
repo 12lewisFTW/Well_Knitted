@@ -1,0 +1,14 @@
+{
+  "type": "farm_and_charm:stove",
+  "ingredients": [
+    {
+      "item": "createaddition:cake_base"
+    }
+  ],
+  "result": {
+    "id": "createaddition:cake_base_baked",
+    "count": 1
+  },
+  "experience": 0.3,
+  "requiresLearning": false
+}

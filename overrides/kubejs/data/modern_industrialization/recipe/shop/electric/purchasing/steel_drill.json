@@ -1,0 +1,15 @@
+{
+  "type": "modern_industrialization:shop",
+  "eu": 32,
+  "duration": 100,
+  "item_outputs": [
+    {
+      "item" : "modern_industrialization:steel_drill",
+    "amount": 1
+    }
+    ],
+  "item_inputs": {
+    "item" : "create_currency_shops:zinc_coin",
+    "amount": 3
+  }
+}

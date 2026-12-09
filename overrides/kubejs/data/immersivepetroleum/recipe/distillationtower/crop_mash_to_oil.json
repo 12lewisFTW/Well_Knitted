@@ -1,0 +1,27 @@
+{
+  "type": "immersivepetroleum:distillation",
+  "byproducts": [
+    {
+      "chance": 1.00,
+      "output": {
+        "id": "mekanism:bio_fuel"
+      }
+    }
+  ],
+  "energy": 1024,
+  "input": {
+    "amount": 500,
+    "fluid": "kubejs:crop_mash"
+  },
+  "results": [
+    {
+      "amount": 250,
+      "id": "modern_industrialization:plant_oil"
+    },
+    {
+      "amount": 500,
+      "id": "minecraft:water"
+    }
+  ],
+  "time": 80
+}

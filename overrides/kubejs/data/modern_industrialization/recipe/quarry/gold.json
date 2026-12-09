@@ -1,0 +1,60 @@
+{
+  "type": "modern_industrialization:quarry",
+  "eu": 8,
+  "duration": 200,
+  "item_inputs": {
+    "item": "modern_industrialization:gold_drill",
+    "amount": 1,
+    "probability": 0.1
+  },
+  "item_outputs": [
+    {
+      "item": "minecraft:iron_ore",
+      "amount": 3,
+      "probability": 0.3
+    },
+    {
+      "item": "minecraft:coal_ore",
+      "amount": 3,
+      "probability": 0.2
+    },
+    {
+      "item": "modern_industrialization:lignite_coal_ore",
+      "amount": 3,
+      "probability": 0.7
+    },
+    {
+      "item": "minecraft:copper_ore",
+      "amount": 3,
+      "probability": 0.2
+    },
+    {
+      "item": "modern_industrialization:tin_ore",
+      "amount": 3,
+      "probability": 0.3
+    },
+    {
+      "item": "minecraft:gold_ore",
+      "amount": 3,
+      "probability": 0.05
+    },
+    {
+      "item": "minecraft:redstone_ore",
+      "amount": 3,
+      "probability": 0.2
+    },
+    {
+      "item": "create:zinc_ore",
+      "amount": 3,
+      "probability": 0.2
+    }
+  ],
+    "process_conditions": [
+    {
+      "type": "modern_industrialization:biome",
+      "tag": "neoforge:is_overworld_like"
+      
+
+    }
+  ]
+}

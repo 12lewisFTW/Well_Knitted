@@ -1,0 +1,51 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "tag": "c:leathers"
+  },
+  "loops": 4,
+  "results": [
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_1_conversion"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "tag": "c:leathers"
+        },
+        {
+          "item":"modern_industrialization:fiery_large_plate"
+        }
+      ],
+      "results":[
+      {
+        "id":"minecraft:leather"
+      }
+    ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "tag": "c:leathers"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 90,
+          "fluid": "sgearmetalworks:molten_blaze_gold"
+        }
+      ],
+      "results": [
+        {
+          "id":"minecraft:leather"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id":"minecraft:leather"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "industrialforegoing:machine_frame_simple"
+    }
+  ],
+  "type": "industrialforegoing:dissolution_chamber",
+  "input": [
+    {
+      "tag": "c:plastics"
+    },
+    {
+      "item": "modern_industrialization:basic_machine_hull"
+    },
+    {
+      "tag": "c:plastics"
+    },
+    {
+      "item": "minecraft:nether_brick"
+    },
+    {
+      "item": "minecraft:nether_brick"
+    },
+    {
+      "tag": "c:plates/iron"
+    },
+    {
+      "tag": "c:gears/gold"
+    },
+    {
+      "tag": "c:plates/iron"
+    }
+  ],
+  "inputFluid": {
+    "amount": 250,
+    "fluid": "industrialforegoing:latex"
+  },
+  "output": {
+    "count": 1,
+    "id": "industrialforegoing:machine_frame_simple"
+  },
+  "processingTime": 300
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern" : [
+    "PPP",
+    "SsS",
+    "e e"
+  ],
+
+  "key":
+  {
+    "S" : {
+      "item" : "kubejs:silicon_p_doped_tiny_plate"
+    },
+    "s" : {
+      "item" : "kubejs:silicon_n_doped_tiny_plate"
+    },
+    "e" : {
+      "item" : "modern_industrialization:electrum_wispy_wire"
+    },
+    "P" :{
+      "item" : "modern_industrialization:steel_tiny_plate"
+    }
+  },
+
+  "result": {
+    "id": "modern_industrialization:transistor",
+    "count": 2
+  }
+
+}

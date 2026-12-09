@@ -1,0 +1,21 @@
+{
+  "type": "extended_industrialization:alloy_smelter",
+  "duration": 900,
+  "eu": 4,
+  "item_inputs": [
+    {
+      "amount": 3,
+      "tag": "c:dusts/copper"
+    },
+    {
+      "amount": 9,
+      "tag": "c:dusts/certus_quartz"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 2,
+      "item": "modern_industrialization:conductive_quartz_block"
+    }
+  ]
+}

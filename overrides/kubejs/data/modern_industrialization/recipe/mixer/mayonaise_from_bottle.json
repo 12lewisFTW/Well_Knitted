@@ -1,0 +1,26 @@
+{
+  "type": "modern_industrialization:mixer",
+  "eu": 2,
+  "duration": 200,
+  "item_inputs": [
+    {
+        "item": "farmers_sandwiches:mustard"
+    },
+    {
+        "tag": "c:eggs"
+    },
+    {
+        "tag": "c:fryingoil"
+    }
+  ],
+  "item_outputs": [
+    {
+        "item": "farmers_sandwiches:mayonnaise",
+        "count": 1
+    },
+    {
+        "item": "minecraft:glass_bottle",
+        "count": 1  
+    }
+    ]
+}

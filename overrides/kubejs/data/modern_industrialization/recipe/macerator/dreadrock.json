@@ -1,0 +1,28 @@
+{
+  "type": "modern_industrialization:macerator",
+  "duration": 1000,
+  "eu": 8,
+  "item_inputs": [
+    {
+      "amount": 1,
+      "item": "undergarden:dreadrock"
+    }
+  ],
+  "item_outputs": [
+        {
+      "amount": 1,
+      "item": "minecraft:gravel"
+    },
+    {
+      "amount": 1,
+      "item": "modern_industrialization:raw_titanium",
+      "probability": 0.1
+    },
+    {
+      "amount": 1,
+      "item": "create:crushed_raw_osmium",
+      "probability": 0.1
+    }
+
+  ]
+}

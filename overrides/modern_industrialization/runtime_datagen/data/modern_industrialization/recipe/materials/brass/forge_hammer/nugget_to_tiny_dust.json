@@ -1,0 +1,10 @@
+{
+  "type": "modern_industrialization:forge_hammer",
+  "ingredient": {
+    "tag": "c:nuggets/brass"
+  },
+  "result": {
+    "count": 1,
+    "id": "modern_industrialization:brass_tiny_dust"
+  }
+}

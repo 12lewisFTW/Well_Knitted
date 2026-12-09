@@ -1,0 +1,16 @@
+{
+  "type": "farm_and_charm:crafting_bowl",
+  "ingredients": [
+    {
+      "tag": "brewinandchewin:fermented_drinks"
+    },
+    {
+      "item": "farmersexpanse:oat_flour"
+    }
+  ],
+  "result": {
+    "id": "farmersexpanse:batter",
+    "count": 6
+  },
+  "experience": 0.2
+}

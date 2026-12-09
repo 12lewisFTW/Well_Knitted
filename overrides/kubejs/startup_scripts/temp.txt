@@ -1,0 +1,42 @@
+
+
+MITweaksMachineEvents.registerBatchMultiblocks((event) =>
+{
+	const fluidOnlyHatch = event.hatchOf("fluid_input", "fluid_output");
+	const itemOnlyHatch = event.hatchOf("item_input", "item_output");
+	const energyOnlyHatch = event.hatchOf("energy_input");
+	const advancedMember = event.memberOfBlock("modern_industrialization:advanced_machine_casing");
+	const pipette = event.memberOfBlock("fluid:pipette");
+	const mechanicalArm = event.memberOfBlock("create:mechanical_arm");
+	const saw = event.memberOfBlock("create:mechanical_saw");
+	const CoilMember = event.memberOfBlock("modern_industrialization:cupronickel_coil");
+	const shape = event.layeredShape("advanced_machine_casing",
+		[
+			["CCCCC","HFHIH", "HHHHH", "HHHHH"],
+			["CHHHC","HPBAH", "H   H", "HHHHH"],
+			["CCCCC","HFHI#", "HHHHH", "HHHHH"],
+		])
+		.key("H", advancedMember, energyOnlyHatch)
+		.key("F", advancedMember, fluidOnlyHatch)
+		.key("I", advancedMember, itemOnlyHatch)
+		.key("C", CoilMember, event.noHatch())
+		.key("A", mechanicalArm, event.noHatch())
+		.key("P", pipette, event.noHatch())
+		.key("B", saw, event.noHatch())
+		.build();
+	event.electric(
+		// English name, internal name
+		"Large Cutting Machine", "large_cutting_machine",
+		// Recipe type, multiblock shape
+		event.getRecipeType("modern_industrialization:cutting_machine"), shape,
+		// The workstations (in EMI/JEI/REI) to add this machine to
+		// In some cases you may want to add it to multiple workstations (if there are bronze/steel tiers of this machine)
+		(workstations) => workstations.add("modern_industrialization:cutting_machine"),
+		// Casing of the controller, overlay folder, front overlay?, top overlay?, side overlay?
+		"frostproof_machine_casing", "cutting_machine", true, false, false,
+		// Batch size, EU cost multiplier
+		16, 4.0,
+		// Should the machine use 128 EU/t as the max base EU (like normal multiblocks)? If false, it will use 32 EU/t (like single block electric machines). Optional, defaults to false
+		false
+	);
+});

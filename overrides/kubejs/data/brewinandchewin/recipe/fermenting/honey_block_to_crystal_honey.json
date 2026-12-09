@@ -1,0 +1,17 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "experience": 1.0,
+  "fermenting_time": 100,
+  "ingredients": [
+    {
+      "item": "minecraft:honey_block"
+    },
+    [],
+    []
+  ],
+  "result": {
+    "amount": 1,
+    "id": "extended_industrialization:crystallized_honey"
+  },
+  "temperature": 4
+}

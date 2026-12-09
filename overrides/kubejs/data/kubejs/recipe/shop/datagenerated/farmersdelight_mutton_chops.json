@@ -1,0 +1,25 @@
+{
+	"type": "modern_industrialization:shop",
+	"eu": 2,
+	"duration": 60,
+	"item_inputs": [
+		{
+			"item": "farmersdelight:mutton_chops",
+			"amount": 64
+		},
+		{
+			"item": "farmersdelight:mutton_chops",
+			"amount": 64
+		},
+		{
+			"item": "farmersdelight:mutton_chops",
+			"amount": 60
+		}
+	],
+	"item_outputs": [
+		{
+			"item": "create_currency_shops:copper_coin",
+			"amount": 1
+		}
+	]
+}

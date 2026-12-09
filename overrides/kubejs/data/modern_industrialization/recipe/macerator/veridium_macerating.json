@@ -1,0 +1,28 @@
+{
+  "type": "modern_industrialization:macerator",
+  "duration": 300,
+  "eu": 2,
+  "item_inputs": [
+    {
+      "amount": 1,
+      "item": "create:veridium"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 1,
+      "item": "minecraft:gravel"
+    },
+    {
+      "amount": 1,
+      "item": "modern_industrialization:raw_tungsten",
+      "probability": 0.05
+    },
+    {
+      "amount": 1,
+      "item": "create:crushed_raw_copper",
+      "probability": 0.9
+    }
+
+  ]
+}

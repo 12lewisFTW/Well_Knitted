@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "create:compacting",
+  "ingredients": [
+    [
+      {
+        "tag": "c:foods/salts"
+      },
+      {
+        "tag": "c:foods/salts"
+      }
+    ],
+    {
+      "type": "fluid_stack",
+      "fluid": "vegandelight:soymilk",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "id": "vegandelight:tofu"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "createdieselgenerators:basin_fermenting",
+  "ingredients": [
+    {
+      "item": "createdeco:andesite_mesh_fence"
+    },
+    {
+      "type": "fluid_stack",
+      "fluid": "kubejs:plant_mash",
+      "amount": 500
+    }
+  ],
+  "processing_time": 200,
+  "results": [
+    {
+      "id": "create:pulp"
+    },
+    {
+      "id": "createdeco:andesite_mesh_fence"
+    },
+    {
+      "id": "minecraft:water",
+      "amount": 500 
+    }
+  ]
+}

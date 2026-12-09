@@ -1,0 +1,30 @@
+{
+  "type" : "minecraft:crafting_shaped",
+  "pattern" : [
+    "CXC",
+    "CHC",
+    "AcA"
+  ],
+  "key":
+  {
+    "A" : {
+      "item" : "modern_industrialization:tin_cable"
+    },
+    "c" : {
+      "item" : "modern_industrialization:electronic_circuit"
+    },
+    "X" : {
+      "item": "productivemetalworks:powered_heating_coil"
+    },
+    "C" : {
+      "tag": "productivemetalworks:fire_bricks"
+    },
+    "H" :{
+      "item" : "modern_industrialization:basic_machine_hull"
+    }
+  },
+
+  "result": {
+    "id": "modern_industrialization:electric_melter"
+  }
+}

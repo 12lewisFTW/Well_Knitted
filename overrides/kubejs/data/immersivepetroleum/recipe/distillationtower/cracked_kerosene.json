@@ -1,0 +1,29 @@
+{
+  "type": "immersivepetroleum:distillation",
+  "byproducts": [],
+  "energy": 1024,
+  "input": {
+    "amount": 20,
+    "fluid": "modern_industrialization:steam_cracked_kerosene"
+  },
+  "results": [
+    {
+      "amount": 80,
+      "id": "modern_industrialization:hydrogen"
+    },    
+    {
+      "amount": 80,
+      "id": "modern_industrialization:carbon_dioxide"
+    },
+    {
+      "amount": 5,
+      "id": "modern_industrialization:ethylene"
+    },
+    {
+      "amount": 5,
+      "id": "modern_industrialization:acetylene"
+    }
+
+  ],
+  "time": 80
+}

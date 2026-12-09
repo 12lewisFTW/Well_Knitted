@@ -1,0 +1,17 @@
+{
+  "type": "immersiveengineering:alloy",
+  "input0":
+  {
+    "tag": "c:raw_materials/iron"
+  },
+  "input1": 
+  {
+    "item": "paganbless:cinnabar"
+  },
+  "result": {
+    "basePredicate": {
+      "item": "minecraft:iron_ingot"
+    },
+    "count": 2
+  }
+}

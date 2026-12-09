@@ -1,0 +1,59 @@
+{
+  "elements": [
+    {
+      "element": {
+        "element_type": "galosphere:height_based_single_pool_element",
+        "location": "galosphere:forgotten_ruins/decorations/lamp_post",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "galosphere:height_based_single_pool_element",
+        "location": "galosphere:forgotten_ruins/decorations/post",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "galosphere:height_based_single_pool_element",
+        "location": "galosphere:forgotten_ruins/decorations/candle",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "galosphere:height_based_single_pool_element",
+        "location": "galosphere:forgotten_ruins/decorations/fence_wall_1",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "galosphere:height_based_single_pool_element",
+        "location": "galosphere:forgotten_ruins/decorations/fence_wall_2",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "galosphere:height_based_single_pool_element",
+        "location": "galosphere:forgotten_ruins/decorations/bell",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    }
+  ],
+  "fallback": "minecraft:empty"
+}

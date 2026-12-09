@@ -1,0 +1,21 @@
+{
+  "type": "modern_industrialization:shop",
+  "eu": 512,
+  "duration": 100,
+  "item_outputs": [
+    {
+      "item" : "modern_industrialization:titanium_drill",
+    "amount": 1
+    }
+    ],
+  "item_inputs": [
+    {
+    "item" : "create_currency_shops:gold_coin",
+    "amount": 2
+    },
+    {
+    "item" : "create_currency_shops:brass_coin",
+    "amount": 1
+    }
+  ]
+}

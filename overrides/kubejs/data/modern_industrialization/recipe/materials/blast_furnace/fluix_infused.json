@@ -1,0 +1,20 @@
+{
+  "type": "modern_industrialization:blast_furnace",
+  "eu": 32,
+  "duration": 80,
+
+  "item_inputs":[
+    {
+      "item": "ae2:fluix_dust",
+      "amount": 1
+    },
+    {
+        "item": "modern_industrialization:conductive_quartz_dust",
+        "amount": 1
+    }
+  ],
+  "fluid_outputs" : {
+    "fluid" : "kubejs:molten_fluix",
+    "amount" : 90
+  }
+}

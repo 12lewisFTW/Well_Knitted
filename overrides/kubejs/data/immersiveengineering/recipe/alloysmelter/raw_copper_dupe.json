@@ -1,0 +1,17 @@
+{
+  "type": "immersiveengineering:alloy",
+  "input0":
+  {
+    "tag": "c:raw_materials/copper"
+  },
+  "input1": 
+  {
+    "item": "paganbless:cinnabar"
+  },
+  "result": {
+    "basePredicate": {
+      "item": "minecraft:copper_ingot"
+    },
+    "count": 4
+  }
+}

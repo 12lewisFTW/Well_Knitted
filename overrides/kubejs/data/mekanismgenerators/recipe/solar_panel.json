@@ -1,0 +1,18 @@
+{
+    "type":"minecraft:crafting_shaped",
+    "category":"misc",
+    "key":{
+        "G":{"tag":"c:glass_panes"},
+        "O":{"tag":"c:plates/silver"},
+        "N":{"item":"kubejs:silicon_n_doped_tiny_plate"},
+        "P":{"item":"kubejs:silicon_p_doped_tiny_plate"}
+    },
+    "pattern":[
+        "GGG",
+        "NON",
+        "POP"
+    ],
+    "result":{
+        "count":1,
+        "id":"mekanismgenerators:solar_panel"}
+}

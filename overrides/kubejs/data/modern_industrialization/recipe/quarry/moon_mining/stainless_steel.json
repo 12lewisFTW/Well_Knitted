@@ -1,0 +1,43 @@
+{
+  "type": "modern_industrialization:quarry",
+  "eu": 32,
+  "duration": 600,
+  "item_inputs": {
+    "item": "modern_industrialization:stainless_steel_drill",
+    "amount": 1,
+    "probability": 0.04
+  },
+  "item_outputs": [
+    {
+      "item": "ad_astra:moon_sand",
+      "amount": 16,
+      "probability": 0.4
+    },
+    {
+      "item": "ad_astra:moon_stone",
+      "amount": 8,
+      "probability": 0.5
+    },
+    {
+      "item": "ad_astra:moon_cheese_ore",
+      "amount": 1,
+      "probability": 0.8
+    },
+    {
+      "item": "ad_astra:moon_iron_ore",
+      "amount": 1,
+      "probability": 0.5
+    },
+    {
+      "item": "ad_astra:moon_ice_shard_ore",
+      "amount": 1,
+      "probability": 0.15
+    }
+  ],
+      "process_conditions": [
+    {
+      "type": "modern_industrialization:dimension",
+      "dimension": "ad_astra:moon"
+    }
+  ]
+}

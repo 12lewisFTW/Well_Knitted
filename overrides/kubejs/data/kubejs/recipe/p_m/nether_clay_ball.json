@@ -1,0 +1,12 @@
+{
+  "type": "hexalia:mortar_and_pestle",
+  "ingredients": [
+    {
+      "item": "minecraft:clay_ball"
+    },
+    {
+      "item": "create:cinder_flour"
+    }
+  ],
+  "result": "kubejs:nether_clay_ball"
+}

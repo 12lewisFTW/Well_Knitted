@@ -1,0 +1,6 @@
+{"type":"minecraft:crafting_shaped","category":"misc","key":{"A":{"tag":"c:ingots/tin"},"I":{"tag":"c:ingots/iron"},"S":{"tag":"c:ingots/steel"}},
+"pattern":[
+    " I ",
+    " AI",
+    "S  "
+    ],"result":{"count":1,"id":"mekanism:configurator"}}

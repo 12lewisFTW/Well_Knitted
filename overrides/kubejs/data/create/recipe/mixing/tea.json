@@ -1,0 +1,25 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "herbalbrews:dried_black_tea"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 900,
+      "fluid": "minecraft:water"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 100,
+      "tag": "c:milk"
+    }
+  ],
+  "results": [
+    {
+      "amount": 1000,
+      "id": "create:tea"
+    }
+  ]
+}

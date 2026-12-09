@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cooking",
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "undergarden:ink_mushroom"
+    },
+    {
+      "item": "undergarden:ink_mushroom"
+    }
+  ],
+  "result": {
+    "id": "undergarden:inky_stew"
+  },
+  "container": {
+    "id": "minecraft:bowl"
+  },
+  "experience": 1.0,
+  "cookingtime": 200
+}

@@ -1,0 +1,16 @@
+{
+  "type": "sophisticatedbackpacks:smithing_backpack_upgrade",
+  "addition": {
+    "item": "mekanism:ingot_osmium"
+  },
+  "base": {
+    "item": "sophisticatedbackpacks:diamond_backpack"
+  },
+  "result": {
+    "count": 1,
+    "id": "sophisticatedbackpacks:netherite_backpack"
+  },
+  "template": {
+    "item": "mekanism:alloy_infused"
+  }
+}

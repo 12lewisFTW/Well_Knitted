@@ -1,0 +1,56 @@
+{
+  "type": "immersiveengineering:mineral_mix",
+  "biome_predicates": [
+    [
+      "neoforge:is_overworld_like"
+    ]
+  ],
+  "fail_chance": 0.1,
+  "ores": [
+    {
+      "chance": 0.65,
+      "output": {
+        "id": "minecraft:sulfur"
+      }
+    },
+    {
+      "chance": 0.25,
+      "output": {
+        "id": "minecraft:cinnabar"
+      }
+    },
+    {
+      "chance": 0.1,
+      "output": {
+        "id": "minecraft:potent_sulfur"
+      }
+    }
+  ],
+  "spoils": [
+    {
+      "chance": 0.1,
+      "output": {
+        "id": "minecraft:sulfur_spike"
+      }
+    },
+    {
+      "chance": 0.2,
+      "output": {
+        "id": "minecraft:gravel"
+      }
+    },
+    {
+      "chance": 0.4,
+      "output": {
+        "id": "minecraft:cobblestone"
+      }
+    },
+    {
+      "chance": 0.3,
+      "output": {
+        "id": "minecraft:cobbled_deepslate"
+      }
+    }
+  ],
+  "weight": 15
+}

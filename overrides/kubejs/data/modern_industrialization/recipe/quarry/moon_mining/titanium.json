@@ -1,0 +1,43 @@
+{
+  "type": "modern_industrialization:quarry",
+  "eu": 128,
+  "duration": 600,
+  "item_inputs": {
+    "item": "modern_industrialization:titanium_drill",
+    "amount": 1,
+    "probability": 0.04
+  },
+  "item_outputs": [
+    {
+      "item": "ad_astra:moon_sand",
+      "amount": 32,
+      "probability": 0.6
+    },
+    {
+      "item": "ad_astra:moon_stone",
+      "amount": 16,
+      "probability": 0.7
+    },
+    {
+      "item": "ad_astra:moon_ice_shard_ore",
+      "amount": 1,
+      "probability": 0.6
+    },
+    {
+      "item": "ad_astra:moon_desh_ore",
+      "amount": 1,
+      "probability": 0.5
+    },
+    {
+      "item": "mekanism:fluorite_ore",
+      "amount": 1,
+      "probability": 0.25
+    }
+  ],
+    "process_conditions": [
+    {
+      "type": "modern_industrialization:dimension",
+      "dimension": "ad_astra:moon"
+    }
+  ]
+}

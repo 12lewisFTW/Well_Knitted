@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AZF",
+    "SPS",
+    "AZA"
+  ],
+  "key": {
+    "A": {
+      "item": "createdeco:andesite_sheet"
+    },
+    "S": {
+      "item": "modern_industrialization:steel_curved_plate"
+    },
+    "Z": {
+      "item": "modern_industrialization:steel_curved_plate"
+    },
+    "P": {
+      "item": "create:propeller"
+    },
+    "F": {
+      "item": "create:fluid_pipe"
+    }
+  },
+  "result": {
+    "id": "createdieselgenerators:engine_turbocharger"
+  }
+}

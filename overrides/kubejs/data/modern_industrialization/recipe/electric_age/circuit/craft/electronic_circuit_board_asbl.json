@@ -1,0 +1,133 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "modern_industrialization:analog_circuit_board"
+  },
+  "loops": 2,
+  "results": [
+    {
+      "id": "modern_industrialization:electronic_circuit_board"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item":"modern_industrialization:analog_circuit_board"
+        },
+        {
+          "item":"modern_industrialization:aluminum_plate"
+        }
+      ],
+      "results":[
+      {
+        "id":"modern_industrialization:analog_circuit_board"
+      }
+    ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item":"modern_industrialization:analog_circuit_board"
+        },
+        {
+          "item":"modern_industrialization:electrum_wire"
+        }
+      ],
+      "results":[
+      {
+        "id":"modern_industrialization:analog_circuit_board"
+      }
+    ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "modern_industrialization:analog_circuit_board"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 5,
+          "fluid": "modern_industrialization:soldering_alloy"
+        }
+      ],
+      "results": [
+        {
+          "id": "modern_industrialization:analog_circuit_board"
+        }
+      ]
+    },
+        {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item":"modern_industrialization:analog_circuit_board"
+        },
+        {
+          "item":"modern_industrialization:aluminum_plate"
+        }
+      ],
+      "results":[
+      {
+        "id":"modern_industrialization:analog_circuit_board"
+      }
+    ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item":"modern_industrialization:analog_circuit_board"
+        },
+        {
+          "item":"modern_industrialization:electrum_wire"
+        }
+      ],
+      "results":[
+      {
+        "id":"modern_industrialization:analog_circuit_board"
+      }
+    ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item":"modern_industrialization:analog_circuit_board"
+        },
+        {
+          "item":"modern_industrialization:redstone_battery"
+        }
+      ],
+      "results":[
+      {
+        "id":"modern_industrialization:analog_circuit_board"
+      }
+    ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "modern_industrialization:analog_circuit_board"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 5,
+          "fluid": "modern_industrialization:soldering_alloy"
+        }
+      ],
+      "results": [
+        {
+          "id": "modern_industrialization:analog_circuit_board"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "modern_industrialization:analog_circuit_board"
+  }
+}

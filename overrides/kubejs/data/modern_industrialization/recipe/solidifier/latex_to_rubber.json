@@ -1,0 +1,14 @@
+{
+  "type": "modern_industrialization:solidifier",
+  "eu": 4,
+  "duration": 200,
+  "fluid_inputs": {
+    "fluid": "industrialforegoing:latex",
+    "amount": 1000
+  },
+  "item_outputs": {
+    "item": "industrialforegoing:dryrubber",
+    "amount": 2
+  }
+
+}

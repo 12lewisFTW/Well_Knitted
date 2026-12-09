@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ae2:fluix_covered_cable"
+    },
+    "B": {
+      "item": "ae2:semi_dark_monitor"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "CBC",
+    "CCC"
+  ],
+  "result": {
+    "count": 8,
+    "id": "ae2:fluix_smart_cable"
+  }
+}

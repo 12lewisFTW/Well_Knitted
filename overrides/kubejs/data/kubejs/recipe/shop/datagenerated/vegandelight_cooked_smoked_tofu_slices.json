@@ -1,0 +1,21 @@
+{
+	"type": "modern_industrialization:shop",
+	"eu": 2,
+	"duration": 60,
+	"item_inputs": [
+		{
+			"item": "vegandelight:cooked_smoked_tofu_slices",
+			"amount": 64
+		},
+		{
+			"item": "vegandelight:cooked_smoked_tofu_slices",
+			"amount": 61
+		}
+	],
+	"item_outputs": [
+		{
+			"item": "create_currency_shops:copper_coin",
+			"amount": 1
+		}
+	]
+}

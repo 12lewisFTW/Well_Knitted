@@ -1,0 +1,27 @@
+{
+  "type": "modern_industrialization:macerator",
+  "duration": 300,
+  "eu": 2,
+  "item_inputs": [
+    {
+      "amount": 1,
+      "item": "yungscavebiomes:ancient_sandstone"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 1,
+      "item": "yungscavebiomes:ancient_sand"
+    },
+    {
+      "amount": 1,
+      "item": "create:crushed_raw_gold",
+      "probability": 0.2
+    },
+    {
+      "amount": 1,
+      "item": "create:crushed_raw_silver",
+      "probability": 0.1
+    }
+  ]
+}

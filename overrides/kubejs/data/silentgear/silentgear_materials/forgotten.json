@@ -1,0 +1,77 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "metal",
+      "endgame"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "item": "undergarden:forgotten_ingot"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#7bffbd",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "text": "Forgotten"
+    },
+    "name_prefix": {
+      "text": "Abandoned"
+    }
+  },
+  "properties": {
+    "silentgear:coating": {
+      "armor_durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.5
+      },
+      "armor_toughness": {
+        "operation": "ADD",
+        "value": 8.0
+      },
+      "attack_damage": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.25
+      },
+      "durability": [
+        {
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.5
+        },
+        {
+          "operation": "ADD",
+          "value": 256.0
+        }
+      ],
+      "enchantment_value": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.25
+      },
+      "harvest_speed": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.125
+      },
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_forgotten_tools",
+        "level_hint": "7",
+        "name": "Forgotten"
+      },
+      "knockback_resistance": {
+        "operation": "ADD",
+        "value": 3.0
+      },
+      "magic_damage": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.75
+      },
+      "ranged_damage": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.5
+      }
+    }
+  }
+}

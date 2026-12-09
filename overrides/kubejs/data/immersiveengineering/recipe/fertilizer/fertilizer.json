@@ -1,0 +1,7 @@
+{
+  "type": "immersiveengineering:fertilizer",
+  "growthModifier": 10.0,
+  "input": {
+    "item": "immersiveengineering:fertilizer"
+  }
+}

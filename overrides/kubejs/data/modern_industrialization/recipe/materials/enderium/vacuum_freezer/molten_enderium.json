@@ -1,0 +1,22 @@
+{
+  "type": "modern_industrialization:vacuum_freezer",
+  "duration": 10,
+  "eu": 16,
+  "fluid_inputs": {
+    "fluid": "productivemetalworks:molten_enderium",
+    "amount": 90
+  },
+  "item_inputs": [
+    {
+      "amount": 1,
+      "item": "productivemetalworks:ingot_cast",
+      "probability": 0
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 1,
+      "item": "modern_industrialization:enderium_hot_ingot"
+    }
+  ]
+}

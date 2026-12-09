@@ -1,0 +1,21 @@
+{
+  "type": "modern_industrialization:mixer",
+  "eu": 2,
+  "duration": 200,
+  "fluid_inputs": {
+    "fluid": "modern_industrialization:plant_oil",
+    "amount": 250
+  },
+  "item_inputs": [
+    {
+        "item": "farmers_sandwiches:mustard"
+    },
+    {
+        "tag": "c:eggs"
+    }
+  ],
+  "item_outputs": {
+    "item": "farmers_sandwiches:mayonnaise",
+    "count": 1
+  }
+}

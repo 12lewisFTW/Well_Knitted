@@ -1,0 +1,10 @@
+{
+  "values": [
+    "#neoforge:is_overworld_like"
+  ],
+  "remove": [
+    "#neoforge:is_ocean",
+    "#c:is_underground",
+    "#tropicraft:in_tropicraft"
+  ]
+}

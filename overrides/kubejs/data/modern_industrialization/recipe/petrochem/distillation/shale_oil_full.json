@@ -1,0 +1,25 @@
+{
+  "type": "modern_industrialization:distillation_tower",
+  "duration": 100,
+  "eu": 30,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "modern_industrialization:shale_oil"
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "amount": 5,
+      "fluid": "modern_industrialization:helium"
+    },
+    {
+      "amount": 60,
+      "fluid": "modern_industrialization:crude_oil"
+    },
+    {
+      "amount": 35,
+      "fluid": "modern_industrialization:sulfuric_heavy_fuel"
+    }
+  ]
+}

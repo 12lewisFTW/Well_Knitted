@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "c:ingots/osmium"
+    },
+    "N": {
+      "item": "mekanism:alloy_infused"
+    },
+    "S": {
+      "item": "sophisticatedbackpacks:stack_upgrade_tier_2_to_tier_3_conversion"
+    }
+  },
+  "pattern": [
+    "BNB",
+    "NSN",
+    "BNB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sophisticatedbackpacks:stack_upgrade_tier_2_to_tier_4_conversion"
+  }
+}

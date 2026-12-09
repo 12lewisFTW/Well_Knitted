@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "": {
+      "model": "minecraft:block/air"
+    }
+  },
+  
+  "athena:loader": "athena:ctm",
+  "ctm_textures": {
+    "center": "modern_industrialization:block/steel_machine_casing_pipe/ctm/particle",
+    "empty": "modern_industrialization:block/steel_machine_casing_pipe/ctm/center",
+    "horizontal": "modern_industrialization:block/steel_machine_casing_pipe/ctm/horizontal",
+    "particle": "modern_industrialization:block/steel_machine_casing_pipe/ctm/empty",
+    "vertical": "modern_industrialization:block/steel_machine_casing_pipe/ctm/vertical"
+  }
+}

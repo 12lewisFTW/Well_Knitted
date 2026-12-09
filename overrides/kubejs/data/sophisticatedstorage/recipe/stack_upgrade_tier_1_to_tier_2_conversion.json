@@ -1,0 +1,51 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "sophisticatedstorage:stack_upgrade_tier_1_to_tier_1_plus_conversion"
+  },
+  "loops": 4,
+  "results": [
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_1_to_tier_2_conversion"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item":"sophisticatedstorage:stack_upgrade_tier_1_to_tier_1_plus_conversion"
+        },
+        {
+          "tag":"c:plates/fiery"
+        }
+      ],
+      "results":[
+      {
+        "id":"sophisticatedstorage:stack_upgrade_tier_1_to_tier_1_plus_conversion"
+      }
+    ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "sophisticatedstorage:stack_upgrade_tier_1_to_tier_1_plus_conversion"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 90,
+          "fluid": "sgearmetalworks:molten_blaze_gold"
+        }
+      ],
+      "results": [
+        {
+          "id": "sophisticatedstorage:stack_upgrade_tier_1_to_tier_1_plus_conversion"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "sophisticatedstorage:stack_upgrade_tier_1_to_tier_1_plus_conversion"
+  }
+}

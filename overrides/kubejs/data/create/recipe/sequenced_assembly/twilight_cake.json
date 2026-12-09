@@ -1,0 +1,89 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:cake"
+  },
+  "loops": 12,
+  "results": [
+    {
+      "id": "twilightdelight:twilight_cake"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "minecraft:cake"
+        },
+        [
+          {
+            "item": "twilightforest:transformation_powder"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "minecraft:cake"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "minecraft:cake"
+        },
+        [
+          {
+            "item": "minecraft:grass_block"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "minecraft:cake"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "minecraft:cake"
+        },
+        [
+          {
+            "tag": "minecraft:flowers"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "minecraft:cake"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "minecraft:cake"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 250,
+          "fluid": "minecraft:water"
+        }
+      ],
+      "results": [
+        {
+          "id": "minecraft:cake"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "minecraft:cake"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "elements": [
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "galosphere:forgotten_ruins/ruins/house_1",
+        "processors": "galosphere:forgotten_ruins/forgotten_ruins_degradation",
+        "projection": "rigid"
+      },
+      "weight": 5
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "galosphere:forgotten_ruins/ruins/mole_yard",
+        "processors": "galosphere:forgotten_ruins/forgotten_ruins_degradation",
+        "projection": "rigid"
+      },
+      "weight": 3
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "galosphere:forgotten_ruins/ruins/obelisk",
+        "processors": "galosphere:forgotten_ruins/forgotten_ruins_degradation",
+        "projection": "rigid"
+      },
+      "weight": 3
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "galosphere:forgotten_ruins/ruins/ruin_1",
+        "processors": "galosphere:forgotten_ruins/forgotten_ruins_degradation",
+        "projection": "rigid"
+      },
+      "weight": 5
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "galosphere:forgotten_ruins/ruins/ruin_2",
+        "processors": "galosphere:forgotten_ruins/forgotten_ruins_degradation",
+        "projection": "rigid"
+      },
+      "weight": 5
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "galosphere:forgotten_ruins/ruins/forge",
+        "processors": "galosphere:forgotten_ruins/forgotten_ruins_degradation",
+        "projection": "rigid"
+      },
+      "weight": 5
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "galosphere:forgotten_ruins/ruins/statue",
+        "processors": "galosphere:forgotten_ruins/forgotten_ruins_degradation",
+        "projection": "rigid"
+      },
+      "weight": 5
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "galosphere:forgotten_ruins/ruins/altar",
+        "processors": "galosphere:forgotten_ruins/forgotten_ruins_degradation",
+        "projection": "rigid"
+      },
+      "weight": 5
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "galosphere:forgotten_ruins/ruins/water_tank",
+        "processors": "galosphere:forgotten_ruins/forgotten_ruins_degradation",
+        "projection": "rigid"
+      },
+      "weight": 5
+    }
+  ],
+  "fallback": "minecraft:empty"
+}

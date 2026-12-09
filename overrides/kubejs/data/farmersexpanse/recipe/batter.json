@@ -1,0 +1,16 @@
+{
+  "type": "farm_and_charm:crafting_bowl",
+  "ingredients": [
+    {
+      "tag": "brewery:beer"
+    },
+    {
+      "item": "farmersexpanse:oat_flour"
+    }
+  ],
+  "result": {
+    "id": "farmersexpanse:batter",
+    "count": 4
+  },
+  "experience": 0.2
+}

@@ -1,0 +1,43 @@
+{
+  "type": "modern_industrialization:assembler",
+  "eu": 16,
+  "duration": 500,
+  "item_inputs": [
+    {
+      "item": "modern_industrialization:advanced_machine_casing",
+      "amount": 6
+    },
+    {
+      "item": "extended_industrialization:netherite_rotary_blade",
+      "amount": 8
+    },
+    {
+      "item": "modern_industrialization:advanced_motor",
+      "amount": 32
+    },
+    {
+      "item": "modern_industrialization:digital_circuit",
+      "amount": 8
+    },
+    {
+      "item": "modern_industrialization:turbo_machine_hull",
+      "amount": 4
+    },
+    {
+      "item": "modern_industrialization:electric_cutting_machine",
+      "amount": 4
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid" : "modern_industrialization:polyethylene",
+      "amount" : 1500
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "mi_tweaks:large_cutting_machine",
+      "amount": 1
+    }
+  ]
+}

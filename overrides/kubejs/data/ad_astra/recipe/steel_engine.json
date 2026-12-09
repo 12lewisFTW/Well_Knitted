@@ -1,0 +1,35 @@
+{
+  "type": "hexalia:natures_ritual",
+  "center": {
+    "item": "ad_astra:engine_frame"
+  },
+  "energy_cost": 5,
+  "offerings": [
+    {
+      "tag": "c:plates/steel"
+    },
+    {
+      "tag": "c:plates/steel"
+    },
+    {
+      "tag": "c:plates/steel"
+    },
+    {
+      "tag": "c:plates/steel"
+    },
+    {
+      "tag": "c:plates/steel"
+    },
+    {
+      "tag": "c:plates/stainless_steel"
+    },
+    {
+      "item": "create:chute"
+    },
+    {
+      "tag": "c:plates/stainless_steel"
+    }
+  ],
+  "output": "ad_astra:steel_engine",
+  "ritual_kind": "celestial"
+}

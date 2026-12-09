@@ -1,0 +1,20 @@
+{
+  "type": "farm_and_charm:stove",
+  "ingredients": [
+    {
+      "item": "create:dough"
+    },
+    {
+      "tag": "c:crops/strawberries"
+    },
+    {
+      "item": "farmersexpanse:cream"
+    }
+  ],
+  "result": {
+    "id": "neapolitan:strawberry_scones",
+    "count": 1
+  },
+  "experience": 0.3,
+  "requiresLearning": false
+}

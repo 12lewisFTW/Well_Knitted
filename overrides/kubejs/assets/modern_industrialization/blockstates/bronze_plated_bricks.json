@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "": {
+      "model": "minecraft:block/air"
+    }
+  },
+  
+  "athena:loader": "athena:ctm",
+  "ctm_textures": {
+    "center": "modern_industrialization:block/bronze_plated_bricks/ctm/empty",
+    "empty": "modern_industrialization:block/fire_clay_bricks",
+    "horizontal": "modern_industrialization:block/bronze_plated_bricks/ctm/horizontal",
+    "particle": "modern_industrialization:block/bronze_plated_bricks/ctm/particle",
+    "vertical": "modern_industrialization:block/bronze_plated_bricks/ctm/vertical"
+  }
+}

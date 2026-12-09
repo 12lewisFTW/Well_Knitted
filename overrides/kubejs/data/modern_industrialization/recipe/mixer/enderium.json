@@ -1,0 +1,22 @@
+{
+  "type": "modern_industrialization:mixer",
+  "eu": 64,
+  "duration": 200,
+  "item_inputs": [  {
+    "tag": "c:dusts/platinum",
+    "amount": 1
+  },
+  {
+    "tag": "c:dusts/lead",
+    "amount": 3
+  },
+  {
+    "tag": "c:dusts/ender_pearl",
+    "amount": 2
+  }
+  ],
+  "item_outputs": {
+    "item": "modern_industrialization:enderium_dust",
+    "amount": 4
+  }
+}

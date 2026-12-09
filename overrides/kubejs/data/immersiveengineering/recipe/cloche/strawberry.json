@@ -1,0 +1,20 @@
+{
+  "type": "immersiveengineering:cloche",
+  "input": {
+    "item": "neapolitan:strawberry_pips"
+  },
+  "render": {
+    "type": "immersiveengineering:crop",
+    "block": "neapolitan:strawberry_bush"
+  },
+  "results": [
+    {
+      "count": 4,
+      "id": "neapolitan:strawberries"
+    }
+  ],
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 24000
+}

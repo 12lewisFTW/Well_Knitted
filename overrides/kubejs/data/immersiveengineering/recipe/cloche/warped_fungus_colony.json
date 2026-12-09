@@ -1,0 +1,23 @@
+{
+  "type": "immersiveengineering:cloche",
+    "fluid": {
+    "fluid": "minecraft:lava"
+  },
+  "input": {
+    "item": "mynethersdelight:warped_fungus_colony"
+  },
+  "render": {
+    "type": "immersiveengineering:generic",
+    "block": "mynethersdelight:warped_fungus_colony"
+  },
+  "results": [
+    {
+      "count": 5,
+      "id": "minecraft:warped_fungus"
+    }
+  ],
+  "soil": {
+    "item": "minecraft:warped_nylium"
+  },
+  "time": 24000
+}

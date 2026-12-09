@@ -1,0 +1,21 @@
+{
+  "type": "modern_industrialization:blast_furnace",
+  "eu": 16,
+  "duration": 50,
+
+  "item_inputs":[
+    {
+      "item": "ae2:quartz_glass",
+      "amount": 1
+    },
+    {
+      "tag": "c:dusts/glowstone",
+      "amount": 1
+    }
+  ],
+  
+  "item_outputs": {
+    "item": "ae2:quartz_vibrant_glass",
+    "amount": 1
+  }
+}

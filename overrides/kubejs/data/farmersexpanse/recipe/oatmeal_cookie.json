@@ -1,0 +1,20 @@
+{
+  "type": "farm_and_charm:stove",
+  "ingredients": [
+    {
+      "item": "create:dough"
+    },
+    {
+      "item": "brewery:dried_oat"
+    },
+    {
+      "item": "extended_industrialization:crystallized_honey"
+    }
+  ],
+  "result": {
+    "id": "farmersexpanse:oatmeal_cookie",
+    "count": 8
+  },
+  "experience": 0.5,
+  "requiresLearning": false
+}

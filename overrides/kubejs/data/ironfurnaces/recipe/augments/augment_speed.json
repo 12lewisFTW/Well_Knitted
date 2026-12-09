@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#R#",
+    "PXP",
+    "#R#"
+  ],
+  "key": {
+    "#": {
+      "tag": "c:stones"
+    },
+    "P": {
+      "item": "modern_industrialization:air_intake"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "X": {
+       "item": "create:propeller"
+    }
+  },
+  "result": {
+    "id": "ironfurnaces:augment_speed"
+  }
+}

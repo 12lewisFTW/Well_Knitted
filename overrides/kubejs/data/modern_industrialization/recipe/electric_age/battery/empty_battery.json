@@ -1,0 +1,16 @@
+{
+    "type":"minecraft:crafting_shaped",
+    "category":"misc",
+    "key":{
+        "S":{"item":"modern_industrialization:battery_alloy_curved_plate"},
+        "C":{"tag":"c:plates/battery_alloy"}
+    },
+    "pattern":[
+        " C ",
+        "S S",
+        "S S"
+    ],
+    "result":{
+        "count":1,
+        "id":"kubejs:empty_battery"}
+}

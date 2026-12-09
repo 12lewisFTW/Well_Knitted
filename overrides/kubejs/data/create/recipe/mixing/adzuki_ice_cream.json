@@ -1,0 +1,27 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "none",
+  "ingredients": [
+    {
+      "item": "neapolitan:roasted_adzuki_beans"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "neapolitan:ice_cubes"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 1000,
+      "tag": "c:milk"
+      
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "neapolitan:adzuki_ice_cream_block"
+    }
+  ]
+}

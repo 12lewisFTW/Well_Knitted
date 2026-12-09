@@ -1,0 +1,8 @@
+{
+  "values": [
+    "#neoforge:is_overworld_like"
+  ],
+  "remove": [
+    "#twilightforest:in_twilight_forest"
+  ]
+}

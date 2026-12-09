@@ -1,0 +1,26 @@
+{
+  "type": "meadow:cooking",
+  "ingredients": [
+    {
+      "tag": "c:foods/vegetable/potato"
+    },
+    {
+      "item": "minecraft:cooked_rabbit"
+    },
+    {
+      "tag": "c:foods/vegetable/carrot"
+    },
+    {
+      "tag": "c:cheese"
+    }
+  ],
+  "fluid_amount": 20,
+  "container": "minecraft:bowl",
+  "crafting_duration": 80,
+  "result": {
+    "id": "minecraft:rabbit_stew",
+    "count": 6
+  }
+}
+
+

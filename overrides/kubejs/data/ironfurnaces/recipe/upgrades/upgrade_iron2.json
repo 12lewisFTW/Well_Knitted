@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#X#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "c:plates/iron"
+    },
+    "X": {
+      "tag": "c:ingots/copper"
+    }
+  },
+  "result": {
+    "id": "ironfurnaces:upgrade_iron2"
+  },
+  "conditions": [
+    {
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/copper"
+      },
+      "type": "neoforge:not"
+    }
+  ]
+}

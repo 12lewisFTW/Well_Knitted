@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "ad_astra:steel_plates"
+    },
+    "B": {
+      "item": "modern_industrialization:steel_large_plate"
+    },
+    "C": {
+      "item": "create:mechanical_crafter"
+    },
+    "T": {
+      "item": "minecraft:redstone_torch"
+    },
+    "|": {
+      "item": "modern_industrialization:robot_arm"
+    }
+  },
+  "pattern": [
+    "| |",
+    "#C#",
+    "TBT"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ad_astra:nasa_workbench"
+  }
+}

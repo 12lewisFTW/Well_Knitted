@@ -1,0 +1,23 @@
+{
+  "type": "modern_industrialization:electrolyzer",
+  "eu": 8,
+  "duration": 600,
+  "fluid_inputs": {
+    "fluid": "modern_industrialization:brine",
+    "amount": 2000
+  },
+  "fluid_outputs": [
+    {
+      "fluid": "modern_industrialization:hydrogen",
+      "amount": 1000
+    },
+    {
+      "fluid": "modern_industrialization:chlorine",
+      "amount": 250
+    },
+    {
+      "fluid": "modern_industrialization:sodium_hydroxide",
+      "amount": 1000
+    }
+  ]
+}

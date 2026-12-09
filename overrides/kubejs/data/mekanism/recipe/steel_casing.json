@@ -1,0 +1,13 @@
+{
+    "type":"minecraft:crafting_shaped",
+    "category":"misc",
+    "key":{
+        "G":{"item":"modern_industrialization:stainless_steel_rod"},
+        "O":{"item":"modern_industrialization:digital_circuit"},
+        "S":{"item":"modern_industrialization:steel_large_plate"}
+    },
+    "pattern":
+    ["SGS",
+     "GOG",
+     "SGS"],
+    "result":{"count":1,"id":"mekanism:steel_casing"}}

@@ -1,0 +1,17 @@
+{
+  "type": "meadow:cooking",
+  "ingredients": [
+    {
+      "item": "minecraft:calcite"
+    }
+  ],
+  "liquid": {
+    "id": "meadow:water",
+    "amount": 2
+  },
+  "crafting_duration": 120,
+  "result": {
+    "id": "meadow:alpine_salt",
+    "count": 2
+  }
+}
