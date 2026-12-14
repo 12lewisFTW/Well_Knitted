@@ -5,7 +5,7 @@
   "fluid_inputs": [
     {
       "fluid": "modern_industrialization:synthetic_oil",
-      "amount": 2000
+      "amount": 1000
     }
   ],
   "item_inputs": [
@@ -14,14 +14,14 @@
         "amount": 1
     },
     {
-        "tag": "c:dusts/sulfur",
+        "item": "modern_industrialization:sulfur_tiny_dust",
         "amount": 1
     }
   ],
   "fluid_outputs": [
   {
     "fluid": "modern_industrialization:synthetic_rubber",
-    "amount": 2000
+    "amount": 1000
   }
   ]
 }

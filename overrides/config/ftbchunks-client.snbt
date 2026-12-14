@@ -138,46 +138,46 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"minecraft:polar_bear": true
-			"ars_nouveau:whirlisprig": true
-			"minecraft:spider": true
-			"hexalia:cacofey": true
-			"minecraft:pillager": true
+			"minecraft:iron_golem": true
+			"mekanismadditions:baby_creeper": true
+			"ars_nouveau:starbuncle": true
+			"minecraft:sheep": true
 			"meadow:water_buffalo": true
-			"minecraft:pig": true
-			"minecraft:chicken": true
-			"minecraft:bat": true
-			"minecraft:zombie": true
-			"minecraft:wolf": true
-			"minecraft:glow_squid": true
+			"ars_nouveau:whirlisprig": true
+			"hexalia:cacofey": true
 			"minecraft:witch": true
-			"mekanismadditions:baby_enderman": true
-			"productivebees:yellow_black_carpenter_bee": true
-			"twilightforest:deer": true
-			"minecraft:zombie_villager": true
 			"minecraft:frog": true
-			"minecraft:skeleton": true
+			"minecraft:enderman": true
+			"mekanismadditions:baby_enderman": true
+			"minecraft:panda": true
+			"minecraft:salmon": false
+			"minecraft:rabbit": true
+			"minecraft:pillager": true
+			"minecraft:polar_bear": true
+			"mekanismadditions:baby_skeleton": true
+			"twilightforest:deer": true
+			"minecraft:armadillo": true
+			"minecraft:bat": true
+			"minecraft:pig": true
+			"minecraft:zombie_villager": true
 			"minecraft:parrot": true
+			"minecraft:spider": true
+			"productivebees:yellow_black_carpenter_bee": true
+			"minecraft:wolf": true
 			"minecraft:creeper": true
 			"ars_nouveau:drygmy": true
-			"productivebees:green_carpenter_bee": true
-			"minecraft:rabbit": true
-			"minecraft:salmon": false
-			"minecraft:panda": true
-			"minecraft:cow": true
-			"minecraft:armadillo": true
+			"minecraft:skeleton": true
 			"minecraft:villager": true
-			"mekanismadditions:baby_skeleton": true
-			"mekanismadditions:baby_creeper": true
-			"minecraft:fox": true
-			"evilcraft:vengeance_spirit": true
-			"minecraft:sheep": true
-			"ars_nouveau:starbuncle": true
-			"minecraft:enderman": true
 			"hexalia:silk_moth": true
+			"minecraft:glow_squid": true
 			"minecraft:cat": true
+			"minecraft:zombie": true
+			"minecraft:chicken": true
+			"minecraft:fox": true
 			"minecraft:squid": true
-			"minecraft:iron_golem": true
+			"minecraft:cow": true
+			"productivebees:green_carpenter_bee": true
+			"evilcraft:vengeance_spirit": true
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)

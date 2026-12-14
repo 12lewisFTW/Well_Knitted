@@ -45,4 +45,4 @@ pentacle_maximum_delay = 800
 # Range: 0 ~ 64
 pentacle_spawn_amount = 4
 #Whether a pagan's guide book should be given to the player when they first join the world
-give_book_on_first_join = true
+give_book_on_first_join = false

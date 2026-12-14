@@ -1,0 +1,41 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "organic"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "item": "minecraft:blue_ice"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#74A7FD",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "text": "Blue Ice"
+    }
+  },
+  "properties": {
+    "silentgear:tip": {
+      "silentgear:durability": 64.0,
+      "silentgear:harvest_tier": {
+        "level_hint": "1",
+        "name": "Stone",
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_stone_tools"
+      },
+      "silentgear:harvest_speed": 1.0,
+      "silentgear:attack_damage": 1.0,
+      "silentgear:rarity": 10.0,
+      "silentgear:traits": [
+        {
+          "trait": "silentgear:chilled",
+          "level": 4
+        }
+      ]
+    }
+  }
+}

@@ -118,39 +118,22 @@
 			}
 			id: "18B03CC6A4666C99"
 			optional: true
-			tasks: [
-				{
-					extraquests_options: {
-						aggregation: "AUTO"
-						duration: 600L
-						minimum_contribution: 0L
-						reset_damage: 0b
-						reset_death: 1b
-						reset_logout: 0b
-						shared: 0b
-						timer_enabled: 0b
-						timer_start: "FIRST_PROGRESS"
-					}
-					id: "03786084E1A58CC9"
-					item: { count: 1, id: "silentgear:stone_anvil" }
-					type: "item"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
 				}
-				{
-					extraquests_options: {
-						aggregation: "AUTO"
-						duration: 600L
-						minimum_contribution: 0L
-						reset_damage: 0b
-						reset_death: 1b
-						reset_logout: 0b
-						shared: 0b
-						timer_enabled: 0b
-						timer_start: "FIRST_PROGRESS"
-					}
-					id: "18C98499C1B20525"
-					type: "checkmark"
-				}
-			]
+				id: "03786084E1A58CC9"
+				item: { count: 1, id: "silentgear:stone_anvil" }
+				type: "item"
+			}]
 			x: 0.5d
 			y: -0.5d
 		}
@@ -1467,6 +1450,7 @@
 				weekly: 0b
 			}
 			id: "378CBEFF607BCD62"
+			progression_mode: "flexible"
 			tasks: [{
 				extraquests_options: {
 					aggregation: "AUTO"
@@ -1935,6 +1919,7 @@
 						timer_start: "FIRST_PROGRESS"
 					}
 					id: "06940172CB139B76"
+					optional_task: true
 					type: "kill"
 					value: 1L
 				}
@@ -1952,6 +1937,7 @@
 					}
 					id: "2ECF35E3C168E5CA"
 					item: { count: 1, id: "vegandelight:leather_substitute" }
+					optional_task: true
 					type: "item"
 				}
 			]

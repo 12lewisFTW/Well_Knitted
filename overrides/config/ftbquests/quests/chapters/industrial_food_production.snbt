@@ -431,6 +431,7 @@
 				weekly: 0b
 			}
 			id: "094A0BEE33AFD7AF"
+			progression_mode: "flexible"
 			tasks: [
 				{
 					extraquests_options: {

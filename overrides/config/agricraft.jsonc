@@ -26,9 +26,9 @@
          */
         "mutation_chance_multiplier": 1.2,
         // Set to true to override vanilla farming, meaning vanilla seeds will be converted to agricraft seeds on planting.
-        "override_vanilla_farming": true,
+        "override_vanilla_farming": false,
         // Set to true to convert seeds only in the analyzer. Has no effect if "Override vanilla farming" is set to false.
-        "converts_seed_only_in_analyzer": false,
+        "converts_seed_only_in_analyzer": true,
         /*
          * Global growth rate multiplier for crops.
          * Range: 0 - 3
@@ -66,7 +66,7 @@
          */
         "seed_bag_enchant_cost": 10,
         // Set to false to prevent AgriCraft loot modifiers from clearing the default loot dropped by grass
-        "allow_grass_drop_resets": true
+        "allow_grass_drop_resets": false
     },
     "stats": {
         /*

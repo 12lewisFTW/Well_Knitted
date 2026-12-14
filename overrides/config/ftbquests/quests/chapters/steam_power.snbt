@@ -76,47 +76,6 @@
 			y: 8.0d
 		}
 		{
-			dependencies: [
-				"3F21EC4B0CCFB820"
-				"52F374DC697027A7"
-			]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				hide_inactive: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			id: "704CFCB2FB2214D8"
-			rewards: [{
-				id: "1FE831C9F390AA36"
-				type: "xp_levels"
-				xp_levels: 2
-			}]
-			size: 2.0d
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "1A33235179505885"
-				item: { count: 1, id: "immersiveengineering:blastfurnace_preheater" }
-				type: "item"
-			}]
-			x: 2.5d
-			y: -3.5d
-		}
-		{
 			dependencies: ["1E7D24532149AA58"]
 			extraquests_calendar: {
 				active_quests: 3
@@ -150,7 +109,7 @@
 				item: { count: 1, id: "modern_industrialization:steel_wiremill" }
 				type: "item"
 			}]
-			x: -2.5d
+			x: -1.5d
 			y: 3.0d
 		}
 		{
@@ -187,7 +146,7 @@
 				item: { count: 1, id: "modern_industrialization:bronze_compressor" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -3.0d
 			y: 3.0d
 		}
 		{
@@ -248,23 +207,43 @@
 				type: "xp_levels"
 				xp_levels: 2
 			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "02BCDDCBFF0AEE95"
+					item: { count: 1, id: "modern_industrialization:copper_cable" }
+					optional_task: true
+					type: "item"
 				}
-				id: "02BCDDCBFF0AEE95"
-				item: { count: 1, id: "modern_industrialization:copper_cable" }
-				type: "item"
-			}]
-			x: -6.0d
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "0DE243FB2231A10C"
+					item: { count: 1, id: "modern_industrialization:tin_cable" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -5.0d
 			y: 1.0d
 		}
 		{
@@ -285,31 +264,51 @@
 				type: "xp_levels"
 				xp_levels: 2
 			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "14DE0765E75F486A"
+					item: { count: 1, id: "modern_industrialization:lv_steam_turbine" }
+					optional_task: true
+					type: "item"
 				}
-				id: "14DE0765E75F486A"
-				item: { count: 1, id: "modern_industrialization:lv_steam_turbine" }
-				type: "item"
-			}]
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "35F709C018CA0D18"
+					item: { count: 1, id: "modern_industrialization:lv_diesel_generator" }
+					optional_task: true
+					type: "item"
+				}
+			]
 			x: 0.5d
 			y: -1.0d
 		}
 		{
 			dependencies: [
 				"48C9BAB9D9ACE004"
-				"704CFCB2FB2214D8"
 				"00D374490189F3AA"
 			]
+			dependency_requirement: "one_completed"
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
@@ -349,6 +348,7 @@
 				weekly: 0b
 			}
 			id: "00D374490189F3AA"
+			progression_mode: "flexible"
 			rewards: [{
 				id: "0031F5057F028E2B"
 				type: "xp_levels"
@@ -356,6 +356,7 @@
 			}]
 			size: 2.0d
 			tasks: [{
+				count: 2L
 				extraquests_options: {
 					aggregation: "AUTO"
 					duration: 600L
@@ -414,7 +415,7 @@
 				item: { count: 1, id: "modern_industrialization:analog_circuit" }
 				type: "item"
 			}]
-			x: -3.5d
+			x: -2.5d
 			y: -1.0d
 		}
 		{
@@ -430,6 +431,7 @@
 				weekly: 0b
 			}
 			id: "706C18729F449351"
+			progression_mode: "flexible"
 			rewards: [{
 				id: "198C5D3FCF4C849A"
 				type: "xp_levels"
@@ -451,7 +453,7 @@
 				item: { count: 1, id: "modern_industrialization:rubber_sheet" }
 				type: "item"
 			}]
-			x: -6.0d
+			x: -5.0d
 			y: 2.0d
 		}
 		{
@@ -488,7 +490,7 @@
 				item: { count: 1, id: "modern_industrialization:copper_wire" }
 				type: "item"
 			}]
-			x: -3.0d
+			x: -2.0d
 			y: 2.0d
 		}
 		{
@@ -525,14 +527,11 @@
 				item: { count: 1, id: "modern_industrialization:gold_plate" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -3.0d
 			y: 2.0d
 		}
 		{
-			dependencies: [
-				"39FE6FDD3430AFA5"
-				"0990A0968D904B1E"
-			]
+			dependencies: ["0990A0968D904B1E"]
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
@@ -596,10 +595,28 @@
 					}
 					id: "50FFE28242A50CF0"
 					item: { components: { "createdieselgenerators:mold_type": "createdieselgenerators:bar" }, count: 1, id: "createdieselgenerators:mold" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "2CC0EC69B079F6EF"
+					item: { count: 1, id: "modern_industrialization:steel_mixer" }
+					optional_task: true
 					type: "item"
 				}
 			]
-			x: -6.0d
+			x: -5.0d
 			y: 3.0d
 		}
 		{
@@ -868,7 +885,7 @@
 				item: { count: 1, id: "modern_industrialization:copper_fine_wire" }
 				type: "item"
 			}]
-			x: -2.0d
+			x: -1.0d
 			y: 2.0d
 		}
 		{
@@ -905,7 +922,7 @@
 				item: { count: 1, id: "modern_industrialization:resistor" }
 				type: "item"
 			}]
-			x: -2.0d
+			x: -1.0d
 			y: 1.0d
 		}
 		{
@@ -942,7 +959,7 @@
 				item: { count: 1, id: "modern_industrialization:inductor" }
 				type: "item"
 			}]
-			x: -3.0d
+			x: -2.0d
 			y: 1.0d
 		}
 		{
@@ -982,7 +999,7 @@
 				item: { count: 1, id: "modern_industrialization:analog_circuit_board" }
 				type: "item"
 			}]
-			x: -5.0d
+			x: -4.0d
 			y: 1.0d
 		}
 		{
@@ -1019,7 +1036,7 @@
 				item: { count: 1, id: "modern_industrialization:capacitor" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -3.0d
 			y: 1.0d
 		}
 		{
@@ -1056,45 +1073,8 @@
 				item: { count: 1, id: "modern_industrialization:copper_plate" }
 				type: "item"
 			}]
-			x: -5.0d
+			x: -4.0d
 			y: 2.0d
-		}
-		{
-			dependencies: ["0790D78F47F3EE95"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				hide_inactive: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			id: "39FE6FDD3430AFA5"
-			rewards: [{
-				id: "68803CE5A5AF5E42"
-				type: "xp_levels"
-				xp_levels: 2
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "635F0A717ED04289"
-				item: { count: 1, id: "industrialforegoing:dryrubber" }
-				type: "item"
-			}]
-			x: -6.0d
-			y: 4.0d
 		}
 		{
 			dependencies: ["37A2092B931ECB93"]
@@ -1131,7 +1111,7 @@
 				item: { count: 1, id: "modern_industrialization:bronze_boiler" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -3.0d
 			y: 4.0d
 		}
 		{
@@ -1165,81 +1145,8 @@
 					xp_levels: 2
 				}
 			]
-			x: -2.5d
+			x: -1.5d
 			y: 4.0d
-		}
-		{
-			dependencies: ["70576C19261BA63E"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				hide_inactive: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			id: "0790D78F47F3EE95"
-			rewards: [{
-				id: "61CE41E25D01A7A7"
-				type: "xp_levels"
-				xp_levels: 2
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "17EDACCDE3D0A295"
-				item: { count: 1, id: "industrialforegoing:latex_bucket" }
-				type: "item"
-			}]
-			x: -6.0d
-			y: 5.0d
-		}
-		{
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				hide_inactive: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			id: "70576C19261BA63E"
-			rewards: [{
-				id: "1F5AE25D7DB6830E"
-				type: "xp_levels"
-				xp_levels: 2
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "589C147DCF315C50"
-				item: { count: 1, id: "treetap:tap" }
-				type: "item"
-			}]
-			x: -6.0d
-			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -1278,7 +1185,7 @@
 				item: { count: 1, id: "modern_industrialization:steel_upgrade" }
 				type: "item"
 			}]
-			x: -2.5d
+			x: -1.5d
 			y: 5.0d
 		}
 		{
@@ -1315,7 +1222,7 @@
 				item: { count: 1, id: "modern_industrialization:fire_clay_bricks" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -3.0d
 			y: 5.0d
 		}
 		{
@@ -1352,7 +1259,7 @@
 				item: { count: 1, id: "modern_industrialization:fire_clay_dust" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -3.0d
 			y: 6.0d
 		}
 		{
@@ -1388,7 +1295,7 @@
 				item: { count: 1, id: "modern_industrialization:brick_dust" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -3.0d
 			y: 7.0d
 		}
 		{
@@ -1441,16 +1348,21 @@
 				weekly: 0b
 			}
 			id: "52F374DC697027A7"
+			optional: true
 			rewards: [{
 				id: "2746E97D074AB117"
 				type: "xp_levels"
 				xp_levels: 2
 			}]
-			x: -6.0d
+			size: 0.5d
+			x: -5.0d
 			y: -3.5d
 		}
 		{
-			dependencies: ["6D2A342A574AE14B"]
+			dependencies: [
+				"6D2A342A574AE14B"
+				"00D374490189F3AA"
+			]
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
