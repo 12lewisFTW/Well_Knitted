@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": {
+    "wythers:sakura_forest": "wythers:vegetation/configured_tree/cherry_acacia_fancy",
+    "wythers:huangshan_highlands": "wythers:vegetation/configured_tree/cherry_acacia_fancy",
+    "wythers:bamboo_jungle_highlands": "wythers:vegetation/configured_tree/cherry_acacia_fancy",
+    "wythers:bamboo_jungle_canyon": "wythers:vegetation/configured_tree/cherry_acacia_fancy"
+  }
+}

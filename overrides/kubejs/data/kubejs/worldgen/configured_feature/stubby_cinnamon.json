@@ -1,0 +1,31 @@
+{
+  "type": "lithostitched:structure_template",
+  "config": {
+    "template": "kubejs:stubby_cinnamon",
+    "start_jigsaw_name": "kubejs:tree_center",
+    "processors": {
+      "processors": [
+        {
+          "processor_type": "minecraft:rule",
+          "rules": [
+            {
+              "input_predicate": {
+                "predicate_type": "minecraft:block_match",
+                "block": "minecraft:jigsaw"
+              },
+              "location_predicate": {
+                "predicate_type": "minecraft:always_true"
+              },
+              "output_state": {
+                "Name": "expandeddelight:cinnamon_log",
+                "Properties": {
+                  "axis": "y"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

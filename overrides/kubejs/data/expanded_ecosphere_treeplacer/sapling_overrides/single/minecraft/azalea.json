@@ -1,0 +1,158 @@
+{
+  "replace": false,
+  "values": {
+    "wythers:waterlily_swamp": "wythers:vegetation/configured_tree/waterlily_swamp_azalea",
+    "wythers:warm_birch_forest": "wythers:vegetation/configured_tree/azalea_birch",
+    "wythers:tsingy_forest": "wythers:vegetation/configured_tree/flowering_cassia",
+    "wythers:tropical_island": [
+      {
+        "feature": "wythers:vegetation/configured_tree/jungle_palm",
+        "weight": 5000
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/pandanus",
+        "weight": 2000
+      }
+    ],
+    "wythers:tropical_grassland": "wythers:vegetation/configured_tree/grassland_palm",
+    "wythers:tropical_forest_river": "wythers:vegetation/configured_tree/marula",
+    "wythers:tropical_forest_canyon": "wythers:vegetation/configured_tree/marula",
+    "wythers:tropical_forest": "wythers:vegetation/configured_tree/marula",
+    "wythers:tropical_beach": "wythers:vegetation/configured_tree/pandanus",
+    "wythers:sparse_eucalyptus_woodland": "wythers:vegetation/configured_tree/salix_nigra",
+    "wythers:sparse_bamboo_jungle": [
+      {
+        "feature": "wythers:vegetation/configured_tree/flowering_cassia",
+        "weight": 1000
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/jungle_palm",
+        "weight": 7000
+      }
+    ],
+    "wythers:sandy_jungle": [
+      {
+        "feature": "wythers:vegetation/configured_tree/flowering_cassia",
+        "weight": 1000
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/jungle_palm",
+        "weight": 7000
+      }
+    ],
+    "wythers:pantanal": "wythers:vegetation/configured_tree/jungle_palm",
+    "wythers:outback_desert": "wythers:vegetation/configured_tree/salix_nigra",
+    "wythers:outback": "wythers:vegetation/configured_tree/salix_nigra",
+    "wythers:mushroom_island": [
+      {
+        "feature": "wythers:vegetation/configured_tree/flowering_cassia",
+        "weight": 1000
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/pandanus",
+        "weight": 1000
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/jungle_palm",
+        "weight": 8000
+      }
+    ],
+    "wythers:maple_mountains": "wythers:vegetation/configured_tree/azalea_oak",
+    "wythers:lapacho_plains": [
+      {
+        "feature": "wythers:vegetation/configured_tree/azalea_oak",
+        "weight": 3000
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/grassland_palm",
+        "weight": 6000
+      }
+    ],
+    "wythers:jungle_island": [
+      {
+        "feature": "wythers:vegetation/configured_tree/flowering_cassia",
+        "weight": 1000
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/pandanus",
+        "weight": 3000
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/jungle_palm",
+        "weight": 7000
+      }
+    ],
+    "wythers:jacaranda_savanna": [
+      {
+        "feature": "wythers:vegetation/configured_tree/azalea_oak",
+        "weight": 3000
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/grassland_palm",
+        "weight": 6000
+      }
+    ],
+    "wythers:humid_tropical_grassland": "wythers:vegetation/configured_tree/jungle_palm",
+    "wythers:flowering_pantanal": [
+      {
+        "feature": "wythers:vegetation/configured_tree/azalea_oak",
+        "weight": 3000
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/grassland_palm",
+        "weight": 6000
+      }
+    ],
+    "wythers:flooded_rainforest": "wythers:vegetation/configured_tree/flowering_cassia",
+    "wythers:flooded_jungle": "wythers:vegetation/configured_tree/flowering_cassia",
+    "wythers:eucalyptus_woodland": "wythers:vegetation/configured_tree/salix_nigra",
+    "wythers:eucalyptus_salubris_woodland": "wythers:vegetation/configured_tree/salix_nigra",
+    "wythers:dripleaf_swamp": "wythers:vegetation/configured_tree/marula_vines",
+    "wythers:desert_island": "wythers:vegetation/configured_tree/grassland_palm",
+    "wythers:boreal_forest_yellow": "wythers:vegetation/configured_tree/azalea_conifer",
+    "wythers:boreal_forest_red": "wythers:vegetation/configured_tree/azalea_conifer",
+    "wythers:billabong": "wythers:vegetation/configured_tree/salix_nigra",
+    "wythers:bamboo_jungle_swamp": [
+      {
+        "feature": "wythers:vegetation/configured_tree/flowering_cassia",
+        "weight": 1000
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/jungle_palm",
+        "weight": 7000
+      }
+    ],
+    "wythers:badlands_river": "wythers:vegetation/configured_tree/cottonwood_azalea_leaf",
+    "minecraft:warm_ocean": [
+      {
+        "feature": "wythers:vegetation/configured_tree/jungle_palm",
+        "weight": 5000
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/pandanus",
+        "weight": 2000
+      }
+    ],
+    "minecraft:sparse_jungle": [
+      {
+        "feature": "wythers:vegetation/configured_tree/flowering_cassia",
+        "weight": 1000
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/jungle_palm",
+        "weight": 7000
+      }
+    ],
+    "minecraft:jungle": "wythers:vegetation/configured_tree/flowering_cassia",
+    "minecraft:bamboo_jungle": [
+      {
+        "feature": "wythers:vegetation/configured_tree/flowering_cassia",
+        "weight": 1000
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/jungle_palm",
+        "weight": 7000
+      }
+    ]
+  }
+}

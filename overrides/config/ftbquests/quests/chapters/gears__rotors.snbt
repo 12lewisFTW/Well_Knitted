@@ -1247,6 +1247,7 @@
 				weekly: 0b
 			}
 			id: "6549E0D551F83292"
+			optional: true
 			size: 0.5d
 			x: 3.0d
 			y: 4.5d
@@ -1264,6 +1265,7 @@
 				weekly: 0b
 			}
 			id: "5E966DAF3C30CA8E"
+			optional: true
 			size: 0.5d
 			x: 3.0d
 			y: 3.5d

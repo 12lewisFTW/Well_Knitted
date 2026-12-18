@@ -1,0 +1,22 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "modern_industrialization:quartz_crushed_dust"
+    }
+  ],
+  "processing_time": 400,
+  "results": [
+    {
+      "id": "modern_industrialization:quartz_dust"
+    },
+    {
+      "chance": 0.5,
+      "id": "modern_industrialization:quartz_dust"
+    },
+    {
+      "chance": 0.5,
+      "id": "create:experience_nugget"
+    }
+  ]
+}

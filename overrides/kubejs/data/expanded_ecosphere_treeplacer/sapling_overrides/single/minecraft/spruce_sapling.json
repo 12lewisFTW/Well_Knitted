@@ -1,0 +1,97 @@
+{
+  "replace": false,
+  "values": {
+    "wythers:tundra": "wythers:vegetation/configured_tree/tundra_spruce",
+    "wythers:thermal_taiga_crags": "wythers:vegetation/configured_tree/pine",
+    "wythers:thermal_taiga": "wythers:vegetation/configured_tree/pine",
+    "wythers:temperate_rainforest_crags": "wythers:vegetation/configured_tree/douglas_fir_small",
+    "wythers:temperate_rainforest": "wythers:vegetation/configured_tree/douglas_fir_small",
+    "wythers:temperate_island": "wythers:vegetation/configured_tree/pine",
+    "wythers:taiga_crags": [
+      {
+        "feature": "wythers:vegetation/configured_tree/pine_tall",
+        "weight": 5000
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/pine",
+        "weight": 5000
+      }
+    ],
+    "wythers:snowy_fen": "wythers:vegetation/configured_tree/taiga_spruce",
+    "wythers:pine_barrens": "wythers:vegetation/configured_tree/pine_with_podzol",
+    "wythers:mediterranean_island_thermal_springs": "wythers:vegetation/configured_tree/mediterranean_cypress",
+    "wythers:mediterranean_island": "wythers:vegetation/configured_tree/mediterranean_cypress",
+    "wythers:maple_mountains": "wythers:vegetation/configured_tree/pine",
+    "wythers:larch_taiga": [
+      {
+        "feature": "wythers:vegetation/configured_tree/pine_tall",
+        "weight": 2500
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/pine",
+        "weight": 7500
+      }
+    ],
+    "wythers:jade_highlands": "wythers:vegetation/configured_tree/pine",
+    "wythers:huangshan_highlands": "wythers:vegetation/configured_tree/huangshan_pine",
+    "wythers:harvest_fields": [
+      {
+        "feature": "wythers:vegetation/configured_tree/pine",
+        "weight": 1000
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/mediterranean_cypress",
+        "weight": 10000
+      }
+    ],
+    "wythers:forested_highlands": [
+      {
+        "feature": "wythers:vegetation/configured_tree/pine_tall",
+        "weight": 5000
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/pine",
+        "weight": 5000
+      }
+    ],
+    "wythers:flooded_temperate_rainforest": "wythers:vegetation/configured_tree/douglas_fir_small",
+    "wythers:fen": "wythers:vegetation/configured_tree/pine",
+    "wythers:desert_island": "treeplacer_x_expanded_ecosphere-1.20.1-3.2.4:mediterranean_cypress_11",
+    "wythers:crimson_tundra": "wythers:vegetation/configured_tree/tundra_spruce",
+    "wythers:cool_forest_edge": "wythers:vegetation/configured_tree/tundra_spruce",
+    "wythers:cool_forest": "wythers:vegetation/configured_tree/pine",
+    "wythers:cold_island": [
+      {
+        "feature": "wythers:vegetation/configured_tree/pine_tall",
+        "weight": 5000
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/pine",
+        "weight": 5000
+      }
+    ],
+    "wythers:boreal_forest_yellow": "wythers:vegetation/configured_tree/pine",
+    "wythers:boreal_forest_red": "wythers:vegetation/configured_tree/pine",
+    "wythers:birch_taiga": "wythers:vegetation/configured_tree/taiga_spruce",
+    "wythers:berry_bog": "wythers:vegetation/configured_tree/tundra_spruce",
+    "wythers:bamboo_jungle_highlands": "wythers:vegetation/configured_tree/huangshan_pine",
+    "wythers:bamboo_jungle_canyon": "wythers:vegetation/configured_tree/huangshan_pine",
+    "wythers:autumnal_forest_edge": "wythers:vegetation/configured_tree/tundra_spruce",
+    "wythers:autumnal_forest": "wythers:vegetation/configured_tree/pine",
+    "wythers:autumnal_flower_forest": "wythers:vegetation/configured_tree/pine",
+    "wythers:ancient_taiga": "wythers:vegetation/configured_tree/giant_spruce_juvenile",
+    "minecraft:windswept_forest": "wythers:vegetation/configured_tree/pine",
+    "minecraft:taiga": [
+      {
+        "feature": "wythers:vegetation/configured_tree/pine_tall",
+        "weight": 5000
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/pine",
+        "weight": 5000
+      }
+    ],
+    "minecraft:snowy_taiga": "wythers:vegetation/configured_tree/taiga_spruce",
+    "minecraft:meadow": "wythers:vegetation/configured_tree/cold_pine_medium"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "type": "neoforge:compound",
+      "children": [
+        { "item": "yungscavebiomes:ancient_sandstone" },
+        { "item": "yungscavebiomes:layered_ancient_sandstone" }
+      ]
+    }
+  ],
+  "processing_time": 250,
+  "results": [
+    {
+      "chance": 0.2,
+      "id": "create:crushed_raw_gold"
+    },
+    {
+      "chance": 1.0,
+      "id": "yungscavebiomes:ancient_sand"
+    },
+    {
+      "chance": 0.1,
+      "id": "create:crushed_raw_gold"
+    }
+  ]
+}

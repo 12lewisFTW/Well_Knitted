@@ -1,0 +1,61 @@
+{
+  "replace": false,
+  "values": {
+    "wythers:windswept_jungle": "wythers:vegetation/configured_tree/teak",
+    "wythers:waterlily_swamp": "wythers:vegetation/configured_tree/willow",
+    "wythers:temperate_island": "wythers:vegetation/configured_tree/oak",
+    "wythers:subtropical_forest_edge": "wythers:vegetation/configured_tree/oak",
+    "wythers:subtropical_forest": [
+      {
+        "feature": "wythers:vegetation/configured_tree_component/acacia_oak_low",
+        "weight": 2500
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree_component/acacia_oak_high",
+        "weight": 2500
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree_component/acacia_oak_mid",
+        "weight": 7500
+      }
+    ],
+    "wythers:spring_flower_forest": "wythers:vegetation/configured_tree/oak",
+    "wythers:sparse_bamboo_jungle": "wythers:vegetation/configured_tree/teak",
+    "wythers:snowy_fen": "wythers:vegetation/configured_tree/dead_spruce",
+    "wythers:sandy_jungle": "wythers:vegetation/configured_tree/teak",
+    "wythers:pine_barrens": "wythers:vegetation/configured_tree/dead_spruce",
+    "wythers:outback_desert": "wythers:vegetation/configured_tree/corymbia_terminalis",
+    "wythers:outback": "wythers:vegetation/configured_tree/corymbia_terminalis",
+    "wythers:mushroom_island": "wythers:vegetation/configured_tree/teak",
+    "wythers:larch_taiga": [
+      {
+        "feature": "wythers:vegetation/configured_tree/larch",
+        "weight": 2500
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/larch_tall",
+        "weight": 2500
+      }
+    ],
+    "wythers:jungle_island": "wythers:vegetation/configured_tree/teak",
+    "wythers:jungle_canyon": "wythers:vegetation/configured_tree/teak",
+    "wythers:highland_tropical_rainforest": "wythers:vegetation/configured_tree/teak",
+    "wythers:harvest_fields": "wythers:vegetation/configured_tree/autumn_oak",
+    "wythers:forest_edge": "wythers:vegetation/configured_tree/oak",
+    "wythers:flooded_rainforest": "wythers:vegetation/configured_tree/teak",
+    "wythers:flooded_jungle": "wythers:vegetation/configured_tree/teak",
+    "wythers:fen": "wythers:vegetation/configured_tree/dead_spruce",
+    "wythers:cool_forest": "wythers:vegetation/configured_tree/oak",
+    "wythers:bamboo_jungle_swamp": "wythers:vegetation/configured_tree/teak",
+    "wythers:badlands_river": "wythers:vegetation/configured_tree/cottonwood_oak_leaf",
+    "wythers:autumnal_forest": "wythers:vegetation/configured_tree/autumn_oak",
+    "wythers:autumnal_flower_forest": "wythers:vegetation/configured_tree/autumn_oak",
+    "minecraft:windswept_forest": "wythers:vegetation/configured_tree/oak",
+    "minecraft:swamp": "wythers:vegetation/configured_tree/swamp_oak",
+    "minecraft:sparse_jungle": "wythers:vegetation/configured_tree/teak",
+    "minecraft:jungle": "wythers:vegetation/configured_tree/teak",
+    "minecraft:forest": "wythers:vegetation/configured_tree/oak",
+    "minecraft:flower_forest": "wythers:vegetation/configured_tree/oak",
+    "minecraft:bamboo_jungle": "wythers:vegetation/configured_tree/teak"
+  }
+}

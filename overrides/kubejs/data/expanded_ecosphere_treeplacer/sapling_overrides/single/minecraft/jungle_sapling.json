@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "values": {
+    "wythers:tropical_rainforest": "wythers:vegetation/configured_tree/young_mega_jungle_tree",
+    "wythers:tropical_island": "wythers:vegetation/configured_tree/sand_palm",
+    "wythers:tropical_beach": "wythers:vegetation/configured_tree/sand_palm",
+    "wythers:tangled_forest": [
+      {
+        "feature": "wythers:vegetation/configured_tree/tall_tangle",
+        "weight": 8500
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/tangle",
+        "weight": 1500
+      }
+    ],
+    "wythers:flooded_rainforest": "wythers:vegetation/configured_tree/young_mega_jungle_tree",
+    "wythers:flooded_jungle": "wythers:vegetation/configured_tree/young_mega_jungle_tree",
+    "wythers:desert_river": "wythers:vegetation/configured_tree/sand_palm",
+    "wythers:desert_lakes": "wythers:vegetation/configured_tree/sand_palm",
+    "minecraft:warm_ocean": "wythers:vegetation/configured_tree/sand_palm",
+    "minecraft:jungle": "wythers:vegetation/configured_tree/young_mega_jungle_tree"
+  }
+}

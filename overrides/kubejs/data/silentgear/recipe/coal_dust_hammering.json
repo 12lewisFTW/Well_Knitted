@@ -1,20 +1,21 @@
 {
-  "type": "silentgear:tool_action",
-  "damage_to_tool": 5,
-  "ingredient": {
-    "item": "minecraft:coal"
-  },
-  "result": {
-    "count": 1,
-    "id": "mekanism:dust_coal"
-  },
-  "sound": {
-    "pitch": 1.0,
-    "pitch_deviation": 0.1,
-    "sound": "silentgear:block.silentgear.stone_anvil.hammer",
-    "volume": 1.0
-  },
-  "tool": {
-    "tag": "c:tools/hammer"
-  }
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "minecraft:coal"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 1,
+        "id": "mekanism:dust_coal"
+      }
+    }
+  ],
+  "tool": [
+    {
+      "tag": "c:tools/hammer"
+    }
+  ]
 }

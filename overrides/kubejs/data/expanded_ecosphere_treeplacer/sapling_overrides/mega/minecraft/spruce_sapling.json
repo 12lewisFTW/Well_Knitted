@@ -1,0 +1,67 @@
+{
+  "replace": false,
+  "values": {
+    "wythers:temperate_rainforest_crags": [
+      {
+        "feature": "wythers:vegetation/configured_tree/douglas_fir",
+        "weight": 1500
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/sitka_spruce",
+        "weight": 1500
+      }
+    ],
+    "wythers:temperate_rainforest": [
+      {
+        "feature": "wythers:vegetation/configured_tree/douglas_fir",
+        "weight": 1500
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/sitka_spruce",
+        "weight": 1500
+      }
+    ],
+    "wythers:old_growth_taiga_swamp": [
+      {
+        "feature": "wythers:vegetation/configured_tree/mega_spruce",
+        "weight": 500
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/mega_pine",
+        "weight": 6000
+      }
+    ],
+    "wythers:old_growth_taiga_crags": [
+      {
+        "feature": "wythers:vegetation/configured_tree/mega_spruce",
+        "weight": 500
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/mega_pine",
+        "weight": 6000
+      }
+    ],
+    "wythers:flooded_temperate_rainforest": [
+      {
+        "feature": "wythers:vegetation/configured_tree/douglas_fir",
+        "weight": 1500
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/sitka_spruce",
+        "weight": 1500
+      }
+    ],
+    "wythers:ancient_taiga": "wythers:vegetation/configured_tree/giant_spruce_mature",
+    "minecraft:old_growth_spruce_taiga": "wythers:vegetation/configured_tree/mega_spruce",
+    "minecraft:old_growth_pine_taiga": [
+      {
+        "feature": "wythers:vegetation/configured_tree/mega_spruce",
+        "weight": 500
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/mega_pine",
+        "weight": 6000
+      }
+    ]
+  }
+}

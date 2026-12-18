@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": {
+    "wythers:ancient_golden_beech_forest": "wythers:vegetation/configured_tree/old_oak",
+    "wythers:ancient_emerald_beech_forest": "wythers:vegetation/configured_tree/old_oak",
+    "wythers:ancient_copper_beech_forest": "wythers:vegetation/configured_tree/old_oak"
+  }
+}

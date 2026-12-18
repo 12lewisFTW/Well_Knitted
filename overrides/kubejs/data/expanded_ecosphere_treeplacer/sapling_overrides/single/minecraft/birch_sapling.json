@@ -1,0 +1,65 @@
+{
+  "replace": false,
+  "values": {
+    "wythers:waterlily_swamp": "wythers:vegetation/configured_tree/waterlily_swamp_birch",
+    "wythers:warm_birch_forest": "wythers:vegetation/configured_tree/birch",
+    "wythers:tropical_rainforest": "wythers:vegetation/configured_tree/jungle_mangrove",
+    "wythers:temperate_island": "wythers:vegetation/configured_tree/birch",
+    "wythers:sparse_eucalyptus_woodland": "wythers:vegetation/configured_tree/corymbia_aparrerinja",
+    "wythers:sparse_eucalyptus_jungle": "minecraft:jungle_mangrove",
+    "wythers:outback_desert": "wythers:vegetation/configured_tree/corymbia_aparrerinja",
+    "wythers:outback": "wythers:vegetation/configured_tree/corymbia_aparrerinja",
+    "wythers:mediterranean_island_thermal_springs": "wythers:vegetation/configured_tree/olive",
+    "wythers:mediterranean_island": "wythers:vegetation/configured_tree/olive",
+    "wythers:maple_mountains": "wythers:vegetation/configured_tree/birch",
+    "wythers:kwongan_heath": "wythers:vegetation/configured_tree/olive",
+    "wythers:harvest_fields": "wythers:vegetation/configured_tree/birch",
+    "wythers:eucalyptus_woodland": "wythers:vegetation/configured_tree/corymbia_aparrerinja",
+    "wythers:eucalyptus_salubris_woodland": "wythers:vegetation/configured_tree/eucalyptus_salubris",
+    "wythers:eucalyptus_jungle_canyon": "minecraft:jungle_mangrove",
+    "wythers:eucalyptus_jungle": "minecraft:jungle_mangrove",
+    "wythers:eucalyptus_deanei_forest": "wythers:vegetation/configured_tree/corymbia_aparrerinja",
+    "wythers:dry_tropical_forest": "wythers:vegetation/configured_tree/jungle_mangrove",
+    "wythers:cool_forest_edge": "wythers:vegetation/configured_tree/dwarf_birch",
+    "wythers:cool_forest": "wythers:vegetation/configured_tree/birch",
+    "wythers:chaparral": "wythers:vegetation/configured_tree/scrub_oak",
+    "wythers:boreal_forest_yellow": "wythers:vegetation/configured_tree/birch",
+    "wythers:boreal_forest_red": "wythers:vegetation/configured_tree/birch",
+    "wythers:birch_taiga": "wythers:vegetation/configured_tree/birch",
+    "wythers:birch_swamp": "wythers:vegetation/configured_tree/swamp_forest_birch",
+    "wythers:billabong": [
+      {
+        "feature": "wythers:vegetation/configured_tree/olive",
+        "weight": 100
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/corymbia_aparrerinja",
+        "weight": 10000
+      }
+    ],
+    "wythers:badlands_canyon": "wythers:vegetation/configured_tree/bristlecone_pine",
+    "wythers:autumnal_forest_edge": "wythers:vegetation/configured_tree/dwarf_birch",
+    "wythers:autumnal_forest": "wythers:vegetation/configured_tree/birch",
+    "wythers:autumnal_flower_forest": "wythers:vegetation/configured_tree/birch",
+    "minecraft:wooded_badlands": "wythers:vegetation/configured_tree/ponderosa_pine",
+    "minecraft:windswept_forest": "wythers:vegetation/configured_tree/birch",
+    "minecraft:old_growth_birch_forest": [
+      {
+        "feature": "wythers:vegetation/configured_tree/oldgrowth_birch_gnarled",
+        "weight": 2000
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/oldgrowth_birch_straight",
+        "weight": 2000
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/oldgrowth_birch_forking",
+        "weight": 8000
+      }
+    ],
+    "minecraft:jungle": "wythers:vegetation/configured_tree/jungle_mangrove",
+    "minecraft:deep_lukewarm_ocean": "wythers:vegetation/configured_tree/olive",
+    "minecraft:birch_forest": "wythers:vegetation/configured_tree/birch",
+    "minecraft:badlands": "wythers:vegetation/configured_tree/bristlecone_pine"
+  }
+}

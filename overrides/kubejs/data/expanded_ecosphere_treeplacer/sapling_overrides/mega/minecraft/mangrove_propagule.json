@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": {
+    "wythers:tropical_rainforest": "wythers:vegetation/configured_tree/brazilwood_tree"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": {
+    "wythers:tropical_rainforest": "wythers:vegetation/configured_tree/kapok_tree",
+    "wythers:sparse_eucalyptus_jungle": "wythers:vegetation/configured_tree/eucalyptus_globulus",
+    "wythers:giant_sequoia_forest": "wythers:vegetation/configured_tree/redwood_mature",
+    "wythers:eucalyptus_jungle_canyon": "wythers:vegetation/configured_tree/eucalyptus_globulus",
+    "wythers:eucalyptus_jungle": "wythers:vegetation/configured_tree/eucalyptus_globulus",
+    "wythers:eucalyptus_deanei_forest": "wythers:vegetation/configured_tree/eucalyptus_deanei_gray"
+  }
+}

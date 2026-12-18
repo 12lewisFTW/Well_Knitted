@@ -1,0 +1,23 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "create:stone_types/veridium"
+    }
+  ],
+  "processing_time": 250,
+  "results": [
+    {
+      "chance": 0.9,
+      "id": "create:crushed_raw_copper"
+    },
+    {
+      "chance": 1.0,
+      "id": "minecraft:gravel"
+    },
+    {
+      "chance": 0.05,
+      "id": "modern_industrialization:raw_tungsten"
+    }
+  ]
+}

@@ -9,7 +9,14 @@
 	"minecraft:mushroom_stew": {
 		"hunger": 6,
 		"saturation": 7.2,
-		"effects": [],
+		"effects": [
+			{
+				"effect": "farmersdelight:nourishment",
+				"duration": 3000,
+				"amplifier": 0,
+				"probability": 1
+			}
+		],
 		"canAlwaysEat": false,
 		"eatSeconds": 3.0
 	},
@@ -152,7 +159,7 @@
 		"saturation": 10,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 6000,
 				"amplifier": 0,
 				"probability": 1
@@ -1520,7 +1527,7 @@
 		"saturation": 6.4,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 1000,
 				"amplifier": 1,
 				"probability": 1
@@ -1998,7 +2005,7 @@
 		"saturation": 10,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 6000,
 				"amplifier": 0,
 				"probability": 1
@@ -3078,7 +3085,7 @@
 		"saturation": 10,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 6000,
 				"amplifier": 0,
 				"probability": 1
@@ -3646,7 +3653,14 @@
 	"undergardendelight:droopstew": {
 		"hunger": 10,
 		"saturation": 10,
-		"effects": [],
+		"effects": [
+			{
+				"effect": "farmersdelight:nourishment",
+				"duration": 3000,
+				"amplifier": 0,
+				"probability": 1
+			}
+		],
 		"canAlwaysEat": false,
 		"eatSeconds": 3.0
 	},
@@ -3730,7 +3744,14 @@
 	"undergardendelight:scintling_stew": {
 		"hunger": 6,
 		"saturation": 6,
-		"effects": [],
+		"effects": [
+			{
+				"effect": "farmersdelight:nourishment",
+				"duration": 3000,
+				"amplifier": 0,
+				"probability": 1
+			}
+		],
 		"canAlwaysEat": false,
 		"eatSeconds": 3.0
 	},
@@ -3956,7 +3977,7 @@
 		"saturation": 5,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 1500,
 				"amplifier": 0,
 				"probability": 1
@@ -3970,7 +3991,7 @@
 		"saturation": 1.8,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 1500,
 				"amplifier": 0,
 				"probability": 1
@@ -3989,7 +4010,14 @@
 	"undergardendelight:gloomper_and_gloomgourd_stew": {
 		"hunger": 10,
 		"saturation": 16,
-		"effects": [],
+		"effects": [
+			{
+				"effect": "farmersdelight:nourishment",
+				"duration": 6000,
+				"amplifier": 0,
+				"probability": 1
+			}
+		],
 		"canAlwaysEat": false,
 		"eatSeconds": 3.0
 	},
@@ -4243,7 +4271,7 @@
 		"saturation": 10,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 1000,
 				"amplifier": 0,
 				"probability": 1
@@ -4271,7 +4299,7 @@
 		"saturation": 10,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 1000,
 				"amplifier": 0,
 				"probability": 1
@@ -4299,7 +4327,7 @@
 		"saturation": 6,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 500,
 				"amplifier": 2,
 				"probability": 1
@@ -4313,7 +4341,7 @@
 		"saturation": 10,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 6000,
 				"amplifier": 0,
 				"probability": 1
@@ -4524,7 +4552,7 @@
 		"effects": [
 			{
 				"effect": "farmersdelight:nourishment",
-				"duration": 3600,
+				"duration": 6000,
 				"amplifier": 0,
 				"probability": 1
 			}
@@ -4578,7 +4606,7 @@
 		"effects": [
 			{
 				"effect": "farmersdelight:nourishment",
-				"duration": 3600,
+				"duration": 6000,
 				"amplifier": 0,
 				"probability": 1
 			}
@@ -5072,7 +5100,7 @@
 			},
 			{
 				"effect": "farmersdelight:nourishment",
-				"duration": 1200,
+				"duration": 3000,
 				"amplifier": 0,
 				"probability": 1
 			}
@@ -5673,7 +5701,7 @@
 				"probability": 1
 			},
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 700,
 				"amplifier": 0,
 				"probability": 1
@@ -6895,7 +6923,7 @@
 		"saturation": 4,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 600,
 				"amplifier": 0,
 				"probability": 1
@@ -7058,6 +7086,12 @@
 			{
 				"effect": "minecraft:speed",
 				"duration": 2400,
+				"amplifier": 0,
+				"probability": 1
+			},
+			{
+				"effect": "farmersdelight:nourishment",
+				"duration": 6000,
 				"amplifier": 0,
 				"probability": 1
 			}
@@ -7375,7 +7409,7 @@
 		"saturation": 10,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 6000,
 				"amplifier": 0,
 				"probability": 1
@@ -8239,7 +8273,7 @@
 		"effects": [
 			{
 				"effect": "farmersdelight:nourishment",
-				"duration": 3600,
+				"duration": 4000,
 				"amplifier": 0,
 				"probability": 1
 			},
@@ -9945,7 +9979,7 @@
 			},
 			{
 				"effect": "farmersdelight:nourishment",
-				"duration": 3600,
+				"duration": 4000,
 				"amplifier": 0,
 				"probability": 1
 			}
@@ -10388,7 +10422,7 @@
 				"probability": 1
 			},
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 900,
 				"amplifier": 2,
 				"probability": 1
@@ -10762,6 +10796,12 @@
 			{
 				"effect": "hexalia:overfed",
 				"duration": 900,
+				"amplifier": 0,
+				"probability": 1
+			},
+			{
+				"effect": "farmersdelight:nourishment",
+				"duration": 2000,
 				"amplifier": 0,
 				"probability": 1
 			}
@@ -11901,7 +11941,7 @@
 		"saturation": 11,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 500,
 				"amplifier": 0,
 				"probability": 1
@@ -12850,6 +12890,12 @@
 				"duration": 1200,
 				"amplifier": 0,
 				"probability": 1
+			},
+			{
+				"effect": "farmersdelight:nourishment",
+				"duration": 5000,
+				"amplifier": 0,
+				"probability": 1
 			}
 		],
 		"canAlwaysEat": false,
@@ -12996,7 +13042,7 @@
 		"saturation": 7.2,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 400,
 				"amplifier": 1,
 				"probability": 1
@@ -13156,7 +13202,7 @@
 		"saturation": 12,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 3000,
 				"amplifier": 0,
 				"probability": 1
@@ -13170,7 +13216,7 @@
 		"saturation": 3,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 3000,
 				"amplifier": 0,
 				"probability": 1
@@ -13212,7 +13258,7 @@
 		"saturation": 10,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 6000,
 				"amplifier": 0,
 				"probability": 1
@@ -13629,7 +13675,7 @@
 		"saturation": 10,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 6000,
 				"amplifier": 0,
 				"probability": 1
@@ -13846,7 +13892,7 @@
 		"saturation": 10,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 3000,
 				"amplifier": 0,
 				"probability": 1
@@ -13880,7 +13926,7 @@
 		"saturation": 10,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 4500,
 				"amplifier": 0,
 				"probability": 1
@@ -13894,7 +13940,7 @@
 		"saturation": 10,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 300,
 				"amplifier": 0,
 				"probability": 1
@@ -13914,7 +13960,7 @@
 		"saturation": 10,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 3000,
 				"amplifier": 0,
 				"probability": 1
@@ -13934,7 +13980,7 @@
 		"saturation": 10,
 		"effects": [
 			{
-				"effect": "neapolitan:sugar_rush",
+				"effect": "minecraft:speed",
 				"duration": 3000,
 				"amplifier": 0,
 				"probability": 1

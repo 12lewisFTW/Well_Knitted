@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "tag": "c:cobblestones"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 9,
+        "id": "silentgear:pebble"
+      }
+    }
+  ],
+  "tool": [
+    {
+      "tag": "c:tools/hammer"
+    }
+  ]
+}

@@ -76,6 +76,14 @@ lockingTrackTrainDelay = 10
 #When true, the server sends a minecart's position every tick instead of every 3 ticks
 #and the client follows it closely, so fast carts don't cut across curves
 smoothCartMovement = true
+#Diesel locomotive fuel tank capacity in buckets, min=4, default=16, max=64
+# Default: 16
+# Range: 4 ~ 64
+dieselLocomotiveTankCapacity = 16
+#Adjust the multiplier used when calculating diesel locomotive fuel use.
+# Default: 1.0
+# Range: 0.1 ~ 10.0
+dieselLocomotiveFuelConsumption = 1.0
 
 #High Speed Track Configuration
 [highSpeedTrack]

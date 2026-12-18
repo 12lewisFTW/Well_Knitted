@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": {
+    "treeplacer:all_biomes": [
+      {
+        "feature": "kubejs:stubby_cinnamon",
+        "weight": 1
+      },
+      {
+        "feature": "expandeddelight:cinnamon_tree",
+        "weight": 100,
+        "block": [
+          {
+            "id": "farmersdelight:rich_soil"
+          }
+        ]
+      }
+    ],
+    "#minecraft:is_jungle": [
+      {
+        "feature": "expandeddelight:cinnamon_tree"
+      }
+    ]
+  }
+}

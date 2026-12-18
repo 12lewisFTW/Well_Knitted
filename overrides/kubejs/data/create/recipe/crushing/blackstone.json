@@ -1,0 +1,23 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:blackstone"
+    }
+  ],
+  "processing_time": 250,
+  "results": [
+    {
+      "chance": 0.1,
+      "id": "silentgear:raw_crimson_iron"
+    },
+    {
+      "chance": 1.0,
+      "id": "minecraft:gravel"
+    },
+    {
+      "chance": 0.2,
+      "id": "modern_industrialization:quartz_crushed_dust"
+    }
+  ]
+}

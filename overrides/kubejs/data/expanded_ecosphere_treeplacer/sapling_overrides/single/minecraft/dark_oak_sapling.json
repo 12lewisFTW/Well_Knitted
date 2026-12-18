@@ -1,0 +1,47 @@
+{
+  "replace": false,
+  "values": {
+    "wythers:wooded_savanna": "wythers:vegetation/configured_tree/mpingo",
+    "wythers:windswept_jungle": "wythers:vegetation/configured_tree/ebony",
+    "wythers:tsingy_forest": "wythers:vegetation/configured_tree/mpingo",
+    "wythers:tropical_island": "wythers:vegetation/configured_tree/ebony",
+    "wythers:tropical_grassland": "wythers:vegetation/configured_tree/ebony",
+    "wythers:tropical_forest_river": "wythers:vegetation/configured_tree/mpingo",
+    "wythers:tropical_forest_canyon": "wythers:vegetation/configured_tree/mpingo",
+    "wythers:tropical_forest": "wythers:vegetation/configured_tree/mpingo",
+    "wythers:sparse_bamboo_jungle": "wythers:vegetation/configured_tree/ebony",
+    "wythers:snowy_fen": "wythers:vegetation/configured_tree/maple_tall",
+    "wythers:pantanal": "wythers:vegetation/configured_tree/ebony",
+    "wythers:maple_mountains": [
+      {
+        "feature": "wythers:vegetation/configured_tree_component/maple_low",
+        "weight": 750
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree_component/maple_high",
+        "weight": 750
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree_component/maple_mid",
+        "weight": 2250
+      }
+    ],
+    "wythers:jungle_canyon": "wythers:vegetation/configured_tree/ebony",
+    "wythers:humid_tropical_grassland": "wythers:vegetation/configured_tree/ebony",
+    "wythers:highland_tropical_rainforest": "wythers:vegetation/configured_tree/ebony",
+    "wythers:flooded_rainforest": "wythers:vegetation/configured_tree/ebony",
+    "wythers:flooded_jungle": "wythers:vegetation/configured_tree/ebony",
+    "wythers:fen": "wythers:vegetation/configured_tree/maple_tall",
+    "wythers:dry_tropical_forest": "wythers:vegetation/configured_tree/mpingo",
+    "wythers:dripleaf_swamp": "wythers:vegetation/configured_tree/mpingo_vines",
+    "wythers:boreal_forest_yellow": "wythers:vegetation/configured_tree/maple_tall",
+    "wythers:boreal_forest_red": "wythers:vegetation/configured_tree/maple_tall",
+    "wythers:bamboo_jungle_swamp": "wythers:vegetation/configured_tree/ebony",
+    "wythers:autumnal_swamp": "wythers:vegetation/configured_tree/swamp_forest_dark_oak",
+    "minecraft:warm_ocean": "wythers:vegetation/configured_tree/ebony",
+    "minecraft:swamp": "wythers:vegetation/configured_tree/swamp_forest_dark_oak",
+    "minecraft:sparse_jungle": "wythers:vegetation/configured_tree/ebony",
+    "minecraft:jungle": "wythers:vegetation/configured_tree/ebony",
+    "minecraft:bamboo_jungle": "wythers:vegetation/configured_tree/ebony"
+  }
+}

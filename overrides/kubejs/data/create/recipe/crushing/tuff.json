@@ -1,0 +1,23 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:tuff"
+    }
+  ],
+  "processing_time": 350,
+  "results": [
+    {
+      "chance": 0.1,
+      "id": "create:crushed_raw_iron"
+    },
+    {
+      "chance": 1.0,
+      "id": "minecraft:gravel"
+    },
+    {
+      "chance": 0.1,
+      "id": "create:crushed_raw_copper"
+    }
+  ]
+}

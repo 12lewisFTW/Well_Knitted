@@ -4,8 +4,11 @@
   "eu": 2,
   "item_inputs": [
     {
-      "amount": 1,
-      "item": "yungscavebiomes:ancient_sandstone"
+      "type": "neoforge:compound",
+      "children": [
+        { "item": "yungscavebiomes:ancient_sandstone" },
+        { "item": "yungscavebiomes:layered_ancient_sandstone" }
+      ]
     }
   ],
   "item_outputs": [

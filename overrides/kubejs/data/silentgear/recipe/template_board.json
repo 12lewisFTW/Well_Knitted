@@ -1,0 +1,26 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "tag": "minecraft:logs"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 6,
+        "id": "silentgear:template_board"
+      }
+    }
+  ],
+  "tool": {
+    "type": "neoforge:difference",
+    "base": {
+      "tag": "c:tools/knife"
+    },
+    "subtracted": [
+      {"item": "twilightdelight:raw_tomahawk_smeaxe"},
+      {"item": "twilightdelight:cooked_tomahawk_smeaxe"}
+    ]
+  }
+}

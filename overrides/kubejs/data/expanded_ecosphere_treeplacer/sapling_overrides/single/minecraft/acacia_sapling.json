@@ -1,0 +1,96 @@
+{
+  "replace": false,
+  "values": {
+    "wythers:wooded_savanna": "wythers:vegetation/configured_tree/forest_acacia",
+    "wythers:windswept_jungle": "wythers:vegetation/configured_tree/sandalwood",
+    "wythers:warm_birch_forest": "wythers:vegetation/configured_tree/aspen",
+    "wythers:tsingy_forest": "wythers:vegetation/configured_tree/forest_acacia",
+    "wythers:tropical_rainforest": "wythers:vegetation/configured_tree/young_kapok",
+    "wythers:tropical_island": "wythers:vegetation/configured_tree/mahogany",
+    "wythers:tropical_grassland": "wythers:vegetation/configured_tree/mahogany",
+    "wythers:tropical_forest_river": "wythers:vegetation/configured_tree/forest_acacia",
+    "wythers:tropical_forest_canyon": "wythers:vegetation/configured_tree/forest_acacia",
+    "wythers:tropical_forest": "wythers:vegetation/configured_tree/forest_acacia",
+    "wythers:thermal_taiga_crags": "wythers:vegetation/configured_tree/aspen",
+    "wythers:thermal_taiga": "wythers:vegetation/configured_tree/aspen",
+    "wythers:sparse_bamboo_jungle": "wythers:vegetation/configured_tree/sandalwood",
+    "wythers:sandy_jungle": "wythers:vegetation/configured_tree/sandalwood",
+    "wythers:pantanal": "wythers:vegetation/configured_tree/mahogany",
+    "wythers:outback_desert": "wythers:vegetation/configured_tree/mulga",
+    "wythers:outback": "wythers:vegetation/configured_tree/mulga",
+    "wythers:mushroom_island": "wythers:vegetation/configured_tree/sandalwood",
+    "wythers:lapacho_plains": "wythers:vegetation/configured_tree/pink_lapacho",
+    "wythers:kwongan_heath": "wythers:vegetation/configured_tree/forest_acacia",
+    "wythers:jungle_island": "wythers:vegetation/configured_tree/sandalwood",
+    "wythers:jungle_canyon": "wythers:vegetation/configured_tree/sandalwood",
+    "wythers:jacaranda_savanna": "wythers:vegetation/configured_tree/jacaranda",
+    "wythers:humid_tropical_grassland": "wythers:vegetation/configured_tree/mahogany",
+    "wythers:highland_tropical_rainforest": "wythers:vegetation/configured_tree/sandalwood",
+    "wythers:giant_sequoia_forest": "wythers:vegetation/configured_tree/redwood_juvenile",
+    "wythers:flowering_pantanal": "wythers:vegetation/configured_tree/pink_lapacho",
+    "wythers:flooded_rainforest": [
+      {
+        "feature": "wythers:vegetation/configured_tree/sandalwood",
+        "weight": 500
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/young_kapok",
+        "weight": 200
+      }
+    ],
+    "wythers:flooded_jungle": [
+      {
+        "feature": "wythers:vegetation/configured_tree/sandalwood",
+        "weight": 500
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/young_kapok",
+        "weight": 200
+      }
+    ],
+    "wythers:eucalyptus_deanei_forest": "wythers:vegetation/configured_tree/forest_acacia",
+    "wythers:dry_tropical_forest": "wythers:vegetation/configured_tree/forest_acacia",
+    "wythers:dripleaf_swamp": "wythers:vegetation/configured_tree/forest_acacia_vines",
+    "wythers:birch_taiga": "wythers:vegetation/configured_tree/autumnal_birch",
+    "wythers:billabong": "wythers:vegetation/configured_tree/forest_acacia",
+    "wythers:bayou": [
+      {
+        "feature": "wythers:vegetation/configured_tree/bayou_cypress_shallow",
+        "weight": 2500
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/bayou_cypress_middle",
+        "weight": 2500
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/bayou_cypress_deep",
+        "weight": 2500
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/bayou_cypress_surface_2",
+        "weight": 1500
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/bayou_cypress_surface",
+        "weight": 7500
+      }
+    ],
+    "wythers:bamboo_jungle_swamp": "wythers:vegetation/configured_tree/sandalwood",
+    "wythers:autumnal_birch_forest": "wythers:vegetation/configured_tree/autumnal_birch",
+    "wythers:aspen_crags": "wythers:vegetation/configured_tree/autumnal_birch",
+    "minecraft:wooded_badlands": "wythers:vegetation/configured_tree/quaking_aspen",
+    "minecraft:warm_ocean": "wythers:vegetation/configured_tree/mahogany",
+    "minecraft:sparse_jungle": "wythers:vegetation/configured_tree/sandalwood",
+    "minecraft:jungle": [
+      {
+        "feature": "wythers:vegetation/configured_tree/sandalwood",
+        "weight": 500
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/young_kapok",
+        "weight": 200
+      }
+    ],
+    "minecraft:bamboo_jungle": "wythers:vegetation/configured_tree/sandalwood"
+  }
+}

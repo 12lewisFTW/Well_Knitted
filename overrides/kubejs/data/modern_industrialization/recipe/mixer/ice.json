@@ -3,7 +3,7 @@
   "eu": 2,
   "duration": 50,
   "item_inputs": {
-    "item": "mincraft:snow_block",
+    "item": "minecraft:snow_block",
     "amount": 1
   },
   "fluid_inputs": [

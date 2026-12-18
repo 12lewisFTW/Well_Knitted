@@ -1,0 +1,54 @@
+{
+  "replace": false,
+  "values": {
+    "wythers:wooded_savanna": "wythers:vegetation/configured_tree/red_ivorywood",
+    "wythers:windswept_jungle": "wythers:vegetation/configured_tree/rosewood",
+    "wythers:tsingy_forest": "wythers:vegetation/configured_tree/red_ivorywood",
+    "wythers:tropical_rainforest": "wythers:vegetation/configured_tree/young_brazilwood",
+    "wythers:tropical_forest_river": "wythers:vegetation/configured_tree/red_ivorywood",
+    "wythers:tropical_forest_canyon": "wythers:vegetation/configured_tree/red_ivorywood",
+    "wythers:tropical_forest": "wythers:vegetation/configured_tree/red_ivorywood",
+    "wythers:sparse_bamboo_jungle": "wythers:vegetation/configured_tree/rosewood",
+    "wythers:sandy_jungle": "wythers:vegetation/configured_tree/rosewood",
+    "wythers:mushroom_island": "wythers:vegetation/configured_tree/rosewood",
+    "wythers:jungle_island": "wythers:vegetation/configured_tree/rosewood",
+    "wythers:jungle_canyon": "wythers:vegetation/configured_tree/rosewood",
+    "wythers:highland_tropical_rainforest": "wythers:vegetation/configured_tree/rosewood",
+    "wythers:flooded_rainforest": [
+      {
+        "feature": "wythers:vegetation/configured_tree/rosewood",
+        "weight": 500
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/young_brazilwood",
+        "weight": 200
+      }
+    ],
+    "wythers:flooded_jungle": [
+      {
+        "feature": "wythers:vegetation/configured_tree/rosewood",
+        "weight": 500
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/young_brazilwood",
+        "weight": 200
+      }
+    ],
+    "wythers:dry_tropical_forest": "wythers:vegetation/configured_tree/red_ivorywood",
+    "wythers:dripleaf_swamp": "wythers:vegetation/configured_tree/red_ivorywood_vines",
+    "wythers:coastal_mangroves": "wythers:vegetation/configured_tree/coastal_mangrove",
+    "wythers:bamboo_jungle_swamp": "wythers:vegetation/configured_tree/rosewood",
+    "minecraft:sparse_jungle": "wythers:vegetation/configured_tree/rosewood",
+    "minecraft:jungle": [
+      {
+        "feature": "wythers:vegetation/configured_tree/rosewood",
+        "weight": 500
+      },
+      {
+        "feature": "wythers:vegetation/configured_tree/young_brazilwood",
+        "weight": 200
+      }
+    ],
+    "minecraft:bamboo_jungle": "wythers:vegetation/configured_tree/rosewood"
+  }
+}

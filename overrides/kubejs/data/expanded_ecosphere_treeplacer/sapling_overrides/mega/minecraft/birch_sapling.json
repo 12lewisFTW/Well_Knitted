@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": {
+    "wythers:sparse_eucalyptus_jungle": "wythers:vegetation/configured_tree/eucalyptus_regnans",
+    "wythers:eucalyptus_jungle_canyon": "wythers:vegetation/configured_tree/eucalyptus_regnans",
+    "wythers:eucalyptus_jungle": "wythers:vegetation/configured_tree/eucalyptus_regnans",
+    "wythers:eucalyptus_deanei_forest": "wythers:vegetation/configured_tree/eucalyptus_deanei_white"
+  }
+}

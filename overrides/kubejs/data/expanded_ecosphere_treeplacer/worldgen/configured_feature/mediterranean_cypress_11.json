@@ -1,0 +1,9 @@
+{
+    "type": "minecraft:simple_random_selector",
+    "config": {
+      "features": [
+        "wythers:vegetation/placed_tree/mediterranean_cypress_11"
+      ]
+    }
+  }
+  

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": {
+    "wythers:tropical_rainforest": "wythers:vegetation/configured_tree/mega_jungle_tree",
+    "wythers:sparse_eucalyptus_jungle": "wythers:vegetation/configured_tree/large_jungle_tree",
+    "wythers:flooded_rainforest": "wythers:vegetation/configured_tree/large_jungle_tree",
+    "wythers:flooded_jungle": "wythers:vegetation/configured_tree/large_jungle_tree",
+    "wythers:eucalyptus_jungle_canyon": "wythers:vegetation/configured_tree/large_jungle_tree",
+    "wythers:eucalyptus_jungle": "wythers:vegetation/configured_tree/large_jungle_tree",
+    "minecraft:jungle": "wythers:vegetation/configured_tree/large_jungle_tree"
+  }
+}
